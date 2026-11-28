@@ -1133,10 +1133,16 @@
         "timing_source": "https://bannerhistory.app/tw/hsr-pickup-history"
       },
       "4.4|2026-07-24|遠坂凜、吉爾伽美什": {
-        "portrait_image": "https://cdn.jsdelivr.net/gh/Mar-7th/StarRailRes@master/icon/character/1509.png"
+        "portrait_image": "https://cdn.jsdelivr.net/gh/Mar-7th/StarRailRes@master/icon/character/1509.png",
+        "start_date": "2026-07-24 12:00",
+        "timing_source": "https://prtimes.jp/main/html/rd/p/000000428.000096124.html",
+        "timing_note": "官方公告長期開放，未公布確切收池時間；4.6 結束為免費領取期限，不是卡池期限。"
       },
       "3.4|2025-07-11|Saber、Archer": {
-        "portrait_image": "https://cdn.jsdelivr.net/gh/Mar-7th/StarRailRes@master/icon/character/1014.png"
+        "portrait_image": "https://cdn.jsdelivr.net/gh/Mar-7th/StarRailRes@master/icon/character/1014.png",
+        "start_date": "2025-07-11 12:00",
+        "timing_source": "https://prtimes.jp/main/html/rd/p/000000330.000096124.html",
+        "timing_note": "聯動躍遷長期開放，確切收池時間待官方公告。"
       }
     },
     "zzz": {
@@ -1918,7 +1924,9 @@
         "timing_source": "https://bannerhistory.app/tw/nte-pickup-history"
       },
       "1.5|2026-12-02|Exe、卡厄斯": {
-        "banner_image": "https://assets.bannerhistory.app/icons/nte/banners/dac57258c300b6f2.webp"
+        "banner_image": "https://assets.bannerhistory.app/icons/nte/banners/dac57258c300b6f2.webp",
+        "timing_note": "台港澳／國際服預告時程 2026-12-02 維護後至 2026-12-23 05:59 UTC+8；尚未開始，待正式公告確認，不混用陸服 11/26 時程。",
+        "timing_candidate_source": "https://ntegame.net/guides/version-1-5-preview/"
       }
     },
     "bd2": {
