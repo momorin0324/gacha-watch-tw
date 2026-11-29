@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-25T09:56:22.062511+00:00",
+  "updated_at": "2026-11-29T20:25:03.038720+00:00",
   "games": [
     {
       "id": "genshin",
@@ -574,6 +574,15 @@
         "start": "2026-11-27T18:00:00+08:00",
         "url": null,
         "source": "https://www.browndust2.com/en-us/news/view?id=01M7QMQWCJSWQEXTKYC3B1PX5Z"
+      }
+    },
+    {
+      "id": "silver",
+      "upcoming_preview": {
+        "version": "全球公測",
+        "start": "2026-12-05T19:00:00+08:00",
+        "url": null,
+        "source": "https://x.com/SilverPalace_EN/status/2126511416332943639"
       }
     }
   ],
