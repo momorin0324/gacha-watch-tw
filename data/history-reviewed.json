@@ -2419,6 +2419,12 @@
         "end_date": "2022-12-08 03:59",
         "timing_source": "https://nikke.hotcool.tw/m/impt_5138.html",
         "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池 03:59:59，預計維護至 06:00，實際開池時分未核實，不採原資料 17:00。"
+      },
+      "招募紀錄|2022-11-10|海倫": {
+        "start_date": "2022-11-10（維護結束後）",
+        "end_date": "2022-11-24 03:59",
+        "timing_source": "https://nikke.hotcool.tw/impt_5122.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；預計維護至 17:00，實際開池時分未核實；收池 03:59:59。"
       }
     }
   }
