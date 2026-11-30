@@ -2467,6 +2467,18 @@
         "end_date": "2023-02-21 22:59",
         "timing_source": "https://nikke.hotcool.tw/impt_5245.html",
         "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。"
+      },
+      "鏈鋸人|2023-02-22|瑪奇瑪": {
+        "start_date": "2023-02-22（維護結束後）",
+        "end_date": "2023-03-15 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/impt_5355.html",
+        "timing_note": "台港澳官方維護完成公告 UTC+9 轉 UTC+8；收池秒數59。預告 https://nikke.hotcool.tw/impt_5348.html 預計維護至06:00，實際開池時分未核實。官方名稱真紀真，保留原鍵供匹配。"
+      },
+      "鏈鋸人|2023-02-22|帕瓦": {
+        "start_date": "2023-02-22（維護結束後）",
+        "end_date": "2023-03-15 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/impt_5355.html",
+        "timing_note": "台港澳官方維護完成公告 UTC+9 轉 UTC+8；收池秒數59。預告 https://nikke.hotcool.tw/impt_5348.html 預計維護至06:00，實際開池時分未核實。"
       }
     }
   }
