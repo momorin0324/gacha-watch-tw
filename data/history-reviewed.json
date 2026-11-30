@@ -2425,6 +2425,48 @@
         "end_date": "2022-11-24 03:59",
         "timing_source": "https://nikke.hotcool.tw/impt_5122.html",
         "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；預計維護至 17:00，實際開池時分未核實；收池 03:59:59。"
+      },
+      "奇蹟雪|2022-12-08|露菲：冬日購物狂": {
+        "start_date": "2022-12-08（維護結束後）",
+        "end_date": "2022-12-28 22:59",
+        "timing_source": "https://nikke.hotcool.tw/impt_5146.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。預計維護至06:00，實際開池時分未核實。"
+      },
+      "奇蹟雪|2022-12-08|安妮：奇蹟仙女": {
+        "start_date": "2022-12-15 04:00",
+        "end_date": "2022-12-28 22:59",
+        "timing_source": "https://nikke.hotcool.tw/impt_5146.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。"
+      },
+      "招募紀錄|2022-12-30|神罰": {
+        "start_date": "2022-12-31 23:00",
+        "end_date": "2023-01-19 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/impt_5183.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原紀錄起訖各早一天；保留原鍵供匹配。"
+      },
+      "D局外人|2023-01-12|豺狼": {
+        "start_date": "2023-01-12（維護結束後）",
+        "end_date": "2023-01-25 22:59",
+        "timing_source": "https://nikke.hotcool.tw/impt_5199.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。預計維護至06:00，實際開池時分未核實。"
+      },
+      "D局外人|2023-01-12|毒蛇": {
+        "start_date": "2023-01-19 04:00",
+        "end_date": "2023-01-31 22:59",
+        "timing_source": "https://nikke.hotcool.tw/impt_5199.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。"
+      },
+      "女僕情人節|2023-02-01|可可": {
+        "start_date": "2023-02-01（維護結束後）",
+        "end_date": "2023-02-15 03:59",
+        "timing_source": "https://nikke.hotcool.tw/impt_5245.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實。"
+      },
+      "女僕情人節|2023-02-01|索達": {
+        "start_date": "2023-02-08 04:00",
+        "end_date": "2023-02-21 22:59",
+        "timing_source": "https://nikke.hotcool.tw/impt_5245.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。"
       }
     }
   }
