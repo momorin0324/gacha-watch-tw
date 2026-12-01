@@ -800,6 +800,41 @@ function estimatedUpdate(game, today) {
     return template.innerHTML;
   };
 
+  function mergeDuplicateBanners(pools) {
+    const nameKey = name => name.normalize('NFKC').replace(/[\s·・•･‧]/g, '');
+    const timeKey = time => {
+      const value = String(time || '');
+      const normalized = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}(?::\d{2})?$/.test(value)
+        ? value.replace(' ', 'T') + '+08:00' : value;
+      const timestamp = verifiedTime(normalized);
+      return timestamp ? Date.parse(timestamp) : value.normalize('NFKC').replace(/\s/g, '');
+    };
+    const groups = new Map();
+    for (const pool of pools) {
+      const names = poolNames(pool).map(nameKey).sort();
+      if (!names.length || !pool.start || !pool.end) {
+        groups.set(pool, { pool, names });
+        continue;
+      }
+      const window = JSON.stringify([timeKey(pool.start), timeKey(pool.end), poolIsRerun(pool, poolNames(pool)[0])]);
+      const key = JSON.stringify([window, names]);
+      const previous = groups.get(key)?.pool;
+      const fields = Object.fromEntries(Object.entries(pool).filter(([, value]) => value != null && value !== ''));
+      groups.set(key, { pool: previous ? { ...previous, ...fields } : pool, names, window });
+    }
+    const rows = [...groups.values()];
+    const singlePools = new Map();
+    for (const { pool, names, window } of rows) {
+      if (window && names.length === 1 && pool.weapons) {
+        if (!singlePools.has(window)) singlePools.set(window, new Set());
+        singlePools.get(window).add(names[0]);
+      }
+    }
+    return rows.filter(({ pool, names, window }) =>
+      pool.weapons || names.length < 2 || !names.every(name => singlePools.get(window)?.has(name))
+    ).map(row => row.pool);
+  }
+
   function arrangeBanners(game) {
     const isRerun = pool => {
       const names = String(pool.characters || '').split('、').map(name => name.trim()).filter(Boolean);
@@ -813,14 +848,17 @@ function estimatedUpdate(game, today) {
       const detail = snapshotArt[pool.characters];
       if (detail) Object.assign(pool, detail);
     }
+    game.phases = mergeDuplicateBanners(game.phases);
+    game.special_banners = mergeDuplicateBanners(game.special_banners || []);
     const currentReruns = game.phases.filter(isRerun);
     if (currentReruns.length) {
       const special = [...(game.special_banners || []), ...currentReruns];
-      game.special_banners = mergeHistoryPhases([], special);
+      game.special_banners = mergeDuplicateBanners(special);
       game.phases = game.phases.filter(pool => !isRerun(pool));
     }
     if (game.next_phases) {
-      game.next_phases = [...game.next_phases.filter(pool => !isRerun(pool)), ...game.next_phases.filter(isRerun)];
+      const upcoming = mergeDuplicateBanners(game.next_phases);
+      game.next_phases = [...upcoming.filter(pool => !isRerun(pool)), ...upcoming.filter(isRerun)];
     }
   }
 
