@@ -291,7 +291,21 @@
       ],
       "next": "待官方公布",
       "date": null,
-      "status": "12/2 06:00～11:00 停服維護"
+      "status": "12/2 06:00～11:00 停服維護",
+      "special_banners": [
+        {
+          "label": "當前招募一復刻",
+          "characters": "真紅",
+          "start": "2026-11-11（版本更新後）",
+          "end": "2026-12-02 05:59",
+          "status": "台港澳官方更新公告確認",
+          "source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html",
+          "rerun_characters": [
+            "真紅"
+          ],
+          "is_rerun_banner": true
+        }
+      ]
     },
     "promilia": {
       "for_version": "公測前",
@@ -343,7 +357,234 @@
       "next": "3.5 週年",
       "date": "2026-12-03",
       "status": "官方周年專頁已公開；各池時間依開發者筆記",
-      "source": "https://bannerhistory.app/tw/bd2-pickup-history"
+      "source": "https://bannerhistory.app/tw/bd2-pickup-history",
+      "next_phases": [
+        {
+          "label": "新限定服裝",
+          "characters": "純白聖誕神聖悠絲緹亞",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-31（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [],
+          "status": "使用週年專頁同服裝官方立繪",
+          "weapons": "Mistilteinn",
+          "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/justia/card.png",
+          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/"
+        },
+        {
+          "label": "新服裝",
+          "characters": "奇蹟聖誕馬莫尼勒",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-17（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [],
+          "status": "使用週年專頁同服裝官方立繪",
+          "weapons": "Grim Surge",
+          "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/mamonir/card.png",
+          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "Reclaimed Destiny Sacred Justia",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-17（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "Reclaimed Destiny Sacred Justia"
+          ],
+          "status": "當期卡池海報待補"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "Robin Hood Zenith",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-31（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "Robin Hood Zenith"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Rabbit Ranger"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "Retired Legend Olivier",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-31（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "Retired Legend Olivier"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Tyrfing"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "Deal Snatcher Luvencia",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-31（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "Deal Snatcher Luvencia"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Superbia"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "Comeback Idol Yuri",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-31（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "Comeback Idol Yuri"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Black Snow Tiger Sword"
+        },
+        {
+          "label": "限定復刻服裝",
+          "characters": "Nightmare Bunny Eclipse",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-10 07:59",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "Nightmare Bunny Eclipse"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Star Caller Ornament"
+        },
+        {
+          "label": "限定復刻服裝",
+          "characters": "Masquerade Bunny Celia",
+          "start": "2026-12-10 08:00",
+          "end": "2026-12-17（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "Masquerade Bunny Celia"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Terra Concealer"
+        },
+        {
+          "label": "新服裝",
+          "characters": "聖誕主宰斐傑",
+          "start": "2026-12-17（維護後）",
+          "end": "2027-01-14（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [],
+          "status": "使用週年專頁同服裝官方立繪",
+          "weapons": "Crimson Sovereign",
+          "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/santavalze/card.png",
+          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "Miracle Violet Palette",
+          "start": "2026-12-17（維護後）",
+          "end": "2027-01-14（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "Miracle Violet Palette"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Delineo"
+        },
+        {
+          "label": "限定復刻服裝",
+          "characters": "Celebrity Bunny Loen",
+          "start": "2026-12-17（維護後）",
+          "end": "2026-12-24 07:59",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "Celebrity Bunny Loen"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Lost Magic"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "青雲道士奧爾施塔因",
+          "start": "2026-12-24 08:00",
+          "end": "2026-12-31（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "青雲道士奧爾施塔因"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Verum Lux"
+        },
+        {
+          "label": "新服裝",
+          "characters": "巡邏裝甲拉菲娜",
+          "start": "2026-12-31（維護後）",
+          "end": "2027-01-14（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [],
+          "status": "當期卡池海報待補",
+          "weapons": "E.P.G"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "淨化巫女 Granadair",
+          "start": "2026-12-31（維護後）",
+          "end": "2027-01-14（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "淨化巫女 Granadair"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Glutti Queen"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "溫泉管理者 Liberta",
+          "start": "2026-12-31（維護後）",
+          "end": "2027-01-28（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "溫泉管理者 Liberta"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Dark Rosarium"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "B 級偶像海倫娜",
+          "start": "2026-12-31（維護後）",
+          "end": "2027-01-28（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "B 級偶像海倫娜"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Top Idol"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "新進職員內布莉斯",
+          "start": "2026-12-31（維護後）",
+          "end": "2027-02-11（維護前）",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "新進職員內布莉斯"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Moon Shadow"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "Android Queen Lecliss",
+          "start": "2026-12-31（維護後）",
+          "end": "2027-01-07 07:59",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "Android Queen Lecliss"
+          ],
+          "status": "當期卡池海報待補",
+          "weapons": "Soul Curtana"
+        }
+      ]
     },
     "gfl2": {
       "for_version": "二週年",
