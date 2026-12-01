@@ -422,7 +422,9 @@
           "start": "2026-12-03（維護結束後）",
           "end": "2026-12-24T03:59:59+08:00",
           "source": "https://nikke.hotcool.tw/m/News_detail-251",
-          "rerun_characters": []
+          "rerun_characters": [],
+          "banner_image": "https://i.urusai.cc/qSNjs.jpg",
+          "banner_image_source": "https://disp.cc/b/ACG/immD"
         },
         {
           "label": "限時招募",
@@ -430,7 +432,9 @@
           "start": "2026-12-10T04:00:00+08:00",
           "end": "2026-12-31T22:59:59+08:00",
           "source": "https://nikke.hotcool.tw/m/News_detail-251",
-          "rerun_characters": []
+          "rerun_characters": [],
+          "banner_image": "https://i.urusai.cc/1ZCrj.jpg",
+          "banner_image_source": "https://disp.cc/b/ACG/imn2"
         },
         {
           "label": "限時招募復刻",
@@ -440,7 +444,9 @@
           "source": "https://nikke.hotcool.tw/m/News_detail-251",
           "rerun_characters": [
             "迪塞爾：冬日甜心"
-          ]
+          ],
+          "banner_image": "https://o.qoo-img.com/storage.qoo-img.com/cimg/note/2025/11/27/7a1b892ea70a3cb5000582a3d3b43c18.jpg",
+          "banner_image_source": "https://m-apps.qoo-app.com/en-US/app-note/7665"
         },
         {
           "label": "限時招募復刻",
@@ -450,7 +456,9 @@
           "source": "https://nikke.hotcool.tw/m/News_detail-251",
           "rerun_characters": [
             "布麗德：靜默軌道"
-          ]
+          ],
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-f120f14d2f1bda28372c9f4b4a5c040b-1920x1080.jpg",
+          "banner_image_source": "https://gamehack.jp/360620/"
         }
       ]
     }
