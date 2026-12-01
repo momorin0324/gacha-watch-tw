@@ -2551,6 +2551,18 @@
         "end_date": "2023-08-03 03:59",
         "timing_source": "https://nikke.hotcool.tw/News_detail-32",
         "timing_note": "台港澳官方維護完成公告直接標示 UTC+8，收池秒數59；實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "再見海水|2023-08-03|阿妮斯：閃耀夏日": {
+        "start_date": "2023-08-03（維護結束後）",
+        "end_date": "2023-08-24 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-34",
+        "timing_note": "台港澳官方8/8修訂公告 UTC+8；收池秒數59。實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "再見海水|2023-08-03|海倫：海藍寶石": {
+        "start_date": "2023-08-10 04:00",
+        "end_date": "2023-08-31 22:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-34",
+        "timing_note": "台港澳官方8/8修訂公告 UTC+8；收池秒數59。原始時間一致。已與 main 原始卡池鍵交叉核對。"
       }
     }
   }
