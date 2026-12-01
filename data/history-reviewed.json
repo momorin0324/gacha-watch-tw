@@ -2581,6 +2581,24 @@
         "end_date": "2023-10-05 03:59",
         "timing_source": "https://nikke.hotcool.tw/News_detail-49",
         "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "炫目邱比特|2023-10-05|娜嘉": {
+        "start_date": "2023-10-05 11:00",
+        "end_date": "2023-10-19 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-52",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原始時間一致。已與 main 原始卡池鍵交叉核對。"
+      },
+      "炫目邱比特|2023-10-05|蒂亞": {
+        "start_date": "2023-10-12 04:00",
+        "end_date": "2023-10-26 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-52",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原始時間一致。已與 main 原始卡池鍵交叉核對。"
+      },
+      "招募紀錄|2023-10-19|基里": {
+        "start_date": "2023-10-19（維護結束後）",
+        "end_date": "2023-11-01 22:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-53",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
       }
     }
   }
