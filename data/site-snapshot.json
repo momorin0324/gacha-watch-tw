@@ -271,7 +271,7 @@
           "status": "維護更新後開池，卡池海報待補",
           "source": "https://x.com/NTE_ZH/status/2127221079248974156",
           "rerun_characters": [],
-          "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
+          "maintenance_source": "https://x.com/NTE_ZH/status/2127613661770666421",
           "four_star": "哈尼婭、海月、翳",
           "weapons": "虛線彼方",
           "weapon_source": "https://x.com/NTE_ZH/status/2127224848262844861"
@@ -286,12 +286,13 @@
           "rerun_characters": [
             "卡厄斯"
           ],
-          "status": "維護更新後開池，復刻海報待補"
+          "status": "維護更新後開池，復刻海報待補",
+          "maintenance_source": "https://x.com/NTE_ZH/status/2127613661770666421"
         }
       ],
       "next": "待官方公布",
       "date": null,
-      "status": "12/2 06:00～11:00 停服維護",
+      "status": "12/2 06:00～11:00 預定停服維護，實際結束依進度",
       "special_banners": [
         {
           "label": "當前招募一復刻",
@@ -726,6 +727,17 @@
           ],
           "banner_image": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-f120f14d2f1bda28372c9f4b4a5c040b-1920x1080.jpg",
           "banner_image_source": "https://gamehack.jp/360620/"
+        },
+        {
+          "label": "限定時裝抽取",
+          "characters": "羅珊娜－紗隱牡丹",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2026-12-31T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/News_detail-251",
+          "rerun_characters": [],
+          "banner_image": "https://i.urusai.cc/crtKg.jpg",
+          "banner_image_source": "https://disp.cc/b/ACG/imql",
+          "status": "同款限定時裝的繁中官方預告圖；抽取使用專用道具「黑牡丹」"
         }
       ]
     }
