@@ -2485,6 +2485,24 @@
         "end_date": "2023-04-13 03:59",
         "timing_source": "https://nikke.hotcool.tw/impt_5395.html",
         "timing_note": "台港澳官方維護完成公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實，不採原資料17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "殺戮執照|2023-04-13|D": {
+        "start_date": "2023-04-13（維護結束後）",
+        "end_date": "2023-04-27 03:59",
+        "timing_source": "https://nikke.hotcool.tw/impt_5563_3dYOGvFZIJAb.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實；已與 main 原始卡池鍵交叉核對。"
+      },
+      "殺戮執照|2023-04-13|愛麗絲": {
+        "start_date": "2023-04-13（維護結束後）",
+        "end_date": "2023-04-27 03:59",
+        "timing_source": "https://nikke.hotcool.tw/impt_5563_3dYOGvFZIJAb.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實；已與 main 原始卡池鍵交叉核對。"
+      },
+      "招募紀錄|2023-04-27|桃樂絲": {
+        "start_date": "2023-04-27（維護結束後）",
+        "end_date": "2023-05-18 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/impt_5656_oKI0WR5o3dbB.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實；已與 main 原始卡池鍵交叉核對。"
       }
     }
   }
