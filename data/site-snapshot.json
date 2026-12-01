@@ -370,7 +370,7 @@
       "current": "Cheer On! 加油！",
       "next": "3.5 週年",
       "date": "2026-12-03",
-      "status": "官方周年專頁已公開；各池時間依開發者筆記",
+      "status": "12/3 05:50–11:25 預定停服維護，3.5 週年與首批卡池於維護後開放",
       "source": "https://bannerhistory.app/tw/bd2-pickup-history",
       "next_phases": [
         {
@@ -598,7 +598,8 @@
           "status": "當期卡池海報待補",
           "weapons": "Soul Curtana"
         }
-      ]
+      ],
+      "next_version_source": "https://t.co/2ikGO4EXNU"
     },
     "gfl2": {
       "for_version": "二週年",
