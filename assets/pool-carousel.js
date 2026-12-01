@@ -898,7 +898,12 @@ function estimatedUpdate(game, today) {
   const renderSite = window.render;
   window.render = function () {
     seed.forEach(arrangeBanners);
-    return renderSite();
+    const result = renderSite();
+    for (const option of app.querySelectorAll('#filter option')) {
+      const game = seed.find(entry => entry.id === option.value);
+      if (game) option.textContent = game.name;
+    }
+    return result;
   };
 
   fetch('./data/site-snapshot.json', { cache: 'no-cache' }).then(async response => {
