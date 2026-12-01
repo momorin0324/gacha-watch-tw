@@ -2599,6 +2599,34 @@
         "end_date": "2023-11-01 22:59",
         "timing_source": "https://nikke.hotcool.tw/News_detail-53",
         "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "招募紀錄|2023-11-02|小紅帽": {
+        "start_date": "2023-11-02（維護結束後）",
+        "end_date": "2023-11-23 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-56",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "招募紀錄|2023-11-23|託比": {
+        "start_date": "2023-11-23（維護結束後）",
+        "end_date": "2023-12-07 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-62",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "NEVERLAND|2023-12-07|魯德米拉：冬日之主": {
+        "start_date": "2023-12-07（維護結束後）",
+        "end_date": "2023-12-28 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-64",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "NEVERLAND|2023-12-07|米卡：雪地夥伴": {
+        "start_date": "2023-12-14 04:00",
+        "end_date": "2023-12-31 22:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-64",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原始時間一致。已與 main 原始卡池鍵交叉核對。"
+      },
+      "招募紀錄|2023-11-02|白雪公主：純真年代": {
+        "timing_source": "https://nikke.hotcool.tw/News_detail-56",
+        "timing_note": "官方明確說明此角色為週年活動及登入獎勵，非特殊招募。原始紀錄誤列特殊招募；待整合時排除該卡池，不將活動時間當作招募時間。"
       }
     }
   }
