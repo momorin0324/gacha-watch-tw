@@ -136,7 +136,7 @@
       "for_version": "3.3",
       "next": "3.4",
       "date": "2026-12-02",
-      "status": "12/2 06:00 開始維護，預估約 5 小時",
+      "status": "12/2 06:00 開始維護，預估約 5 小時；3.4 於 2027/1/13 06:00 結束",
       "preview_url": "https://zenless.hoyoverse.com/zh-tw/news/167399",
       "next_phases": [
         {
@@ -201,7 +201,9 @@
           "banner_image": "assets/pool-art/discovered/zzz-ef90693b4ea8956f8b95.webp"
         }
       },
-      "next_version_source": "https://zenless.hoyoverse.com/zh-tw/news/167400"
+      "next_version_source": "https://zenless.hoyoverse.com/zh-tw/news/167400",
+      "next_version_end": "2027-01-13T06:00:00+08:00",
+      "next_version_end_source": "https://store.steampowered.com/news/app/4162040/view/667252863011917055"
     },
     "wuwa": {
       "for_version": "3.8",
