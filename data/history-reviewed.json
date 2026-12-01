@@ -2521,6 +2521,24 @@
         "end_date": "2023-06-08 03:59",
         "timing_source": "https://nikke.hotcool.tw/m/impt_5759_EUjqR1XgqXAp.html",
         "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原始時間一致。已與 main 原始卡池鍵交叉核對。"
+      },
+      "招募紀錄|2023-06-01|羅珊娜": {
+        "start_date": "2023-06-01（維護結束後）",
+        "end_date": "2023-06-15 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-12",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "藍水島|2023-06-15|梅里：海灣女神": {
+        "start_date": "2023-06-15（維護結束後）",
+        "end_date": "2023-07-06 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-17",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "藍水島|2023-06-15|尼恩：藍色海洋": {
+        "start_date": "2023-06-22 04:00",
+        "end_date": "2023-07-13 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-17",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原始時間一致。已與 main 原始卡池鍵交叉核對。"
       }
     }
   }
