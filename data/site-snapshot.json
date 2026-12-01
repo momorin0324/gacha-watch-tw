@@ -268,13 +268,15 @@
           "characters": "Exe",
           "start": "2026-12-02（維護更新後）",
           "end": "2026-12-23 05:59",
-          "status": "維護更新後開池，卡池海報待補",
+          "status": "維護更新後開池；Exe 時裝「藍雪」可從棋盤或讀數禮遇取得。",
           "source": "https://x.com/NTE_ZH/status/2127221079248974156",
           "rerun_characters": [],
           "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
           "four_star": "哈尼婭、海月、翳",
           "weapons": "虛線彼方",
-          "weapon_source": "https://x.com/NTE_ZH/status/2127224848262844861"
+          "weapon_source": "https://x.com/NTE_ZH/status/2127224848262844861",
+          "banner_image": "https://pbs.twimg.com/media/HYHptmTbMAEVsXr.jpg",
+          "banner_source": "https://x.com/NTE_ZH/status/2127221079248974156"
         },
         {
           "label": "無歸路",
@@ -286,10 +288,12 @@
           "rerun_characters": [
             "卡厄斯"
           ],
-          "status": "同池 A 級：哈尼婭、海月、翳。棋盤及沉霧禮遇可取得卡厄斯時裝「放晴日」。復刻海報待補。",
+          "status": "同池 A 級：哈尼婭、海月、翳。棋盤及沉霧禮遇可取得卡厄斯時裝「放晴日」。",
           "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
           "four_star": "哈尼婭、海月、翳",
-          "details_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html"
+          "details_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
+          "banner_image": "https://pbs.twimg.com/media/HYHxNO1awAABoN9.jpg",
+          "banner_source": "https://x.com/NTE_ZH/status/2127251272038551796"
         }
       ],
       "next": "待官方公布",
