@@ -39,8 +39,476 @@
     },
     {
       "game": "nikke",
+      "title": "重要 07-25 7月25日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-101",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 08-05 8月8日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-102",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 08-19 8月22日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-103",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 08-22 8月22日更新改善事項",
+      "url": "https://nikke.hotcool.tw/News_detail-104",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 09-16 9月19日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-106",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 09-19 9月19日更新改善事項",
+      "url": "https://nikke.hotcool.tw/News_detail-107",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 10-01 10月3日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-108",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 10-14 10月17日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-109",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 10-28 10月31日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-110",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 10-31 10月31日更新改善事項",
+      "url": "https://nikke.hotcool.tw/News_detail-111",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 10-31 10月31日更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-113",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 11-05 11月7日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-114",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 11-18 11月21日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-115",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 12-02 12月5日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-116",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 12-05 12月5日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-117",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 12-06 12月6日更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-120",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 12-24 12月26日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-121",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 12-26 12月26日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-123",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 01-13 1月16日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-124",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 01-16 1月16日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-125",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 01-21 1月23日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-127",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 02-17 2月20日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-129",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 02-20 2月20日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-130",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 03-10 3月13日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-132",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 03-24 3月27日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-133",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 03-28 3月27日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-134",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 04-07 4月10日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-136",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 04-21 4月24日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-137",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 04-24 4月24日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-138",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 05-12 5月15日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-139",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 05-15 5月15日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-140",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 05-26 5月29日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-142",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 06-09 6月12日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-143",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 06-12 6月12日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-144",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 06-24 6月24日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-146",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 06-30 7月3日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-147",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 07-14 7月17日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-150",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 07-17 7月17日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-152",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 08-04 8月7日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-153",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 08-07 8月7日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-154",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 09-01 9月4日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-157",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 09-04 9月4日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-158",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 09-22 9月24日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-160",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 09-24 9月24日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-162",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 10-13 10月16日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-164",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 10-27 10月30日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-165",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 10-30 10月30日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-167",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 11-17 11月20日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-169",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 12-01 12月4日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-171",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 12-04 12月4日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-172",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 12-29 12月30日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-175",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 12-30 12月30日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-176",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 01-12 1月15日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-179",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 01-26 1月29日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-182",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 01-29 1月29日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-183",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 02-09 2月12日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-184",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 02-12 2月12日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-185",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 03-02 3月5日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-187",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 03-16 3月19日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-189",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 03-19 3月19日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-190",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 04-01 愚人節活動",
+      "url": "https://nikke.hotcool.tw/News_detail-192",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 04-06 4月9日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-193",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 04-20 4月23日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-194",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 04-23 4月23日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-196",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 05-11 5月14日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-198",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 05-14 5月14日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-199",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 05-25 5月28日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-201",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 06-08 6月11日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-203",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 06-11 6月11日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-204",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 06-29 7月2日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-208",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 07-02 7月2日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-209",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 07-20 7月23日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-211",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 07-23 7月23日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-212",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 08-10 8月13日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-214",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 08-13 8月13日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-215",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 08-31 9月3日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-218",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 09-03 9月3日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-219",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
       "title": "2026.09.14 9月17日版本更新公告",
       "url": "https://nikke.hotcool.tw/News_detail-223",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 09-17 9月17日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-226",
       "status": "pending_review"
     },
     {
@@ -53,6 +521,12 @@
       "game": "nikke",
       "title": "2026.10.26 10月29日版本更新公告",
       "url": "https://nikke.hotcool.tw/News_detail-237",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 10-29 10月29日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-238",
       "status": "pending_review"
     },
     {
@@ -81,8 +555,128 @@
     },
     {
       "game": "nikke",
+      "title": "重要 02-05 2月5日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-76",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 02-19 2月22日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-77",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 03-04 3月7日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-79",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 03-07 3月7日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-80",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 03-18 3月21日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-81",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 03-21 3月21日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-82",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 04-08 4月11日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-85",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 04-11 4月11日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-86",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 04-22 4月25日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-87",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 05-13 5月16日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-91",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 05-27 5月30日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-93",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 05-30 5月30日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-94",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 06-17 6月20日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-95",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 07-01 7月4日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-96",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 07-04 7月4日更新改善項目",
+      "url": "https://nikke.hotcool.tw/News_detail-97",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
+      "title": "重要 07-22 7月25日版本更新公告",
+      "url": "https://nikke.hotcool.tw/News_detail-99",
+      "status": "pending_review"
+    },
+    {
+      "game": "nikke",
       "title": "2023.03.15 台灣區限定GASH儲值回饋!珠寶88顆送給你💎💎",
       "url": "https://nikke.hotcool.tw/act_5366_2jtpmOglooCq.html",
+      "status": "pending_review"
+    },
+    {
+      "game": "nte",
+      "title": "《異環》1.5版本創作徵集活動！ 親愛的鑒定師~ 《異環》1.5版本創作徵集活動現已開啟！投稿獲取方斯，還有機會贏取6480環石！快來參與~ 2026-11-05 活動",
+      "url": "https://nte.iwplay.com.tw/news/view/20261105/9ba7793e.html",
+      "status": "pending_review"
+    },
+    {
+      "game": "nte",
+      "title": "《異環》1.5版本Twitch實況觀賞派對活動 鑒定師你好~ 《異環》1.5版本「致電，空想迷數」Twitch實況觀賞派對活動！現已正式開啟！ 2026-11-11 活動",
+      "url": "https://nte.iwplay.com.tw/news/view/20261111/0fa37349.html",
+      "status": "pending_review"
+    },
+    {
+      "game": "nte",
+      "title": "《異環》×《燒肉Smile》餐飲主題合作登場！ ✦活動期間｜2026.12.02（三）- 12.29（二） ✦活動網頁｜https://nte.iwplay.com.tw/events/ntesmile/index.html 2026-11-26 活動",
+      "url": "https://nte.iwplay.com.tw/news/view/20261126/e06f83e1.html",
+      "status": "pending_review"
+    },
+    {
+      "game": "nte",
+      "title": "《異環》12月02日停服維護公告 親愛的鑒定師： 為了給各位鑒定師帶來更好的遊戲體驗，《異環》將於12月2日06:00 - 11:00(UTC+8)進行停服維護。12月2日05:30(UTC+8)起將暫時關閉「粉爪大劫案」玩法入口，維護完成後將重新開放。維護期間您將暫時無法登入遊戲。維護完成後，請重新啟動遊戲以完成內容更新。由此給各位鑒定師帶來的不便，我們深感歉意！ 2026-12-01 系統",
+      "url": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
       "status": "pending_review"
     }
   ]
