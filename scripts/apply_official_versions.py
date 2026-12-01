@@ -119,6 +119,16 @@ def merge_verified_releases(doc, feed, now):
         game = games.setdefault(game_id, {"id": game_id})
         current = game.get("current_version") or {}
         upcoming = game.get("next_version") or {}
+        current_patch = entries.get("current_version") or {}
+        if (valid_version(current) and valid_version(current_patch)
+                and current["version"] == current_patch["version"]
+                and timestamp(current["start"]) == timestamp(current_patch["start"])):
+            game["current_version"] = merge_release(current, current_patch)
+        elif not valid_version(current) and valid_version(current_patch):
+            start = timestamp(current_patch["start"])
+            end = timestamp(current_patch.get("end"))
+            if start <= now and end and now < end:
+                game["current_version"] = current = merge_release({}, current_patch)
         record = entries.get("next_version")
         if valid_version(record):
             start = timestamp(record["start"])
