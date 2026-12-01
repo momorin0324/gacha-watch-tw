@@ -2539,6 +2539,18 @@
         "end_date": "2023-07-13 03:59",
         "timing_source": "https://nikke.hotcool.tw/News_detail-17",
         "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原始時間一致。已與 main 原始卡池鍵交叉核對。"
+      },
+      "招募紀錄|2023-07-06|尼羅": {
+        "start_date": "2023-07-06（維護結束後）",
+        "end_date": "2023-07-20 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-28",
+        "timing_note": "台港澳官方維護完成公告直接標示 UTC+8，收池秒數59；實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "招募紀錄|2023-07-20|馬斯特": {
+        "start_date": "2023-07-20（維護結束後）",
+        "end_date": "2023-08-03 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-32",
+        "timing_note": "台港澳官方維護完成公告直接標示 UTC+8，收池秒數59；實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
       }
     }
   }
