@@ -90,6 +90,42 @@
           "source": "https://www.taptap.cn/moment/868905398936014841?group_id=311675",
           "four_star": "艾絲妲、玲可、馭空",
           "weapons": "當第一聲「阿哈」響起"
+        },
+        {
+          "label": "4.7 下半復刻",
+          "characters": "黃泉",
+          "start": "2026-12-02T12:00:00+08:00",
+          "end": "2026-12-22T15:00:00+08:00",
+          "weapons": "行於流逝的岸",
+          "four_star": "艾絲妲、玲可、馭空",
+          "rerun_characters": [
+            "黃泉"
+          ],
+          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw"
+        },
+        {
+          "label": "4.7 下半復刻",
+          "characters": "丹恆・飲月",
+          "start": "2026-12-02T12:00:00+08:00",
+          "end": "2026-12-22T15:00:00+08:00",
+          "weapons": "比陽光更明亮的",
+          "four_star": "艾絲妲、玲可、馭空",
+          "rerun_characters": [
+            "丹恆・飲月"
+          ],
+          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw"
+        },
+        {
+          "label": "4.7 下半復刻",
+          "characters": "景元",
+          "start": "2026-12-02T12:00:00+08:00",
+          "end": "2026-12-22T15:00:00+08:00",
+          "weapons": "拂曉之前",
+          "four_star": "艾絲妲、玲可、馭空",
+          "rerun_characters": [
+            "景元"
+          ],
+          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw"
         }
       ],
       "next": "待官方公布",
@@ -100,7 +136,7 @@
       "for_version": "3.3",
       "next": "3.4",
       "date": "2026-12-02",
-      "status": "官方前瞻已公布",
+      "status": "12/2 06:00 開始維護，預估約 5 小時",
       "preview_url": "https://zenless.hoyoverse.com/zh-tw/news/167399",
       "next_phases": [
         {
@@ -221,14 +257,15 @@
           "characters": "Exe",
           "start": "2026-12-02",
           "end": "2026-12-23 05:59",
-          "status": "前瞻整理；開池時刻以台港澳公告為準",
+          "status": "12/2 06:00～11:00 停服維護；開池時刻依官方公告",
           "source": "https://ntegame.net/guides/version-1-5-preview/",
-          "rerun_characters": []
+          "rerun_characters": [],
+          "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html"
         }
       ],
       "next": "待官方公布",
       "date": null,
-      "status": "待官方公布"
+      "status": "12/2 06:00～11:00 停服維護"
     },
     "promilia": {
       "for_version": "公測前",
@@ -269,7 +306,10 @@
       "for_version": "未開服",
       "next": "全球公測",
       "date": "2026-12-14",
-      "status": "官網公布日期；開服時刻及卡池待公布"
+      "status": "官網公布日期；開服時刻及卡池待公布",
+      "preview_date": "2026-12-05 19:00",
+      "preview_url": "https://live.bilibili.com/1722167546",
+      "preview_source": "https://www.taptap.cn/moment/875471442320294489"
     },
     "bd2": {
       "for_version": "營運中",
@@ -372,9 +412,47 @@
           "rerun_characters": []
         }
       ],
-      "next": "待官方公布",
-      "date": null,
-      "status": "待官方公布"
+      "next": "A.C.P.U.! HO HO HOLD IT!",
+      "date": "2026-12-03",
+      "status": "12/3 10:00～17:00 預計維護，首批招募於維護後開始",
+      "next_phases": [
+        {
+          "label": "限時招募",
+          "characters": "布蕾德：聖誕蛋糕",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2026-12-24T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/m/News_detail-251",
+          "rerun_characters": []
+        },
+        {
+          "label": "限時招募",
+          "characters": "基里：眼花魯道夫",
+          "start": "2026-12-10T04:00:00+08:00",
+          "end": "2026-12-31T22:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/m/News_detail-251",
+          "rerun_characters": []
+        },
+        {
+          "label": "限時招募復刻",
+          "characters": "迪塞爾：冬日甜心",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2026-12-24T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/m/News_detail-251",
+          "rerun_characters": [
+            "迪塞爾：冬日甜心"
+          ]
+        },
+        {
+          "label": "限時招募復刻",
+          "characters": "布麗德：靜默軌道",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2026-12-24T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/m/News_detail-251",
+          "rerun_characters": [
+            "布麗德：靜默軌道"
+          ]
+        }
+      ]
     }
   }
 }
