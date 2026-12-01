@@ -2503,6 +2503,24 @@
         "end_date": "2023-05-18 03:59",
         "timing_source": "https://nikke.hotcool.tw/m/impt_5656_oKI0WR5o3dbB.html",
         "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實；已與 main 原始卡池鍵交叉核對。"
+      },
+      "招募紀錄|2023-03-15|餅乾": {
+        "start_date": "2023-03-15（維護結束後）",
+        "end_date": "2023-03-30 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/impt_5365.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。預計維護至14:00，實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "兔女郎×兔女郎|2023-05-18|布蘭兒": {
+        "start_date": "2023-05-18（維護結束後）",
+        "end_date": "2023-06-01 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/impt_5759_EUjqR1XgqXAp.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實。已與 main 原始卡池鍵交叉核對。"
+      },
+      "兔女郎×兔女郎|2023-05-18|諾亞爾": {
+        "start_date": "2023-05-25 04:00",
+        "end_date": "2023-06-08 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/impt_5759_EUjqR1XgqXAp.html",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原始時間一致。已與 main 原始卡池鍵交叉核對。"
       }
     }
   }
