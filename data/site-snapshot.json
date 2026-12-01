@@ -142,11 +142,21 @@
         {
           "label": "上半限時調頻",
           "characters": "挽晝",
-          "start": "2026-12-02 11:00",
+          "start": "2026-12-02（版本更新後）",
           "end": "2027-01-12 14:59",
-          "source": "https://zenless.hoyoverse.com/zh-tw/news/167400",
-          "status": "起訖時間依 BannerHistory（台灣時間）",
-          "timing_source": "https://bannerhistory.app/tw/zzz-pickup-history"
+          "source": "https://x.com/ZZZ_CHT/status/2127253789467914250",
+          "status": "2026-12-02 06:00 開始維護，官方預估約 5 小時，開池時刻待公布",
+          "weapons": "蜃炎夢火",
+          "weapon_source": "https://x.com/ZZZ_CHT/status/2126979482242134136"
+        },
+        {
+          "label": "聯動限時調頻",
+          "characters": "知更鳥",
+          "start": "2026-12-02（版本更新後）",
+          "end": "2027-01-12 14:59",
+          "weapons": "星韻流彩",
+          "source": "https://x.com/ZZZ_CHT/status/2126617094049370231",
+          "banner_image": "assets/pool-art/discovered/zzz-ef90693b4ea8956f8b95.webp"
         },
         {
           "label": "聯動限時調頻",
@@ -191,7 +201,6 @@
           "banner_image": "assets/pool-art/discovered/zzz-ef90693b4ea8956f8b95.webp"
         }
       },
-      "next_version_start": "2026-12-02T11:00:00+08:00",
       "next_version_source": "https://zenless.hoyoverse.com/zh-tw/news/167400"
     },
     "wuwa": {
@@ -250,17 +259,34 @@
           "end": "2026-12-02 05:59",
           "status": "台港澳官方更新公告確認",
           "source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html",
-          "rerun_characters": []
+          "rerun_characters": [],
+          "weapons": "靜候彩鈴",
+          "weapon_source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html"
         },
         {
-          "label": "當前招募二",
+          "label": "離線的算式",
           "characters": "Exe",
-          "start": "2026-12-02",
+          "start": "2026-12-02（維護更新後）",
           "end": "2026-12-23 05:59",
-          "status": "12/2 06:00～11:00 停服維護；開池時刻依官方公告",
-          "source": "https://ntegame.net/guides/version-1-5-preview/",
+          "status": "維護更新後開池，卡池海報待補",
+          "source": "https://x.com/NTE_ZH/status/2127221079248974156",
           "rerun_characters": [],
-          "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html"
+          "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
+          "four_star": "哈尼婭、海月、翳",
+          "weapons": "虛線彼方",
+          "weapon_source": "https://x.com/NTE_ZH/status/2127224848262844861"
+        },
+        {
+          "label": "無歸路",
+          "characters": "卡厄斯",
+          "start": "2026-12-02（維護更新後）",
+          "end": "2026-12-23 05:59",
+          "weapons": "眾人追尋之物",
+          "source": "https://x.com/NTE_ZH/status/2127251272038551796",
+          "rerun_characters": [
+            "卡厄斯"
+          ],
+          "status": "維護更新後開池，復刻海報待補"
         }
       ],
       "next": "待官方公布",
