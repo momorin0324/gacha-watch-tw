@@ -1,83 +1,115 @@
 {
   "schema": 1,
-  "description": "Official announcement discovery only; not a verified gacha feed.",
+  "description": "使用者指定的官方公告與前瞻來源。每小時依各遊戲列出的管道追蹤。",
   "sources": [
     {
       "id": "genshin",
       "name": "原神",
       "url": "https://genshin.hoyoverse.com/zh-tw/news",
       "domain": "genshin.hoyoverse.com",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/Genshinimpact.tw",
+      "youtube": "https://www.youtube.com/@Genshinimpact_ZH",
+      "bilibili": "https://space.bilibili.com/401742377"
     },
     {
       "id": "hsr",
       "name": "崩壞：星穹鐵道",
       "url": "https://hsr.hoyoverse.com/zh-tw/news",
       "domain": "hsr.hoyoverse.com",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/HonkaiStarRail.CHT",
+      "youtube": "https://www.youtube.com/@HonkaiStarRail_ZH",
+      "bilibili": "https://space.bilibili.com/1340190821"
     },
     {
       "id": "zzz",
       "name": "絕區零",
-      "url": "https://zenless.hoyoverse.com/en-us/news",
+      "url": "https://zenless.hoyoverse.com/zh-tw/news",
       "domain": "zenless.hoyoverse.com",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/ZZZ.Official.CHT",
+      "youtube": "https://www.youtube.com/@ZZZ_CHT",
+      "bilibili": "https://space.bilibili.com/1636034895"
     },
     {
       "id": "wuwa",
       "name": "鳴潮",
-      "url": "https://wutheringwaves.kurogames.com/zh-tw/main/news",
+      "url": "https://wutheringwaves.kurogames.com/zh-tw/main#news",
       "domain": "wutheringwaves.kurogames.com",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/WutheringWaves.ZH",
+      "youtube": "https://www.youtube.com/@WutheringWaves.ZH.official",
+      "bilibili": "https://space.bilibili.com/1955897084"
     },
     {
       "id": "endfield",
       "name": "明日方舟：終末地",
-      "url": "https://endfield.gryphline.com/zh-tw/news",
+      "url": "https://endfield.gryphline.com/zh-tw#notice",
       "domain": "endfield.gryphline.com",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/ArknightsEndfieldZHT",
+      "youtube": "https://www.youtube.com/@arknightsendfieldCHT",
+      "bilibili": "https://space.bilibili.com/1265652806"
     },
     {
       "id": "nte",
       "name": "異環",
-      "url": "https://nte.iwplay.com.tw/index.html",
+      "url": "https://nte.iwplay.com.tw/news/list_1.html",
       "domain": "nte.iwplay.com.tw",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/nte.iwplay",
+      "youtube": "https://www.youtube.com/@NTE_ZH",
+      "bilibili": "https://space.bilibili.com/3546636978489848"
     },
     {
       "id": "promilia",
       "name": "藍色星原：旅謠",
-      "url": "https://azurpromilia.jimi-global.com/home/",
+      "url": "https://azurpromilia.jimi-global.com/home/news/",
       "domain": "azurpromilia.jimi-global.com",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/AzurPromiliaTC",
+      "youtube": "https://www.youtube.com/@AzurPromiliaTC",
+      "bilibili": "https://space.bilibili.com/3546569016085336"
     },
     {
       "id": "silver",
       "name": "白銀之城",
       "url": "https://silverpalace.elementagames.com/zh-tw/news",
       "domain": "silverpalace.elementagames.com",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/SilverPalaceCHT",
+      "youtube": "https://www.youtube.com/@SilverPalace_CHT",
+      "bilibili": "https://space.bilibili.com/3546879304403742"
     },
     {
       "id": "bd2",
       "name": "棕色塵埃2",
-      "url": "https://www.browndust2.com/zh-tw/news?page=1&type=dev_note",
+      "url": "https://www.browndust2.com/zh-tw/news",
       "domain": "www.browndust2.com",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/BrownDust2.tc.official",
+      "youtube": "https://www.youtube.com/@browndust2_tw",
+      "twitter": "https://x.com/BROWNDUST2_TC"
     },
     {
       "id": "gfl2",
       "name": "少女前線2：追放",
       "url": "https://gf2.haoplay.com/tw/",
       "domain": "gf2.haoplay.com",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/EXILIUMTW",
+      "youtube": "https://www.youtube.com/@EXILIUMTW",
+      "bilibili": "https://space.bilibili.com/697654195"
     },
     {
       "id": "nikke",
       "name": "勝利女神：妮姬",
-      "url": "https://nikke.hotcool.tw/",
+      "url": "https://nikke.hotcool.tw/news.html",
       "domain": "nikke.hotcool.tw",
-      "enabled": true
+      "enabled": true,
+      "facebook": "https://www.facebook.com/TW.NIKKE",
+      "youtube": "https://www.youtube.com/@NIKKE_TW"
     }
   ],
   "hoyolab": {
