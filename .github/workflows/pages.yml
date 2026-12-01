@@ -21,6 +21,17 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Use game names in the overview filter
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          page = Path("index.html")
+          template = page.read_text(encoding="utf-8")
+          suffix = "${['bd2','gfl2','nikke'].includes(g.id)?'（待後續更新）':''}"
+          selector = '${e(g.name)}' + suffix + '</option>'
+          page.write_text(template.replace(selector, '${e(g.name)}</option>'), encoding="utf-8")
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
