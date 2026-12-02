@@ -2775,6 +2775,30 @@
         "end_date": "2024-08-21 22:59",
         "timing_source": "https://nikke.hotcool.tw/m/News_detail-102",
         "timing_note": "台港澳官方第1.1節；UTC+9轉UTC+8，收池秒數59。已與 main 原始卡池鍵核對。實際開池時分未核實，不採原17:00。"
+      },
+      "新世紀福音戰士|2024-08-22|明日香": {
+        "start_date": "2024-08-22（維護結束後）",
+        "end_date": "2024-09-19 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/News_detail-103",
+        "timing_note": "台港澳官方公告第1.1；實際開池時分未核實，不採原17:00。 UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "新世紀福音戰士|2024-08-22|綾波麗": {
+        "start_date": "2024-08-29 04:00",
+        "end_date": "2024-09-19 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/News_detail-103",
+        "timing_note": "台港澳官方公告第1.2；台港澳官方角色名為零，既有鍵保留供合併匹配，最終顯示名稱應修正。 UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "新世紀福音戰士|2024-08-22|真理": {
+        "start_date": "2024-09-05 04:00",
+        "end_date": "2024-09-19 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/News_detail-103",
+        "timing_note": "台港澳官方公告第1.3；原始時間一致。 UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "招募紀錄|2024-09-19|露姬": {
+        "start_date": "2024-09-19（維護結束後）",
+        "end_date": "2024-10-03 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/News_detail-106",
+        "timing_note": "台港澳官方公告第1.1；實際開池時分未核實，不採原17:00。 UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
       }
     }
   }
