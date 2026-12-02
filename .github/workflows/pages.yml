@@ -29,13 +29,20 @@ jobs:
       - name: Use game names in the overview filter
         run: |
           python - <<'PY'
+          from hashlib import sha256
           from pathlib import Path
+          import re
 
           page = Path("index.html")
           template = page.read_text(encoding="utf-8")
           suffix = "${['bd2','gfl2','nikke'].includes(g.id)?'（待後續更新）':''}"
           selector = '${e(g.name)}' + suffix + '</option>'
-          page.write_text(template.replace(selector, '${e(g.name)}</option>'), encoding="utf-8")
+          template = template.replace(selector, '${e(g.name)}</option>')
+          script = Path("assets/pool-carousel.js")
+          revision = sha256(script.read_bytes()).hexdigest()[:12]
+          template = re.sub(r'assets/pool-carousel\.js\?v=[^"]+',
+                            f'assets/pool-carousel.js?v={revision}', template)
+          page.write_text(template, encoding="utf-8")
           PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
