@@ -16,6 +16,14 @@
         "url": "https://live.bilibili.com/1722167546",
         "source": "https://www.taptap.cn/moment/875471442320294489"
       }
+    },
+    "genshin": {
+      "upcoming_preview": {
+        "version": "7.3",
+        "start": "2026-12-04T20:00:00+08:00",
+        "url": null,
+        "source": "https://www.hoyolab.com/article/47629506"
+      }
     }
   }
 }
