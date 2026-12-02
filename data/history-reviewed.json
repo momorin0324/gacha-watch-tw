@@ -2721,6 +2721,24 @@
       "招募紀錄|2024-04-25|基洛": {
         "timing_source": "https://nikke.hotcool.tw/m/News_detail-87",
         "timing_note": "官方名稱吉洛；活動贈送角色，官方明確排除特殊招募。原始卡池分類錯誤，最終合併時應排除該招募紀錄，不將活動時間當成卡池時間。"
+      },
+      "2024新年|2023-12-31|紅蓮：暗影": {
+        "start_date": "2023-12-31 23:00",
+        "end_date": "2024-01-18 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-70",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。已與 main 原始卡池鍵交叉核對。原始時間一致。"
+      },
+      "2024新年|2023-12-31|神罰": {
+        "start_date": "2023-12-31 23:00",
+        "end_date": "2024-01-18 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-70",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。已與 main 原始卡池鍵交叉核對。原始時間一致；官方確認復刻。"
+      },
+      "美麗滿拍|2024-07-04|櫻花：夏日綻放": {
+        "start_date": "2024-07-04（維護結束後）",
+        "end_date": "2024-07-25 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/News_detail-96",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。已與 main 原始卡池鍵交叉核對。實際開池時分未核實，不採原17:00。"
       }
     }
   }
