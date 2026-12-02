@@ -576,9 +576,10 @@
           "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
           "rerun_characters": [],
           "status": "使用週年專頁同服裝官方立繪",
-          "weapons": "Crimson Sovereign",
+          "weapons": "深紅君主",
           "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/santavalze/card.png",
-          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/"
+          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/",
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Valze"
         },
         {
           "label": "復刻服裝",
@@ -673,15 +674,17 @@
         },
         {
           "label": "復刻服裝",
-          "characters": "新進職員內布莉斯",
+          "characters": "新進員工內布利斯",
           "start": "2026-12-31（維護後）",
           "end": "2027-02-11（維護前）",
           "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
           "rerun_characters": [
-            "新進職員內布莉斯"
+            "新進員工內布利斯"
           ],
           "status": "當期卡池海報待補",
-          "weapons": "Moon Shadow"
+          "weapons": "月影",
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Nebris?costume=1",
+          "name_source": "https://browndust2-db.souseha.com/tw/characters/Nebris?costume=1"
         },
         {
           "label": "復刻服裝",
@@ -704,8 +707,10 @@
           "end": "2027-01-07 07:59",
           "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
           "rerun_characters": [],
-          "status": "票券售至 2026-12-31 維護前；當期橫幅待補",
-          "pool_type": "costume"
+          "status": "票券售至 2026-12-31 維護前；暫用官方壁紙，當期招募海報待補",
+          "pool_type": "costume",
+          "banner_image": "https://img.4gamers.com.tw/puku-clone-version/1aa91ee33ae66c513cb423c69b87a4d8a71cc7d9.jpg",
+          "banner_image_source": "https://www.4gamers.com.tw/news/detail/83399/brown-dust-2-launches-3-5th-anniversary-website"
         },
         {
           "label": "尊爵不凡造型幸運抽抽樂復刻",
@@ -716,8 +721,10 @@
           "rerun_characters": [
             "神祕兔女郎傑尼斯"
           ],
-          "status": "票券售至 2026-12-31 維護前；當期橫幅待補",
-          "pool_type": "costume"
+          "status": "票券售至 2026-12-31 維護前；暫用官方造型 PV 橫幅，當期招募海報待補",
+          "pool_type": "costume",
+          "banner_image": "https://i.ytimg.com/vi/UCsWOi87D3I/maxresdefault.jpg",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TZXV379E95T4YT7F92CEXB"
         },
         {
           "label": "尊爵不凡造型幸運抽抽樂復刻",
@@ -728,8 +735,10 @@
           "rerun_characters": [
             "永遠的吉祥物尤里"
           ],
-          "status": "票券售至 2026-12-31 維護前；當期橫幅待補",
-          "pool_type": "costume"
+          "status": "票券售至 2026-12-31 維護前；暫用官方造型 PV 橫幅，當期招募海報待補",
+          "pool_type": "costume",
+          "banner_image": "https://i.ytimg.com/vi/iRRe-5B1AZY/maxresdefault.jpg",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8V263RFERCFYR4K1N5T46NW"
         },
         {
           "label": "Step Up 抽抽樂",
