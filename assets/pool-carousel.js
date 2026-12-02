@@ -1,4 +1,4 @@
-function mergeDuplicateBanners(pools) {
+function mergeDuplicateBanners(pools, preferReviewed = false) {
   const nameKey = name => name.normalize('NFKC').replace(/[\s·・•･‧]/g, '');
   const timeKey = time => {
     const value = String(time || '').normalize('NFKC');
@@ -10,6 +10,7 @@ function mergeDuplicateBanners(pools) {
     return { minute, day, text: value.replace(/\s/g, '') };
   };
   const kind = pool => {
+    if (pool.pool_type) return pool.pool_type;
     const label = pool.label || pool.phase || '';
     if (/免費領取|免費獲取|登入贈送/.test(label)) return 'free';
     if (/時裝抽取|服裝抽取/.test(label)) return 'costume';
@@ -29,20 +30,27 @@ function mergeDuplicateBanners(pools) {
   for (const pool of pools) {
     const names = [...new Set(poolNames(pool).map(nameKey))].sort();
     const identity = JSON.stringify([kind(pool), names]);
-    const start = timeKey(pool.start || pool.start_note || pool.start_date);
+    const startValue = pool.start || pool.start_note || pool.start_date;
+    const start = timeKey(startValue);
     const end = timeKey(pool.end || pool.end_note || pool.end_date);
     const previous = names.length && rows.find(row => row.identity === identity &&
       sameTime(start, row.start, true) && (!end.text || !row.end.text || sameTime(end, row.end, false)));
     if (!previous) {
-      rows.push({ pool, names, identity, start, end, exactStart: pool.start });
+      rows.push({ pool, names, identity, start, end, exactStart: startValue });
       continue;
     }
     const fields = Object.fromEntries(Object.entries(pool).filter(([, value]) => value != null && value !== ''));
-    previous.pool = { ...previous.pool, ...fields };
+    if (preferReviewed && previous.start.minute !== null && start.minute === null) {
+      const reviewed = Object.fromEntries(Object.entries(previous.pool).filter(([, value]) => value != null && value !== ''));
+      previous.pool = { ...fields, ...reviewed };
+    } else {
+      previous.pool = { ...previous.pool, ...fields };
+    }
     if (start.minute === null && previous.start.minute !== null) previous.pool.start = previous.exactStart;
     if (start.minute !== null) {
       previous.start = start;
-      previous.exactStart = pool.start;
+      previous.exactStart = startValue;
+      previous.pool.start = startValue;
     }
     if (end.text) previous.end = end;
   }
@@ -554,10 +562,11 @@ function estimatedUpdate(game, today) {
   function archivedPools(entry) {
     const groups = new Map();
     for (const pool of entry.phases || []) {
-      const start = String(displayTime(pool.start || pool.start_date) || '');
-      const end = String(displayTime(pool.end || pool.end_date) || '');
+      const start = String(displayTime(pool.start || pool.start_date || pool.start_note) || '');
+      const end = String(displayTime(pool.end || pool.end_date || pool.end_note) || '');
       const label = String(pool.phase || pool.label || '');
-      const exceptional = entry.game === 'endfield' || pool.pool_type || /自選|集錄|獨立|贈送|特殊/.test(label);
+      const exceptional = entry.game === 'endfield' || pool.pool_type ||
+        /自選|集錄|獨立|免費領取|免費獲取|贈送|特殊|時裝抽取|服裝抽取|武器池|音擎池|裝備池|軍備提升|靈子池/.test(label);
       const key = start && end && !exceptional ? [start, end].join('|') : pool;
       const previous = groups.get(key);
       const names = poolNames(pool);
@@ -582,7 +591,16 @@ function estimatedUpdate(game, today) {
         groups.set(key, { ...pool, five_star: names.join('、'), rerun_characters: reruns, character_art: image });
       }
     }
-    return [...groups.values()];
+    const grouped = [...groups.values()];
+    if (entry.game === 'endfield') return grouped;
+    // The archived feed can describe an opening as "after the update" while
+    // the reviewed record gives the exact time for the same period.
+    return mergeDuplicateBanners(grouped.map(pool => ({
+      ...pool,
+      start: pool.start || pool.start_date || pool.start_note,
+      end: pool.end || pool.end_date || pool.end_note,
+      weapons: /^(待核對|待確認|待補)$/.test(pool.weapons || '') ? undefined : pool.weapons
+    })), true);
   }
 
   function renderHistoryDetails() {
