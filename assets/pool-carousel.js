@@ -1,3 +1,60 @@
+function mergeDuplicateBanners(pools) {
+  const nameKey = name => name.normalize('NFKC').replace(/[\s·・•･‧]/g, '');
+  const timeKey = time => {
+    const value = String(time || '').normalize('NFKC');
+    const normalized = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}(?::\d{2})?$/.test(value)
+      ? value.replace(' ', 'T') + '+08:00' : value;
+    const timestamp = verifiedTime(normalized);
+    const minute = timestamp ? Math.floor(Date.parse(timestamp) / 60000) : null;
+    const day = String(displayTime(timestamp || value) || '').slice(0, 10);
+    return { minute, day, text: value.replace(/\s/g, '') };
+  };
+  const kind = pool => {
+    const label = pool.label || pool.phase || '';
+    if (/免費領取|免費獲取|登入贈送/.test(label)) return 'free';
+    if (/時裝抽取|服裝抽取/.test(label)) return 'costume';
+    if (/自選/.test(label)) return 'selection';
+    if (/武器活動|武器池|音擎池|音擎頻道|裝備池|軍備提升|靈子池|羈點觀測/.test(label)) return 'equipment';
+    return 'recruitment';
+  };
+  const sameTime = (a, b, allowRelative) => {
+    if (!a.text || !b.text) return false;
+    if (a.minute !== null && b.minute !== null) return a.minute === b.minute;
+    if (a.text === b.text) return true;
+    const relative = a.minute === null ? a : b;
+    return allowRelative && a.day === b.day && /^\d{4}-\d\d-\d\d(?:[（(](?:開服|版本更新|維護(?:結束|更新)?|更新)後[）)])?$/.test(relative.text)
+      && (a.minute !== null || b.minute !== null);
+  };
+  const rows = [];
+  for (const pool of pools) {
+    const names = [...new Set(poolNames(pool).map(nameKey))].sort();
+    const identity = JSON.stringify([kind(pool), names]);
+    const start = timeKey(pool.start || pool.start_note || pool.start_date);
+    const end = timeKey(pool.end || pool.end_note || pool.end_date);
+    const previous = names.length && rows.find(row => row.identity === identity &&
+      sameTime(start, row.start, true) && (!end.text || !row.end.text || sameTime(end, row.end, false)));
+    if (!previous) {
+      rows.push({ pool, names, identity, start, end, exactStart: pool.start });
+      continue;
+    }
+    const fields = Object.fromEntries(Object.entries(pool).filter(([, value]) => value != null && value !== ''));
+    previous.pool = { ...previous.pool, ...fields };
+    if (start.minute === null && previous.start.minute !== null) previous.pool.start = previous.exactStart;
+    if (start.minute !== null) {
+      previous.start = start;
+      previous.exactStart = pool.start;
+    }
+    if (end.text) previous.end = end;
+  }
+  return rows.filter(({ pool, names, start, end }) => {
+    if (pool.weapons || names.length < 2) return true;
+    return !names.every(name => rows.some(detail => detail.names.length === 1 && detail.names[0] === name &&
+      detail.pool.weapons && kind(detail.pool) === kind(pool) &&
+      poolIsRerun(detail.pool, poolNames(detail.pool)[0]) === poolIsRerun(pool, poolNames(pool)[0]) &&
+      sameTime(start, detail.start, true) && sameTime(end, detail.end, false)));
+  }).map(row => row.pool);
+}
+
 function poolNames(pool) {
   const value = pool.five_star || pool.characters || '';
   return (Array.isArray(value) ? value : value.split('、')).map(name => name.trim()).filter(Boolean);
@@ -744,7 +801,7 @@ function estimatedUpdate(game, today) {
     if (applied && incoming?.version === game.current) {
       game.source_status = '官方版本公告';
       if (incoming.start_display) game.version_start = incoming.start_display;
-      game.phases = mergeHistoryPhases(displayedPhases, game.phases);
+      game.phases = mergeDuplicateBanners([...displayedPhases, ...game.phases]);
       game.banner = game.phases.map(p => p.characters).join('、') || '待官方公布';
     }
     if (!game.preview_date && patch.upcoming_preview) {
@@ -802,41 +859,6 @@ function estimatedUpdate(game, today) {
     return template.innerHTML;
   };
 
-  function mergeDuplicateBanners(pools) {
-    const nameKey = name => name.normalize('NFKC').replace(/[\s·・•･‧]/g, '');
-    const timeKey = time => {
-      const value = String(time || '');
-      const normalized = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}(?::\d{2})?$/.test(value)
-        ? value.replace(' ', 'T') + '+08:00' : value;
-      const timestamp = verifiedTime(normalized);
-      return timestamp ? Date.parse(timestamp) : value.normalize('NFKC').replace(/\s/g, '');
-    };
-    const groups = new Map();
-    for (const pool of pools) {
-      const names = poolNames(pool).map(nameKey).sort();
-      if (!names.length || !pool.start || !pool.end) {
-        groups.set(pool, { pool, names });
-        continue;
-      }
-      const window = JSON.stringify([timeKey(pool.start), timeKey(pool.end), poolIsRerun(pool, poolNames(pool)[0])]);
-      const key = JSON.stringify([window, names]);
-      const previous = groups.get(key)?.pool;
-      const fields = Object.fromEntries(Object.entries(pool).filter(([, value]) => value != null && value !== ''));
-      groups.set(key, { pool: previous ? { ...previous, ...fields } : pool, names, window });
-    }
-    const rows = [...groups.values()];
-    const singlePools = new Map();
-    for (const { pool, names, window } of rows) {
-      if (window && names.length === 1 && pool.weapons) {
-        if (!singlePools.has(window)) singlePools.set(window, new Set());
-        singlePools.get(window).add(names[0]);
-      }
-    }
-    return rows.filter(({ pool, names, window }) =>
-      pool.weapons || names.length < 2 || !names.every(name => singlePools.get(window)?.has(name))
-    ).map(row => row.pool);
-  }
-
   function arrangeBanners(game) {
     const isRerun = pool => {
       const names = String(pool.characters || '').split('、').map(name => name.trim()).filter(Boolean);
@@ -876,7 +898,7 @@ function estimatedUpdate(game, today) {
           return { ...previous, ...pool, banner_image: pool.banner_image || previous?.banner_image };
         });
       } else {
-        current.phases = current.phases.length ? mergeHistoryPhases(game.phases, current.phases) : [];
+        current.phases = current.phases.length ? mergeDuplicateBanners([...game.phases, ...current.phases]) : [];
       }
     }
     Object.assign(game, current);
