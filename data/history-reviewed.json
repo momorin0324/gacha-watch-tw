@@ -2745,6 +2745,30 @@
         "end_date": "2024-05-16 03:59",
         "timing_source": "https://news.17173.com/content/04242024/004720662.shtml",
         "timing_note": "2024-04-24 官方營運公告轉載，第1.1節，UTC+9轉UTC+8；收池秒數59。已與 main 原始卡池鍵核對。實際開池時分未核實，不採原17:00；台港澳原公告待補。"
+      },
+      "美麗滿拍|2024-07-04|梅里：海灣女神、尼恩：藍色海洋": {
+        "start_date": "2024-07-04（維護結束後）",
+        "end_date": "2024-07-25 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/News_detail-96",
+        "timing_note": "UTC+9轉UTC+8；收池秒數59。已與 main 原始卡池鍵核對。官方第1.3及1.4節確認兩個獨立復刻招募時間相同；實際開池時分未核實。"
+      },
+      "美麗滿拍|2024-07-04|羅珊娜：高雅海洋": {
+        "start_date": "2024-07-11 04:00",
+        "end_date": "2024-08-01 03:59",
+        "timing_source": "https://nikke.hotcool.tw/m/News_detail-96",
+        "timing_note": "UTC+9轉UTC+8；收池秒數59。已與 main 原始卡池鍵核對。官方第1.2節；原始時間一致。"
+      },
+      "招募紀錄|2024-07-25|愛因": {
+        "start_date": "2024-07-25（維護結束後）",
+        "end_date": "2024-08-08 03:59",
+        "timing_source": "https://www.te5.com/yxrb/1256684.html",
+        "timing_note": "UTC+9轉UTC+8；收池秒數59。已與 main 原始卡池鍵核對。版本公告轉載；實際開池時分未核實；台港澳原公告待補。"
+      },
+      "招募紀錄|2024-07-25|阿妮斯：閃耀夏日、海倫：海藍寶石": {
+        "start_date": "2024-07-25（維護結束後）",
+        "end_date": "2024-08-15 03:59",
+        "timing_source": "https://www.te5.com/yxrb/1256684.html",
+        "timing_note": "UTC+9轉UTC+8；收池秒數59。已與 main 原始卡池鍵核對。版本公告轉載確認兩個獨立復刻招募時間相同；實際開池時分未核實；台港澳原公告待補。"
       }
     }
   }
