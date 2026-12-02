@@ -2651,6 +2651,18 @@
         "end_date": "2024-02-08 03:59",
         "timing_source": "https://nikke.hotcool.tw/News_detail-73",
         "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原始時間一致。 已與 main 原始卡池鍵交叉核對。"
+      },
+      "完美女僕|2024-02-05|普麗瓦蒂：不友善的女僕": {
+        "start_date": "2024-02-05（維護結束後）",
+        "end_date": "2024-02-22 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-75",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。實際開池時分未核實，不採原17:00。已與 main 原始卡池鍵交叉核對。"
+      },
+      "完美女僕|2024-02-05|愛德": {
+        "start_date": "2024-02-15 04:00",
+        "end_date": "2024-02-29 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-75",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原始時間一致。已與 main 原始卡池鍵交叉核對。"
       }
     }
   }
