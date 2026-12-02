@@ -74,11 +74,13 @@ def bridge_snapshot(doc, snapshot, seed, now, artwork=None):
     history = {(entry["game"], entry["version"]): entry for entry in doc.get("history", [])}
     for game_id, row in snapshot["games"].items():
         old = seed.get(game_id, {})
-        if old.get("current") != row.get("for_version"):
-            continue
         feed_id = FEED_IDS.get(game_id, game_id)
         game = games.get(feed_id, {"id": feed_id})
         current = game.get("current_version") or {}
+        base_version = row.get("for_version")
+        if base_version not in (old.get("current"), current.get("version")):
+            continue
+        is_legacy = old.get("current") == base_version
         upcoming = game.get("next_version") or {}
         next_name = row.get("next")
         exact = timestamp(row.get("next_version_start"))
@@ -97,7 +99,7 @@ def bridge_snapshot(doc, snapshot, seed, now, artwork=None):
             if valid_version(candidate):
                 game["next_version"] = upcoming = candidate
         old_version = row.get("current") or row["for_version"]
-        if not valid_version(current) or current.get("version") != old_version:
+        if is_legacy and (not valid_version(current) or current.get("version") != old_version):
             end = taipei_time(row.get("current_version_end"))
             if not end and valid_version(upcoming) and timestamp(upcoming["start"]) <= now:
                 end = upcoming["start"]
