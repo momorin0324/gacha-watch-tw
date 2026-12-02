@@ -238,7 +238,54 @@
           "timing_source": "https://bannerhistory.app/tw/wuwa-pickup-history"
         }
       },
-      "next_version_source": "https://new-federation.kurogames-global.com/?lang=zh-tw"
+      "next_version_source": "https://new-federation.kurogames-global.com/?lang=zh-tw",
+      "phases": [
+        {
+          "label": "牽翎祈萬聲",
+          "characters": "秧秧·玄翎",
+          "start": "2026-12-03 10:00",
+          "end": "2026-12-21 11:59",
+          "status": "3.8 第二期復刻",
+          "source": "https://www.taptap.cn/moment/877148541405888579",
+          "four_star": "丹瑾、白芷、淵武",
+          "weapons": "天之蒼蒼",
+          "rerun_characters": [
+            "秧秧·玄翎"
+          ],
+          "banner_image": "https://img2-tc.tapimg.com/moment/etag/tc_1796180795819_dff6c338be87f7f3.jpg/_tap_ugc.jpg",
+          "banner_image_source": "https://www.taptap.cn/moment/877148541405888579"
+        },
+        {
+          "label": "斟雨祝荷風",
+          "characters": "穗穗",
+          "start": "2026-12-03 10:00",
+          "end": "2026-12-21 11:59",
+          "status": "3.8 第二期復刻",
+          "source": "https://www.taptap.cn/moment/877148541405888579",
+          "four_star": "丹瑾、白芷、淵武",
+          "weapons": "棲霞飲露",
+          "rerun_characters": [
+            "穗穗"
+          ],
+          "banner_image": "https://img2-tc.tapimg.com/moment/etag/tc_1796180795819_c76977e52e9860a7.jpg/_tap_ugc.jpg",
+          "banner_image_source": "https://www.taptap.cn/moment/877148541405888579"
+        },
+        {
+          "label": "雪色所映千般未來",
+          "characters": "緋雪",
+          "start": "2026-12-03 10:00",
+          "end": "2026-12-21 11:59",
+          "status": "3.8 第二期復刻",
+          "source": "https://www.taptap.cn/moment/877148541405888579",
+          "four_star": "丹瑾、白芷、淵武",
+          "weapons": "灼霜",
+          "rerun_characters": [
+            "緋雪"
+          ],
+          "banner_image": "https://img2-tc.tapimg.com/moment/etag/tc_1796180795819_8b6f20ce89102a50.jpg/_tap_ugc.jpg",
+          "banner_image_source": "https://www.taptap.cn/moment/877148541405888579"
+        }
+      ]
     },
     "endfield": {
       "for_version": "1.7",
