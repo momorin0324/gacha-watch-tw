@@ -3,6 +3,7 @@
 import datetime as dt
 import json
 import re
+import unicodedata
 
 from advance_versions import DATA, ROOT, advance, timestamp, valid_version
 from parse_official_announcements import verified_times
@@ -152,14 +153,27 @@ def merge_verified_releases(doc, feed, now):
     return {**doc, "games": list(games.values())}
 
 
+def phase_key(phase):
+    names = phase.get("characters") or ""
+    if isinstance(names, str):
+        names = names.split("、")
+    names = tuple(sorted(re.sub(r"[\s·・•･‧]", "", unicodedata.normalize("NFKC", name)) for name in names))
+    label = phase.get("label") or ""
+    kinds = ("免費領取|免費獲取|登入贈送", "時裝抽取|服裝抽取", "自選",
+             "武器活動|武器池|音擎池|音擎頻道|裝備池|軍備提升|靈子池|羈點觀測")
+    kind = next((pattern for pattern in kinds if re.search(pattern, label)), None)
+    start = phase.get("start")
+    return names, kind, timestamp(start) or start or phase.get("start_note")
+
+
 def merge_release(previous, incoming):
-    phases = {(p.get("characters"), p.get("start")): p for p in previous.get("phases", [])}
+    phases = {phase_key(p): p for p in previous.get("phases", [])}
     for phase in incoming.get("phases", []):
         if not isinstance(phase, dict) or not phase.get("characters") or not timestamp(phase.get("start")):
             continue
         if not str(phase.get("source")).startswith("https://"):
             continue
-        key = (phase["characters"], phase["start"])
+        key = phase_key(phase)
         prior = phases.get(key, {})
         phases[key] = {**prior, **phase, "banner_image": phase.get("banner_image") or prior.get("banner_image")}
     return {**previous, **incoming, "end": incoming.get("end") or previous.get("end"), "phases": list(phases.values())}
