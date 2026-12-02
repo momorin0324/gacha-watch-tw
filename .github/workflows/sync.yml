@@ -86,3 +86,10 @@ jobs:
         run: |
           echo 'Some sources failed. Existing data was preserved; inspect data/sync_status.json.'
           exit 1
+  publish:
+    needs: sync
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
