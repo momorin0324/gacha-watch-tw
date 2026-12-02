@@ -2799,6 +2799,48 @@
         "end_date": "2024-10-03 03:59",
         "timing_source": "https://nikke.hotcool.tw/m/News_detail-106",
         "timing_note": "台港澳官方公告第1.1；實際開池時分未核實，不採原17:00。 UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "怪盜VS偵探|2024-10-03|坎西：逃生女王": {
+        "start_date": "2024-10-03 11:00",
+        "end_date": "2024-10-17 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-108",
+        "timing_note": "台港澳官方公告第1.1節。UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "怪盜VS偵探|2024-10-03|潘託姆": {
+        "start_date": "2024-10-10 04:00",
+        "end_date": "2024-10-24 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-108",
+        "timing_note": "台港澳官方公告第1.2節；官方名稱潘托姆，保留原鍵供合併匹配。UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "2週年|2024-10-31|格拉維": {
+        "start_date": "2024-11-07 04:00",
+        "end_date": "2024-11-28 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-110",
+        "timing_note": "台港澳官方公告第1.2節。UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "招募紀錄|2024-11-21|芙羅拉": {
+        "start_date": "2024-11-21（維護結束後）",
+        "end_date": "2024-12-05 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-115",
+        "timing_note": "台港澳官方公告第1.1節；實際開池時分未核實。UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "冰龍傳說|2024-12-05|梅登：冰玫瑰": {
+        "start_date": "2024-12-05（維護結束後）",
+        "end_date": "2024-12-26 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-116",
+        "timing_note": "台港澳官方公告第1.1節；實際開池時分未核實。UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "冰龍傳說|2024-12-05|魯德米拉：冬日之主、米卡：雪地夥伴": {
+        "start_date": "2024-12-05（維護結束後）",
+        "end_date": "2024-12-26 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-116",
+        "timing_note": "台港澳官方公告第2.1及2.2節；兩個獨立復刻池；實際開池時分未核實。UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "冰龍傳說|2024-12-05|吉蘿婷：寒冬殺手": {
+        "start_date": "2024-12-12 04:00",
+        "end_date": "2024-12-31 22:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-116",
+        "timing_note": "台港澳官方公告第1.2節。UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
       }
     }
   }
