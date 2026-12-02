@@ -2663,6 +2663,30 @@
         "end_date": "2024-02-29 03:59",
         "timing_source": "https://nikke.hotcool.tw/News_detail-75",
         "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。原始時間一致。已與 main 原始卡池鍵交叉核對。"
+      },
+      "招募紀錄|2024-02-22|伊萊格": {
+        "start_date": "2024-02-22（維護結束後）",
+        "end_date": "2024-03-06 22:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-77",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。已與 main 原始卡池鍵交叉核對。實際開池時分未核實，不採原17:00。"
+      },
+      "招募紀錄|2024-03-07|D：殺手妻子": {
+        "start_date": "2024-03-07（維護結束後）",
+        "end_date": "2024-03-20 22:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-79",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。已與 main 原始卡池鍵交叉核對。實際開池時分未核實，不採原17:00。"
+      },
+      "Re：從零開始|2024-03-21|愛蜜莉雅": {
+        "start_date": "2024-03-21（維護結束後）",
+        "end_date": "2024-04-11 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-81",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。已與 main 原始卡池鍵交叉核對。實際開池時分未核實，不採原17:00。官方分類為聯動限時招募。"
+      },
+      "Re：從零開始|2024-03-21|雷姆": {
+        "start_date": "2024-03-28 04:00",
+        "end_date": "2024-04-11 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-81",
+        "timing_note": "台港澳官方公告 UTC+9 轉 UTC+8；收池秒數59。已與 main 原始卡池鍵交叉核對。原始時間一致。官方分類為聯動限時招募。"
       }
     }
   }
