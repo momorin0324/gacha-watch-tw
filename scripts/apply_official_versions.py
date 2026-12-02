@@ -6,6 +6,7 @@ import re
 
 from advance_versions import DATA, ROOT, advance, timestamp, valid_version
 from parse_official_announcements import verified_times
+from publish_snapshot_lifecycle import import_public_snapshot
 from sync_hoyolab_official import save, valid_notice
 
 # The labels must identify version boundaries, not maintenance or event times.
@@ -60,8 +61,8 @@ def preview_from_notice(notice):
             "source": notice["url"], "version": notice.get("version")}
 
 
-def publish(doc, now):
-    result, _ = advance(doc, now)
+def publish(doc, now, *, advance_first=True):
+    result = advance(doc, now)[0] if advance_first else doc
     games = []
     for original in result.get("games", []):
         game = dict(original)
@@ -130,7 +131,9 @@ def merge_verified_releases(doc, feed, now):
             if start <= now and end and now < end:
                 game["current_version"] = current = merge_release({}, current_patch)
         record = entries.get("next_version")
-        if valid_version(record):
+        if valid_version(record) and not any(
+                archived["game"] == game_id and archived["version"] == record["version"]
+                for archived in doc.get("history", [])):
             start = timestamp(record["start"])
             current_start = timestamp(current.get("start"))
             upcoming_start = timestamp(upcoming.get("start"))
@@ -166,6 +169,7 @@ if __name__ == "__main__":
     old = json.loads(DATA.read_text(encoding="utf-8"))
     now = dt.datetime.now(dt.timezone.utc)
     releases = json.loads((DATA.parent / "verified-releases.json").read_text(encoding="utf-8"))
-    result = advance(merge_verified_releases(publish(old, now), releases, now), now)[0]
+    verified = merge_verified_releases(publish(old, now, advance_first=False), releases, now)
+    result = advance(import_public_snapshot(verified, now), now)[0]
     if result != old:
         save(DATA, {**result, "updated_at": now.isoformat()})

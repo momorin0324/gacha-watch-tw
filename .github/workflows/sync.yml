@@ -7,11 +7,13 @@ on:
       - 'scripts/parse_official_announcements.py'
       - 'scripts/collect_hoyolab_evidence.py'
       - 'scripts/apply_official_versions.py'
+      - 'scripts/publish_snapshot_lifecycle.py'
       - 'scripts/advance_versions.py'
       - 'scripts/sync_endfield.py'
       - 'tests/**'
       - 'config/official_accounts.json'
       - 'data/verified-releases.json'
+      - 'data/site-snapshot.json'
       - '.github/workflows/sync.yml'
   schedule:
     # Check every hour, away from the top of the hour.

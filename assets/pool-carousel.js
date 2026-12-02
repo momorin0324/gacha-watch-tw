@@ -706,15 +706,16 @@ function estimatedUpdate(game, today) {
 {
   const parseDatedVersion = syncedVersion;
   syncedVersion = function (record) {
-    const dated = parseDatedVersion(record);
-    if (dated || record?.end !== null) return dated;
-    const start = verifiedTime(record.start);
-    if (!start) return null;
-    const temporaryEnd = new Date(Date.parse(start) + 60000).toISOString();
-    const parsed = parseDatedVersion({ ...record, end: temporaryEnd });
+    let parsed = parseDatedVersion(record);
+    if (!parsed && record?.end === null) {
+      const start = verifiedTime(record.start);
+      if (!start) return null;
+      const temporaryEnd = new Date(Date.parse(start) + 60000).toISOString();
+      parsed = parseDatedVersion({ ...record, end: temporaryEnd });
+    }
     if (!parsed) return null;
-    return { ...parsed, end: null, phases: parsed.phases.map(p => ({
-      ...p, end: p.end || p.end_note || null
+    return { ...parsed, end: record.end, phases: parsed.phases.map(p => ({
+      ...p, start: p.start || p.start_note || null, end: p.end || p.end_note || null
     })) };
   };
 
@@ -742,6 +743,7 @@ function estimatedUpdate(game, today) {
     if (incoming) game.phases = game.phases.map(p => ({ ...p, end: p.end || p.end_note || null }));
     if (applied && incoming?.version === game.current) {
       game.source_status = '官方版本公告';
+      if (incoming.start_display) game.version_start = incoming.start_display;
       game.phases = mergeHistoryPhases(displayedPhases, game.phases);
       game.banner = game.phases.map(p => p.characters).join('、') || '待官方公布';
     }

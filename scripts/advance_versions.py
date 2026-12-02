@@ -28,7 +28,7 @@ def valid_version(v):
              v["source"].startswith("https://"))
 
 def advance(doc, now):
- """Use the successor's opening time as the handover and archive boundary."""
+ """Archive ended versions and promote successors when they open."""
  history = {(h["game"], h["version"]): h for h in doc.get("history", [])}
  games = []
  for original in doc.get("games", []):
@@ -51,6 +51,11 @@ def advance(doc, now):
    if end and end <= now:
     key = (game["id"], upcoming["version"])
     history.setdefault(key, {"game": game["id"], **upcoming})
+    game["current_version"] = None
+  elif valid_version(current):
+   end = timestamp(current.get("end"))
+   if end and end <= now:
+    history[(game["id"], current["version"])] = {"game": game["id"], **current}
     game["current_version"] = None
   games.append(game)
  changed = games != doc.get("games", [])
