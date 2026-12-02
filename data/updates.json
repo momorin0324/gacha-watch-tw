@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T16:57:24.752655+00:00",
+  "updated_at": "2026-12-02T17:40:38.107367+00:00",
   "games": [
     {
       "id": "genshin",
@@ -522,6 +522,78 @@
         "version": "3.3",
         "source": "https://www.hoyolab.com/article/47385589",
         "title": "3.3版本「商城」上新說明"
+      },
+      "next_version": null,
+      "current_version": {
+        "version": "3.4",
+        "start": "2026-12-02T03:00:00+00:00",
+        "end": "2027-01-13T06:00:00+08:00",
+        "verified": true,
+        "source": "https://x.com/ZZZ_CHT/status/2127960948967149611",
+        "phases": [
+          {
+            "label": "上半限時調頻",
+            "characters": "挽晝",
+            "start": null,
+            "end": "2027-01-12T14:59:00+08:00",
+            "source": "https://x.com/ZZZ_CHT/status/2127253789467914250",
+            "status": "已開放，實際開池時刻待公布。",
+            "weapons": "蜃炎夢火",
+            "weapon_source": "https://x.com/ZZZ_CHT/status/2126979482242134136",
+            "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611",
+            "banner_image": "https://hngameguide.com/wp-content/uploads/2026/11/3c74d371f8ea48b1b9ef2c23c70a35161792748111.webp",
+            "start_note": "2026-12-02（版本更新後）"
+          },
+          {
+            "label": "聯動限時調頻",
+            "characters": "知更鳥",
+            "start": null,
+            "end": "2027-01-12T14:59:00+08:00",
+            "weapons": "星韻流彩",
+            "source": "https://x.com/ZZZ_CHT/status/2126617094049370231",
+            "banner_image": "assets/pool-art/discovered/zzz-ef90693b4ea8956f8b95.webp",
+            "status": "已開放，實際開池時刻待公布。",
+            "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611",
+            "start_note": "2026-12-02（版本更新後）"
+          },
+          {
+            "label": "向終幕的夜曲",
+            "characters": "卡芙卡",
+            "start": "2027-01-01T12:00:00+08:00",
+            "end": "2027-01-21T14:59:00+08:00",
+            "source": "https://x.com/ZZZ_EN/status/2123731906000994630",
+            "timing_source": "https://x.com/ZZZ_EN/status/2123731906000994630",
+            "status": "S 級音擎「蛛蛻遺歌」另有同名調頻，開收池時間待公布；亦可透過「點映返禮」取得。",
+            "weapons": "蛛蛻遺歌",
+            "weapon_source": "https://zenless.hoyoverse.com/m/zh-tw/news/167559",
+            "banner_image": "assets/pool-art/discovered/zzz-6cc5e43b1b248e514d80.webp"
+          },
+          {
+            "label": "下半復刻",
+            "characters": "愛麗絲",
+            "start": "2027-01-01T12:00:00+08:00",
+            "end": "2027-01-12T14:59:00+08:00",
+            "source": "https://x.com/ZZZ_EN/status/2123731906000994630",
+            "rerun_characters": [
+              "愛麗絲"
+            ],
+            "timing_source": "https://x.com/ZZZ_EN/status/2123731906000994630",
+            "status": "國際官方確認角色復刻池起訖（台灣時間）。",
+            "banner_image": "assets/pool-art/discovered/zzz-a9d229e29d12962079c5.webp"
+          },
+          {
+            "label": "聯動免費領取",
+            "characters": "知更鳥",
+            "start": null,
+            "end": "2027-02-24T05:59:00+08:00",
+            "source": "https://x.com/ZZZ_CHT/status/2127674059882164362",
+            "status": "3.4 已開服，登入即可領取。",
+            "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611",
+            "banner_image": "assets/pool-art/discovered/zzz-ef90693b4ea8956f8b95.webp",
+            "start_note": "2026-12-02（版本更新後）"
+          }
+        ],
+        "start_display": "2026-12-02（官方確認已開放）"
       }
     },
     {
@@ -590,6 +662,43 @@
         "url": "https://live.bilibili.com/1722167546",
         "source": "https://www.taptap.cn/moment/875471442320294489"
       }
+    },
+    {
+      "id": "promilia",
+      "next_version": null,
+      "current_version": {
+        "version": "1.0 公測",
+        "start": "2026-11-26T02:00:00+00:00",
+        "end": null,
+        "verified": true,
+        "source": "https://azurpromilia.jimi-global.com/home/",
+        "phases": [
+          {
+            "label": "桃箋為契",
+            "characters": "塗山小玉",
+            "start": "2026-11-26T10:00:00+08:00",
+            "end": "2026-12-17T03:59:00+08:00",
+            "source": "https://apps.apple.com/mo/app/%E8%97%8D%E8%89%B2%E6%98%9F%E5%8E%9F-%E6%97%85%E8%AC%A0/id6789139052?platform=ipad",
+            "weapons": "花之舞（限定五星靈子）",
+            "weapon_source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/",
+            "weapon_banner_image": "https://l1-prod-plat-server-rgn1.jimi-global.com/websiteManagementRgn1/img/notice/6160c56a3a5a82f0bf48de283f730a83-1795254469571-0.png",
+            "weapon_banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/",
+            "status": "同期羈點觀測「緋影入懷」獨立開放，2026-11-26 開服後至 2026-12-17 03:59",
+            "banner_image": "assets/pool-art/discovered/promilia-39cda128624cbb7fda86.webp"
+          },
+          {
+            "label": "公測第二期",
+            "characters": "源千代",
+            "start": null,
+            "end": null,
+            "source": "https://www.sina.cn/news/detail/5367427077768159.html",
+            "time_unverified": true,
+            "banner_image": "assets/pool-art/promilia-minamoto-chiyo.webp",
+            "start_note": "2026-12-17（台港澳時刻待核）",
+            "end_note": "2027-01-05（台港澳時刻待核）"
+          }
+        ]
+      }
     }
   ],
   "history": [
@@ -636,6 +745,65 @@
           ],
           "is_rerun_banner": true,
           "banner_image": "assets/pool-art/discovered/endfield-0d63211a0062379533c8.webp"
+        }
+      ]
+    },
+    {
+      "game": "zzz",
+      "version": "3.3",
+      "start": "2026-10-21T00:00:00+08:00",
+      "start_display": "2026-10-21",
+      "end": "2026-12-02T03:00:00+00:00",
+      "verified": true,
+      "source": "https://zenless.hoyoverse.com/zh-tw/news/167269",
+      "phases": [
+        {
+          "label": "上半",
+          "characters": "菲歐妮",
+          "start": null,
+          "end": "2026-11-11T11:59:00+08:00",
+          "status": "官方公告核對",
+          "rerun_characters": [],
+          "source": "https://zenless.hoyoverse.com/m/zh-cn/news/166926",
+          "start_note": "2026-10-21（更新後）",
+          "banner_image": "assets/pool-art/zzz-fione.webp"
+        },
+        {
+          "label": "下半",
+          "characters": "賽維里安",
+          "start": "2026-11-11T12:00:00+08:00",
+          "end": "2026-12-01T14:59:00+08:00",
+          "status": "繁中官方公告核對",
+          "rerun_characters": [],
+          "source": "https://zenless.hoyoverse.com/zh-tw/news/167269",
+          "banner_image": "assets/pool-art/zzz-severian.webp"
+        },
+        {
+          "label": "上半復刻",
+          "characters": "維琳娜",
+          "start": null,
+          "end": "2026-11-11T11:59:00+08:00",
+          "status": "官方公告核對",
+          "rerun_characters": [
+            "維琳娜"
+          ],
+          "source": "https://zenless.hoyoverse.com/m/zh-cn/news/166926",
+          "is_rerun_banner": true,
+          "start_note": "2026-10-21（更新後）",
+          "banner_image": "assets/pool-art/zzz-velina.webp"
+        },
+        {
+          "label": "下半復刻",
+          "characters": "諾姆",
+          "start": "2026-11-11T12:00:00+08:00",
+          "end": "2026-12-01T14:59:00+08:00",
+          "status": "繁中官方公告核對",
+          "rerun_characters": [
+            "諾姆"
+          ],
+          "source": "https://zenless.hoyoverse.com/zh-tw/news/167269",
+          "is_rerun_banner": true,
+          "banner_image": "assets/pool-art/zzz-nom.webp"
         }
       ]
     }
