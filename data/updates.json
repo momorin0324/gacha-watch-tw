@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T09:28:21.383841+00:00",
+  "updated_at": "2026-12-02T09:14:42.471251+00:00",
   "games": [
     {
       "id": "genshin",
@@ -172,6 +172,12 @@
         "version": "7.2",
         "source": "https://www.hoyolab.com/article/47306125",
         "title": "「壞滅肇始之時」7.2版本更新說明"
+      },
+      "upcoming_preview": {
+        "version": "7.3",
+        "start": "2026-12-04T20:00:00+08:00",
+        "url": null,
+        "source": "https://www.hoyolab.com/article/47629506"
       }
     },
     {
