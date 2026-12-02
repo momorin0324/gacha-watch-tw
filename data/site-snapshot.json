@@ -704,7 +704,8 @@
           "end": "2027-01-07 07:59",
           "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
           "rerun_characters": [],
-          "status": "票券售至 2026-12-31 維護前；當期橫幅待補"
+          "status": "票券售至 2026-12-31 維護前；當期橫幅待補",
+          "pool_type": "costume"
         },
         {
           "label": "尊爵不凡造型幸運抽抽樂復刻",
@@ -715,7 +716,8 @@
           "rerun_characters": [
             "神祕兔女郎傑尼斯"
           ],
-          "status": "票券售至 2026-12-31 維護前；當期橫幅待補"
+          "status": "票券售至 2026-12-31 維護前；當期橫幅待補",
+          "pool_type": "costume"
         },
         {
           "label": "尊爵不凡造型幸運抽抽樂復刻",
@@ -726,7 +728,8 @@
           "rerun_characters": [
             "永遠的吉祥物尤里"
           ],
-          "status": "票券售至 2026-12-31 維護前；當期橫幅待補"
+          "status": "票券售至 2026-12-31 維護前；當期橫幅待補",
+          "pool_type": "costume"
         },
         {
           "label": "Step Up 抽抽樂",
@@ -737,7 +740,8 @@
           "rerun_characters": [],
           "status": "階段購買獨立抽取；暫用同服裝官方立繪",
           "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/justia/card.png",
-          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/"
+          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/",
+          "pool_type": "step_up"
         },
         {
           "label": "Step Up 抽抽樂",
@@ -748,7 +752,8 @@
           "rerun_characters": [],
           "status": "階段購買獨立抽取；暫用同服裝官方立繪",
           "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/mamonir/card.png",
-          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/"
+          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/",
+          "pool_type": "step_up"
         }
       ],
       "next_version_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
