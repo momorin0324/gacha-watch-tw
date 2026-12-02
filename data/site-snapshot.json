@@ -321,11 +321,13 @@
           "characters": "曳爾沐",
           "start": "2026-11-11（版本更新後）",
           "end": "2026-12-02 05:59",
-          "status": "台港澳官方更新公告確認",
+          "status": "台港澳官方更新公告確認；背景採當期官方角色介紹圖",
           "source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html",
           "rerun_characters": [],
           "weapons": "靜候彩鈴",
-          "weapon_source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html"
+          "weapon_source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html",
+          "banner_image": "https://nte.iwplay.com.tw/news/CmsnewsImg/2000213/build/2026111117001750862271.png",
+          "banner_image_source": "https://nte.iwplay.com.tw/news/view/20261111/72bcf6d9.html"
         },
         {
           "label": "離線的算式",
