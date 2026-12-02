@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T09:14:42.471251+00:00",
+  "updated_at": "2026-12-02T16:57:24.752655+00:00",
   "games": [
     {
       "id": "genshin",
@@ -176,7 +176,7 @@
       "upcoming_preview": {
         "version": "7.3",
         "start": "2026-12-04T20:00:00+08:00",
-        "url": null,
+        "url": "https://www.youtube.com/live/JvJ3DXmwTmE",
         "source": "https://www.hoyolab.com/article/47629506"
       }
     },
