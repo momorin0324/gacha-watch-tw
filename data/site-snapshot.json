@@ -141,7 +141,7 @@
       "for_version": "3.3",
       "next": "3.4",
       "date": "2026-12-02",
-      "status": "12/2 06:00 開始維護，預估約 5 小時；3.4 於 2027/1/13 06:00 結束",
+      "status": "3.4 已開服；12/2 11:00 官方確認首批調頻開放，實際開服時刻待公布。版本至 2027/1/13 06:00",
       "preview_url": "https://zenless.hoyoverse.com/zh-tw/news/167399",
       "next_phases": [
         {
@@ -150,9 +150,10 @@
           "start": "2026-12-02（版本更新後）",
           "end": "2027-01-12 14:59",
           "source": "https://x.com/ZZZ_CHT/status/2127253789467914250",
-          "status": "2026-12-02 06:00 開始維護，官方預估約 5 小時，開池時刻待公布",
+          "status": "已開放，實際開池時刻待公布。",
           "weapons": "蜃炎夢火",
-          "weapon_source": "https://x.com/ZZZ_CHT/status/2126979482242134136"
+          "weapon_source": "https://x.com/ZZZ_CHT/status/2126979482242134136",
+          "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611"
         },
         {
           "label": "聯動限時調頻",
@@ -161,7 +162,9 @@
           "end": "2027-01-12 14:59",
           "weapons": "星韻流彩",
           "source": "https://x.com/ZZZ_CHT/status/2126617094049370231",
-          "banner_image": "assets/pool-art/discovered/zzz-ef90693b4ea8956f8b95.webp"
+          "banner_image": "assets/pool-art/discovered/zzz-ef90693b4ea8956f8b95.webp",
+          "status": "已開放，實際開池時刻待公布。",
+          "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611"
         },
         {
           "label": "聯動限時調頻",
@@ -189,7 +192,9 @@
           "characters": "知更鳥",
           "start": "2026-12-02（版本更新後）",
           "end": "2027-02-24 05:59",
-          "source": "https://x.com/ZZZ_CHT/status/2127674059882164362"
+          "source": "https://x.com/ZZZ_CHT/status/2127674059882164362",
+          "status": "3.4 已開服，登入即可領取。",
+          "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611"
         }
       ],
       "phase_art": {
@@ -208,7 +213,8 @@
       },
       "next_version_source": "https://zenless.hoyoverse.com/zh-tw/news/167400",
       "next_version_end": "2027-01-13T06:00:00+08:00",
-      "next_version_end_source": "https://store.steampowered.com/news/app/4162040/view/667252863011917055"
+      "next_version_end_source": "https://store.steampowered.com/news/app/4162040/view/667252863011917055",
+      "status_source": "https://x.com/ZZZ_CHT/status/2127960948967149611"
     },
     "wuwa": {
       "for_version": "3.8",
@@ -275,7 +281,7 @@
           "characters": "Exe",
           "start": "2026-12-02（維護更新後）",
           "end": "2026-12-23 05:59",
-          "status": "維護更新後開池；Exe 時裝「藍雪」可從棋盤或讀數禮遇取得。",
+          "status": "已開放，實際開池時刻待公布；Exe 時裝「藍雪」可從棋盤或讀數禮遇取得。",
           "source": "https://x.com/NTE_ZH/status/2127221079248974156",
           "rerun_characters": [],
           "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
@@ -283,7 +289,8 @@
           "weapons": "虛線彼方",
           "weapon_source": "https://x.com/NTE_ZH/status/2127224848262844861",
           "banner_image": "https://pbs.twimg.com/media/HYHptmTbMAEVsXr.jpg",
-          "banner_source": "https://x.com/NTE_ZH/status/2127221079248974156"
+          "banner_source": "https://x.com/NTE_ZH/status/2127221079248974156",
+          "launch_source": "https://x.com/NTE_ZH/status/2127944899597398338"
         },
         {
           "label": "無歸路",
@@ -305,7 +312,7 @@
       ],
       "next": "待官方公布",
       "date": null,
-      "status": "12/2 06:00～11:00 預定停服維護，實際結束依進度",
+      "status": "12/2 維護完成；官方 09:56 確認可登入及 Exe 登場，實際開服時刻待公布",
       "special_banners": [
         {
           "label": "當前招募一復刻",
@@ -319,7 +326,8 @@
           ],
           "is_rerun_banner": true
         }
-      ]
+      ],
+      "status_source": "https://x.com/NTE_ZH/status/2127944899597398338"
     },
     "promilia": {
       "for_version": "公測前",
