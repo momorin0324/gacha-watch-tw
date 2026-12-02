@@ -34,8 +34,10 @@ def banner_names():
     html = (ROOT / "index.html").read_text()
     games, _ = json.JSONDecoder().raw_decode(html.split("const seed=", 1)[1])
     updates = json.loads((ROOT / "data/updates.json").read_text())
+    snapshot = json.loads((ROOT / "data/site-snapshot.json").read_text())
+    snapshot_games = [{"id": game_id, **record} for game_id, record in snapshot["games"].items()]
     found = set()
-    for game in games + updates["games"]:
+    for game in games + updates["games"] + snapshot_games:
         game_id = ALIASES.get(game["id"], game["id"])
         records = [game] + [game[k] for k in ("current_version", "next_version") if game.get(k)]
         for record in records:
