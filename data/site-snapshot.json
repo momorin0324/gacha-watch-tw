@@ -103,7 +103,10 @@
           "rerun_characters": [
             "黃泉"
           ],
-          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw"
+          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/474/96124-474-f65e0766f9025da3603aa12ea1f9732c-1920x1080.png",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000474.000096124.html",
+          "status": "背景為日本官方發布的 4.7 第二期招募海報"
         },
         {
           "label": "4.7 下半復刻",
@@ -116,9 +119,9 @@
             "丹恆・飲月"
           ],
           "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
-          "banner_image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/25/5308864/e9a250fe4d1681abb3aceefa4623f440_5778937451965358789.png",
-          "banner_image_source": "https://wiki.hoyolab.com/pc/hsr/entry/1226?crawler=bingbot&lang=",
-          "status": "當期公告只有合併海報，背景採用丹恆・飲月官方立繪"
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/474/96124-474-be3359507d7ee41330bda9c8314127da-1920x1080.png",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000474.000096124.html",
+          "status": "背景為日本官方發布的 4.7 第二期招募海報"
         },
         {
           "label": "4.7 下半復刻",
@@ -130,7 +133,10 @@
           "rerun_characters": [
             "景元"
           ],
-          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw"
+          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/474/96124-474-736b772c822a5bfb08b1aafb26e056b5-1920x1080.png",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000474.000096124.html",
+          "status": "背景為日本官方發布的 4.7 第二期招募海報"
         }
       ],
       "next": "待官方公布",
