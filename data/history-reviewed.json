@@ -2841,6 +2841,36 @@
         "end_date": "2024-12-31 22:59",
         "timing_source": "https://nikke.hotcool.tw/News_detail-116",
         "timing_note": "台港澳官方公告第1.2節。UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "招募紀錄|2024-10-17|魯瑪妮": {
+        "start_date": "2024-10-17（維護結束後）",
+        "end_date": "2024-10-30 22:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-109",
+        "timing_note": "台港澳官方公告第1.1節；UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。實際開池時分未核實，不採原17:00。"
+      },
+      "2025新年|2024-12-31|紅蓮：暗影": {
+        "start_date": "2024-12-31 23:00",
+        "end_date": "2025-01-23 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-121",
+        "timing_note": "台港澳官方公告第2.1節；UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "招募紀錄|2025-01-16|瑪娜": {
+        "start_date": "2025-01-16（維護結束後）",
+        "end_date": "2025-01-30 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-124",
+        "timing_note": "台港澳官方公告第1.1節；UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。實際開池時分未核實，不採原17:00。"
+      },
+      "浪漫情人節|2025-01-30|馬斯特：浪漫的女僕": {
+        "start_date": "2025-01-30 11:00",
+        "end_date": "2025-02-19 22:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-127",
+        "timing_note": "台港澳官方公告第1.1節；UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "浪漫情人節|2025-01-30|安克：天真的女僕": {
+        "start_date": "2025-02-06 04:00",
+        "end_date": "2025-02-27 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-127",
+        "timing_note": "台港澳官方公告第1.2節；UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
       }
     }
   }
