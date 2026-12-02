@@ -434,7 +434,7 @@
       "current": "Cheer On! 加油！",
       "next": "3.5 週年",
       "date": "2026-12-03",
-      "status": "12/3 05:50–11:25 預定停服維護，3.5 週年與首批卡池於維護後開放",
+      "status": "12/3 05:50–11:25 預定停服維護；當日原定維護前或 07:59 結束的卡池提前至 05:50。3.5 週年與首批卡池於維護後開放",
       "source": "https://bannerhistory.app/tw/bd2-pickup-history",
       "next_phases": [
         {
@@ -445,9 +445,10 @@
           "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
           "rerun_characters": [],
           "status": "使用週年專頁同服裝官方立繪",
-          "weapons": "Mistilteinn",
+          "weapons": "米斯特汀",
           "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/justia/card.png",
-          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/"
+          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/",
+          "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
         },
         {
           "label": "新服裝",
@@ -470,8 +471,10 @@
           "rerun_characters": [
             "找回的命運神聖悠絲緹亞"
           ],
-          "status": "當期卡池海報待補",
-          "name_source": "https://browndust2-db.souseha.com/tw/game-news"
+          "status": "暫用當期公告同服裝官方立繪，招募橫幅待補",
+          "name_source": "https://browndust2-db.souseha.com/tw/game-news",
+          "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A4R5D3M5W34G0H6RAVDX/11.png",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
         },
         {
           "label": "復刻服裝",
@@ -482,9 +485,11 @@
           "rerun_characters": [
             "羅賓漢傑尼斯"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用當期公告同服裝官方立繪，招募橫幅待補",
           "weapons": "兔子騎兵",
-          "name_source": "https://browndust2-db.souseha.com/tw/game-news"
+          "name_source": "https://browndust2-db.souseha.com/tw/game-news",
+          "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A39G9KYTN4BWEWV1W1Z9/12.png",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
         },
         {
           "label": "復刻服裝",
@@ -496,10 +501,11 @@
             "引退的傳奇奧利維爾"
           ],
           "status": "暫用官方同服裝宣傳圖，當期招募海報待補",
-          "weapons": "Tyrfing",
+          "weapons": "提爾鋒",
           "name_source": "https://browndust2-db.souseha.com/tw/game-news",
           "banner_image": "https://pbs.twimg.com/media/HDMAVNLbQAAJjjN.jpg",
-          "banner_image_source": "https://x.com/BROWNDUST2_EN"
+          "banner_image_source": "https://x.com/BROWNDUST2_EN",
+          "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
         },
         {
           "label": "復刻服裝",
@@ -510,9 +516,12 @@
           "rerun_characters": [
             "印鑑掠奪者盧班希亞"
           ],
-          "status": "當期卡池海報待補",
-          "weapons": "Superbia",
-          "name_source": "https://browndust2-db.souseha.com/tw/game-news"
+          "status": "暫用當期公告同服裝官方立繪，招募橫幅待補",
+          "weapons": "史佩露比亞",
+          "name_source": "https://browndust2-db.souseha.com/tw/game-news",
+          "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+          "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A4TXZ2CCFF2Y2GB3RD9R/16.png",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
         },
         {
           "label": "復刻服裝",
@@ -523,9 +532,11 @@
           "rerun_characters": [
             "回歸偶像尤里"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用當期公告同服裝官方立繪，招募橫幅待補",
           "weapons": "黑雪大虎劍",
-          "name_source": "https://browndust2-db.souseha.com/tw/game-news"
+          "name_source": "https://browndust2-db.souseha.com/tw/game-news",
+          "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A4RGH09T53V5W2J33V0K/18.png",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
         },
         {
           "label": "限定復刻服裝",
@@ -536,9 +547,12 @@
           "rerun_characters": [
             "惡夢兔女郎伊柯利普斯"
           ],
-          "status": "當期卡池海報待補",
-          "weapons": "Star Caller Ornament",
-          "name_source": "https://browndust2-db.souseha.com/tw/game-news"
+          "status": "暫用當期公告同服裝官方立繪，招募橫幅待補",
+          "weapons": "星星召喚裝飾",
+          "name_source": "https://browndust2-db.souseha.com/tw/game-news",
+          "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+          "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A4X0H12HA7YRWG24KT0Y/20.png",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
         },
         {
           "label": "限定復刻服裝",
@@ -550,8 +564,9 @@
             "化裝舞會兔女郎西利亞"
           ],
           "status": "當期卡池海報待補",
-          "weapons": "Terra Concealer",
-          "name_source": "https://browndust2-db.souseha.com/tw/costumes"
+          "weapons": "泰拉遮瑕膏",
+          "name_source": "https://browndust2-db.souseha.com/tw/costumes",
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Celia?costume=3"
         },
         {
           "label": "新服裝",
@@ -575,8 +590,9 @@
             "奇蹟紫羅蘭帕萊特"
           ],
           "status": "當期卡池海報待補",
-          "weapons": "Delineo",
-          "name_source": "https://browndust2-db.souseha.com/tw/costumes"
+          "weapons": "德里尼歐",
+          "name_source": "https://browndust2-db.souseha.com/tw/costumes",
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Palette?costume=2"
         },
         {
           "label": "限定復刻服裝",
@@ -588,8 +604,9 @@
             "名人兔女郎羅安"
           ],
           "status": "當期卡池海報待補",
-          "weapons": "Lost Magic",
-          "name_source": "https://browndust2-db.souseha.com/tw/costumes"
+          "weapons": "失落魔法",
+          "name_source": "https://browndust2-db.souseha.com/tw/costumes",
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Loen?costume=3"
         },
         {
           "label": "復刻服裝",
@@ -601,7 +618,8 @@
             "青雲道士奧爾施塔因"
           ],
           "status": "當期卡池海報待補",
-          "weapons": "Verum Lux"
+          "weapons": "貝魯姆盧克斯",
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Olstein?costume=2"
         },
         {
           "label": "新服裝",
@@ -636,8 +654,9 @@
             "溫泉管理者黎維塔"
           ],
           "status": "當期卡池海報待補",
-          "weapons": "Dark Rosarium",
-          "name_source": "https://browndust2-db.souseha.com/tw/costumes"
+          "weapons": "黑暗玫瑰念珠",
+          "name_source": "https://browndust2-db.souseha.com/tw/costumes",
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Liberta?costume=1"
         },
         {
           "label": "復刻服裝",
@@ -649,7 +668,8 @@
             "B 級偶像海倫娜"
           ],
           "status": "當期卡池海報待補",
-          "weapons": "Top Idol"
+          "weapons": "頂尖偶像",
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Helena?costume=2"
         },
         {
           "label": "復刻服裝",
@@ -673,11 +693,105 @@
             "安卓女王萊克莉斯"
           ],
           "status": "當期卡池海報待補",
-          "weapons": "Soul Curtana",
-          "name_source": "https://browndust2-db.souseha.com/tw/costumes"
+          "weapons": "靈魂卡提那",
+          "name_source": "https://browndust2-db.souseha.com/tw/costumes",
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Lecliss?costume=2"
+        },
+        {
+          "label": "尊爵不凡造型幸運抽抽樂",
+          "characters": "疾馳聖誕盧班希亞",
+          "start": "2026-12-03（維護後）",
+          "end": "2027-01-07 07:59",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "rerun_characters": [],
+          "status": "票券售至 2026-12-31 維護前；當期橫幅待補"
+        },
+        {
+          "label": "尊爵不凡造型幸運抽抽樂復刻",
+          "characters": "神祕兔女郎傑尼斯",
+          "start": "2026-12-03（維護後）",
+          "end": "2027-01-07 07:59",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "rerun_characters": [
+            "神祕兔女郎傑尼斯"
+          ],
+          "status": "票券售至 2026-12-31 維護前；當期橫幅待補"
+        },
+        {
+          "label": "尊爵不凡造型幸運抽抽樂復刻",
+          "characters": "永遠的吉祥物尤里",
+          "start": "2026-12-03（維護後）",
+          "end": "2027-01-07 07:59",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "rerun_characters": [
+            "永遠的吉祥物尤里"
+          ],
+          "status": "票券售至 2026-12-31 維護前；當期橫幅待補"
+        },
+        {
+          "label": "Step Up 抽抽樂",
+          "characters": "純白聖誕神聖悠絲緹亞",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-31（維護前）",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "rerun_characters": [],
+          "status": "階段購買獨立抽取；暫用同服裝官方立繪",
+          "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/justia/card.png",
+          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/"
+        },
+        {
+          "label": "Step Up 抽抽樂",
+          "characters": "奇蹟聖誕馬莫尼勒",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-17（維護前）",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "rerun_characters": [],
+          "status": "階段購買獨立抽取；暫用同服裝官方立繪",
+          "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/mamonir/card.png",
+          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/"
         }
       ],
-      "next_version_source": "https://t.co/2ikGO4EXNU"
+      "next_version_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+      "status_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TJ48D75ABRCW5YBBK759PT",
+      "replace_phases": true,
+      "phases": [
+        {
+          "label": "當期招募",
+          "characters": "勝利應援貝那卡",
+          "start": "2026-11-19 11:00",
+          "end": "2026-12-03 05:50",
+          "status": "官方更正收池時間",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TJ48D75ABRCW5YBBK759PT",
+          "rerun_characters": []
+        }
+      ],
+      "special_banners": [
+        {
+          "label": "當期招募復刻",
+          "characters": "最後希望羅安",
+          "start": "2026-11-19 11:00",
+          "end": "2026-12-03 05:50",
+          "status": "官方更正收池時間",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TJ48D75ABRCW5YBBK759PT",
+          "rerun_characters": [
+            "最後希望羅安"
+          ],
+          "is_rerun_banner": true
+        },
+        {
+          "label": "當期招募（跨期）復刻",
+          "characters": "苦甜兔女郎達麗安、酷魅兔女郎艾尼爾",
+          "start": "2026-11-19 11:00",
+          "end": "2026-12-17 維護前",
+          "status": "既有跨期招募",
+          "source": "https://bannerhistory.app/tw/bd2-pickup-history",
+          "rerun_characters": [
+            "苦甜兔女郎達麗安",
+            "酷魅兔女郎艾尼爾"
+          ],
+          "is_rerun_banner": true
+        }
+      ]
     },
     "gfl2": {
       "for_version": "二週年",
