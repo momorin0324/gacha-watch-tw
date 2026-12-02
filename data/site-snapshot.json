@@ -167,25 +167,27 @@
           "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611"
         },
         {
-          "label": "聯動限時調頻",
+          "label": "向終幕的夜曲",
           "characters": "卡芙卡",
           "start": "2027-01-01 12:00",
           "end": "2027-01-21 14:59",
-          "source": "https://zenless.hoyoverse.com/zh-tw/news/167400",
-          "timing_source": "https://bannerhistory.app/tw/zzz-pickup-history",
-          "status": "起訖時間依 BannerHistory（台灣時間）"
+          "source": "https://x.com/ZZZ_EN/status/2123731906000994630",
+          "timing_source": "https://x.com/ZZZ_EN/status/2123731906000994630",
+          "status": "S 級音擎「蛛蛻遺歌」另有同名調頻，開收池時間待公布；亦可透過「點映返禮」取得。",
+          "weapons": "蛛蛻遺歌",
+          "weapon_source": "https://zenless.hoyoverse.com/m/zh-tw/news/167559"
         },
         {
           "label": "下半復刻",
           "characters": "愛麗絲",
           "start": "2027-01-01 12:00",
           "end": "2027-01-12 14:59",
-          "source": "https://uu-top.com/zh-hant/blog/zzz-3-4-banners",
+          "source": "https://x.com/ZZZ_EN/status/2123731906000994630",
           "rerun_characters": [
             "愛麗絲"
           ],
-          "timing_source": "https://bannerhistory.app/tw/zzz-pickup-history",
-          "status": "起訖時間依 BannerHistory（台灣時間）"
+          "timing_source": "https://x.com/ZZZ_EN/status/2123731906000994630",
+          "status": "國際官方確認角色復刻池起訖（台灣時間）。"
         },
         {
           "label": "聯動免費領取",
@@ -213,7 +215,7 @@
       },
       "next_version_source": "https://zenless.hoyoverse.com/zh-tw/news/167400",
       "next_version_end": "2027-01-13T06:00:00+08:00",
-      "next_version_end_source": "https://store.steampowered.com/news/app/4162040/view/667252863011917055",
+      "next_version_end_source": "https://zenless.hoyoverse.com/m/zh-tw/news/167559",
       "status_source": "https://x.com/ZZZ_CHT/status/2127960948967149611"
     },
     "wuwa": {
