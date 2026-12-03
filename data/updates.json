@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T04:43:52.607444+00:00",
+  "updated_at": "2026-12-03T08:37:25.050512+00:00",
   "games": [
     {
       "id": "genshin",
@@ -1568,15 +1568,30 @@
             "characters": "椿、洛可可、菲比、布蘭特",
             "start": "2026-11-12 11:00",
             "end": "2026-12-21 11:59",
-            "status": "官方版本新聞稿確認可選角色；精確時間參照卡池整理",
-            "source": "https://prtimes.jp/main/html/rd/p/000000037.000144940.html",
+            "status": "3.8 版本更新後開放；同時只能指定一名五星共鳴者，可更換目標",
+            "source": "https://www.taptap.cn/moment/869531543377282130",
             "rerun_characters": [
               "椿",
               "洛可可",
               "菲比",
               "布蘭特"
             ],
-            "timing_source": "https://bannerhistory.app/tw/wuwa-pickup-history"
+            "timing_source": "https://bannerhistory.app/tw/wuwa-pickup-history",
+            "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/37/144940-37-215ed2710928e02d191a5ceb73ea2ad2-1920x1080.jpg",
+            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000037.000144940.html"
+          },
+          {
+            "label": "迴響鑄憶Ⅱ · 武器憶旅喚取",
+            "pool_type": "equipment",
+            "characters": "五星武器自選",
+            "weapons": "裁春、悲喜劇、和光回唱、不滅航路",
+            "four_star": "不歸孤軍、奇幻變奏、今州守望",
+            "start": "2026-11-12（3.8 版本更新後）",
+            "end": "2026-12-21 11:59",
+            "source": "https://www.taptap.cn/moment/869533055302241698",
+            "status": "同時只能指定一把五星武器，可更換目標",
+            "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/37/144940-37-14ded88e2b902ed628884b9ab6774ced-1920x1080.jpg",
+            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000037.000144940.html"
           }
         ],
         "next": "永明的燼焰",
