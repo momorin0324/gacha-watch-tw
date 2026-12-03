@@ -42,6 +42,23 @@ jobs:
           revision = sha256(script.read_bytes()).hexdigest()[:12]
           template = re.sub(r'assets/pool-carousel\.js\?v=[^"]+',
                             f'assets/pool-carousel.js?v={revision}', template)
+          legacy_stamp = "if(stamp)stamp.textContent='同步資料：'+(payload.updated_at||'尚無新公告');"
+          status_stamp = """if (stamp) {
+              try {
+                const response = await fetch('./data/sync_status.json', {cache: 'no-store'});
+                if (!response.ok) throw new Error('HTTP ' + response.status);
+                const checkedAt = new Date((await response.json()).checked_at);
+                if (Number.isNaN(checkedAt.getTime())) throw new Error('Invalid check time');
+                const localTime = new Intl.DateTimeFormat('zh-TW', {
+                  timeZone: 'Asia/Taipei', month: '2-digit', day: '2-digit',
+                  hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+                }).format(checkedAt);
+                stamp.textContent = '最近公告檢查：' + localTime + '（台灣時間）';
+              } catch (error) {
+                stamp.textContent = '公告檢查時間暫無資料';
+              }
+            }"""
+          template = template.replace(legacy_stamp, status_stamp)
           page.write_text(template, encoding="utf-8")
           PY
       - uses: actions/configure-pages@v5
@@ -61,7 +78,7 @@ jobs:
         run: |
           set -euo pipefail
           served="$(mktemp)"
-          for file in data/updates.json data/site-snapshot.json; do
+          for file in data/updates.json data/site-snapshot.json data/sync_status.json; do
             verified=false
             for attempt in 1 2 3 4 5 6; do
               if curl --fail --silent --show-error --max-time 10 \
