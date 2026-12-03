@@ -2927,6 +2927,18 @@
       "2.5週年|2025-04-24|莫莉": {
         "timing_source": "https://nikke.hotcool.tw/News_detail-137",
         "timing_note": "待排除錯誤卡池：官方第4.4節為登入獎勵SSR莫莉，第4.1及4.5節另有自選寶箱；目前未找到對應限定招募證據，不以活動日期代替卡池日期。"
+      },
+      "2.5週年|2025-04-24|米哈拉：羈絆鎖鏈": {
+        "start_date": "2025-05-01 04:00",
+        "end_date": "2025-05-22 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-137",
+        "timing_note": "台港澳官方公告第1.2節；UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵及時間一致。"
+      },
+      "2025新年|2024-12-31|拉毗：小紅帽": {
+        "start_date": "2024-12-31 23:00",
+        "end_date": "2025-01-23 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-121",
+        "timing_note": "台港澳官方公告第1.1節；UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵及時間一致。"
       }
     }
   }
