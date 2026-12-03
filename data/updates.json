@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T03:19:27.188277+00:00",
+  "updated_at": "2026-12-03T04:43:52.607444+00:00",
   "games": [
     {
       "id": "genshin",
@@ -173,12 +173,6 @@
         "source": "https://www.hoyolab.com/article/47306125",
         "title": "「壞滅肇始之時」7.2版本更新說明"
       },
-      "upcoming_preview": {
-        "version": "7.3",
-        "start": "2026-12-04T20:00:00+08:00",
-        "url": "https://www.youtube.com/live/JvJ3DXmwTmE",
-        "source": "https://www.hoyolab.com/article/47629506"
-      },
       "public_lifecycle": {
         "current": "7.2",
         "version_start": "2026-11-04",
@@ -224,6 +218,12 @@
         "preview_url": "https://www.youtube.com/live/JvJ3DXmwTmE",
         "preview_source": "https://www.hoyolab.com/article/47629506",
         "pending_pool_ends": []
+      },
+      "upcoming_preview": {
+        "version": "7.3",
+        "start": "2026-12-04T20:00:00+08:00",
+        "url": "https://www.youtube.com/live/JvJ3DXmwTmE",
+        "source": "https://www.hoyolab.com/article/47629506"
       }
     },
     {
@@ -923,31 +923,12 @@
         "source": "https://www.browndust2.com/en-us/news/view?id=01M7QMQWCJSWQEXTKYC3B1PX5Z"
       },
       "public_lifecycle": {
-        "current": "Cheer On! 加油！",
-        "version_start": "2026-11-19（當期活動開始）",
+        "current": "3.5 週年",
+        "version_start": "2026-12-03（官方確認已開放）",
         "version_end": null,
-        "source": "https://bannerhistory.app/tw/bd2-pickup-history",
-        "source_status": "當期服裝與起訖時間參考 BannerHistory 繁體中文彙整；版本起訖非官方版本號，暫不虛構",
-        "phases": [],
-        "special_banners": [
-          {
-            "label": "當期招募（跨期）復刻",
-            "characters": "苦甜兔女郎達麗安、酷魅兔女郎艾尼爾",
-            "start": "2026-11-19 11:00",
-            "end": "2026-12-17 維護前",
-            "status": "既有跨期招募",
-            "source": "https://bannerhistory.app/tw/bd2-pickup-history",
-            "rerun_characters": [
-              "苦甜兔女郎達麗安",
-              "酷魅兔女郎艾尼爾"
-            ],
-            "is_rerun_banner": true
-          }
-        ],
-        "next": "3.5 週年",
-        "date": "2026-12-03",
-        "status": "12/3 05:50–11:25 預定停服維護；當日原定維護前或 07:59 結束的卡池提前至 05:50。3.5 週年與首批卡池於維護後開放",
-        "next_phases": [
+        "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+        "source_status": "改版維護開始",
+        "phases": [
           {
             "label": "新限定服裝",
             "characters": "純白聖誕神聖悠絲緹亞",
@@ -1348,10 +1329,69 @@
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8BK1RMWK1CQWKVJ7EWXBDQX"
           }
         ],
+        "special_banners": [
+          {
+            "label": "當期招募（跨期）復刻",
+            "characters": "苦甜兔女郎達麗安、酷魅兔女郎艾尼爾",
+            "start": "2026-11-19 11:00",
+            "end": "2026-12-17 維護前",
+            "status": "既有跨期招募",
+            "source": "https://bannerhistory.app/tw/bd2-pickup-history",
+            "rerun_characters": [
+              "苦甜兔女郎達麗安",
+              "酷魅兔女郎艾尼爾"
+            ],
+            "is_rerun_banner": true,
+            "origin_version": "Cheer On! 加油！",
+            "origin_version_start": "2026-11-19（當期活動開始）",
+            "origin_version_source": "https://bannerhistory.app/tw/bd2-pickup-history"
+          }
+        ],
+        "next": "待官方公布",
+        "date": null,
+        "status": "待官方公布",
+        "next_phases": [],
         "preview_date": null,
         "preview_url": null,
-        "next_version_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+        "next_version_source": null,
+        "next_version_confirmed_open_at": null,
+        "next_version_open_source": null,
+        "next_version_maintenance_start": null,
+        "next_version_maintenance_end": null,
+        "next_version_maintenance_source": null,
+        "next_version_start": null,
+        "next_version_end": null,
+        "preview_source": null,
+        "version_handoff": {
+          "start": "2026-12-03T05:50:00+08:00",
+          "maintenance_end": "2026-12-03T11:25:00+08:00",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TJ48D75ABRCW5YBBK759PT",
+          "status": "官方確認已開放"
+        },
         "pending_pool_ends": [
+          "純白聖誕神聖悠絲緹亞",
+          "奇蹟聖誕馬莫尼勒",
+          "找回的命運神聖悠絲緹亞",
+          "羅賓漢傑尼斯",
+          "引退的傳奇奧利維爾",
+          "印鑑掠奪者盧班希亞",
+          "回歸偶像尤里",
+          "化裝舞會兔女郎西利亞",
+          "聖誕主宰斐傑",
+          "奇蹟紫羅蘭帕萊特",
+          "青雲道士奧爾施塔因",
+          "巡邏裝甲拉菲娜",
+          "淨化巫女葛拉娜德",
+          "溫泉管理者黎維塔",
+          "B 級偶像海倫娜",
+          "新進員工內布利斯",
+          "純白聖誕神聖悠絲緹亞",
+          "奇蹟聖誕馬莫尼勒",
+          "自選 1 種五星服裝",
+          "自選裝備",
+          "保證 1 種五星服裝",
+          "可重抽的 10 連服裝抽取",
+          "從自選 12 種服裝中取得 3 種",
           "苦甜兔女郎達麗安、酷魅兔女郎艾尼爾"
         ]
       }
@@ -1694,16 +1734,12 @@
     {
       "id": "nikke",
       "public_lifecycle": {
-        "current": "SKY ON THE ROCK",
-        "version_start": "2026-11-19（活動開始）",
+        "current": "A.C.P.U.! HO HO HOLD IT!",
+        "version_start": null,
         "version_end": null,
         "source": "https://nikke.hotcool.tw/News_detail-246",
-        "source_status": "台港澳繁體中文官方 11/19 更新公告確認思凱招募及活動時間；下次版本尚未正式公布",
-        "phases": [],
-        "next": "A.C.P.U.! HO HO HOLD IT!",
-        "date": "2026-12-03",
-        "status": "12/3 10:00～17:00 預計維護，首批招募於維護後開始",
-        "next_phases": [
+        "source_status": "改版維護開始",
+        "phases": [
           {
             "label": "限時招募",
             "characters": "布蕾德：聖誕蛋糕",
@@ -1760,9 +1796,28 @@
             "status": "同款限定時裝的繁中官方預告圖；抽取使用專用道具「黑牡丹」"
           }
         ],
+        "next": "待官方公布",
+        "date": null,
+        "status": "待官方公布",
+        "next_phases": [],
         "preview_date": null,
         "preview_url": null,
         "special_banners": [],
+        "next_version_maintenance_start": null,
+        "next_version_maintenance_end": null,
+        "next_version_maintenance_source": null,
+        "next_version_start": null,
+        "next_version_source": null,
+        "next_version_end": null,
+        "next_version_confirmed_open_at": null,
+        "next_version_open_source": null,
+        "preview_source": null,
+        "version_handoff": {
+          "start": "2026-12-03T10:00:00+08:00",
+          "maintenance_end": "2026-12-03T17:00:00+08:00",
+          "source": "https://nikke.hotcool.tw/News_detail-251",
+          "status": "維護中，卡池預定維護後開放"
+        },
         "pending_pool_ends": []
       }
     }
@@ -2024,7 +2079,7 @@
           "label": "當期招募",
           "characters": "勝利應援貝那卡",
           "start": "2026-11-19 11:00",
-          "end": "2026-12-03T05:50:59+08:00",
+          "end": "2026-12-03T05:50:00+08:00",
           "status": "官方更正收池時間",
           "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TJ48D75ABRCW5YBBK759PT",
           "rerun_characters": [],
@@ -2034,7 +2089,7 @@
           "label": "當期招募復刻",
           "characters": "最後希望羅安",
           "start": "2026-11-19 11:00",
-          "end": "2026-12-03T05:50:59+08:00",
+          "end": "2026-12-03T05:50:00+08:00",
           "status": "官方更正收池時間",
           "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TJ48D75ABRCW5YBBK759PT",
           "rerun_characters": [
