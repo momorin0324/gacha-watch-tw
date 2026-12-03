@@ -15,10 +15,9 @@ on:
       - 'config/official_accounts.json'
       - 'data/verified-releases.json'
       - 'data/site-snapshot.json'
-      - '.github/workflows/sync.yml'
   schedule:
-    # Check every hour, away from the top of the hour.
-    - cron: '19 * * * *'
+    # 09:00 Asia/Taipei (UTC+8).
+    - cron: '0 1 * * *'
   workflow_dispatch:
 permissions:
   contents: write
