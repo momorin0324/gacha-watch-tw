@@ -2889,6 +2889,44 @@
         "end_date": "2025-05-29 03:59",
         "timing_source": "https://nikke.hotcool.tw/News_detail-139",
         "timing_note": "台港澳官方公告第1.1節；UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵核對。實際開池時分未核實，不採原17:00。"
+      },
+      "福音戰士第二部|2025-02-20|明日香：WILLE": {
+        "start_date": "2025-02-20（維護結束後）",
+        "end_date": "2025-03-13 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-129",
+        "timing_note": "台港澳官方公告第1.1節；官方全名式波．明日香．蘭格雷：WILLE；實際開池時分未核實。 UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵核對。"
+      },
+      "福音戰士第二部|2025-02-20|綾波麗(暫定)": {
+        "start_date": "2025-02-27 04:00",
+        "end_date": "2025-03-13 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-129",
+        "timing_note": "台港澳官方公告第1.2節；官方名稱綾波零（暫稱）。 UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵核對。"
+      },
+      "招募紀錄|2025-03-13|特蕾娜": {
+        "start_date": "2025-03-13（維護結束後）",
+        "end_date": "2025-03-27 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-132",
+        "timing_note": "台港澳官方公告第1.1節；實際開池時分未核實。 UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵核對。"
+      },
+      "2.5週年|2025-04-24|小美人魚": {
+        "start_date": "2025-04-24（維護結束後）",
+        "end_date": "2025-05-15 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-137",
+        "timing_note": "台港澳官方公告第1.1節；實際開池時分未核實。 UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵核對。"
+      },
+      "招募紀錄|2025-05-29|K": {
+        "start_date": "2025-05-29（維護結束後）",
+        "end_date": "2025-06-11 22:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-142",
+        "timing_note": "台港澳官方公告第1.1節；實際開池時分未核實。 UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵核對。"
+      },
+      "福音戰士第二部|2025-02-20|明日香、綾波麗、真理": {
+        "timing_source": "https://nikke.hotcool.tw/News_detail-129",
+        "timing_note": "待拆分：第2.1至2.3節確認三個獨立復刻池，明日香2025-02-20維護後，零及真理2025-02-27 04:00，皆至2025-03-13 03:59:59 UTC+8。原合併鍵不可套用單一起日；明日香實際開池時分未核實。"
+      },
+      "2.5週年|2025-04-24|莫莉": {
+        "timing_source": "https://nikke.hotcool.tw/News_detail-137",
+        "timing_note": "待排除錯誤卡池：官方第4.4節為登入獎勵SSR莫莉，第4.1及4.5節另有自選寶箱；目前未找到對應限定招募證據，不以活動日期代替卡池日期。"
       }
     }
   }
