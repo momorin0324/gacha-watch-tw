@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T08:37:25.050512+00:00",
+  "updated_at": "2026-12-03T09:34:40.010496+00:00",
   "games": [
     {
       "id": "genshin",
@@ -1366,7 +1366,8 @@
           "start": "2026-12-03T05:50:00+08:00",
           "maintenance_end": "2026-12-03T11:25:00+08:00",
           "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TJ48D75ABRCW5YBBK759PT",
-          "status": "官方確認已開放"
+          "status": "官方確認已開放",
+          "open_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8WZQX7DG51R5HHTP1AHWBC7"
         },
         "pending_pool_ends": [
           "純白聖誕神聖悠絲緹亞",
@@ -1750,7 +1751,7 @@
       "id": "nikke",
       "public_lifecycle": {
         "current": "A.C.P.U.! HO HO HOLD IT!",
-        "version_start": null,
+        "version_start": "2026-12-03（官方確認已開放）",
         "version_end": null,
         "source": "https://nikke.hotcool.tw/News_detail-246",
         "source_status": "改版維護開始",
@@ -1831,7 +1832,8 @@
           "start": "2026-12-03T10:00:00+08:00",
           "maintenance_end": "2026-12-03T17:00:00+08:00",
           "source": "https://nikke.hotcool.tw/News_detail-251",
-          "status": "維護中，卡池預定維護後開放"
+          "status": "官方確認已開放",
+          "open_source": "https://nikke.hotcool.tw/News_detail-251"
         },
         "pending_pool_ends": []
       }
