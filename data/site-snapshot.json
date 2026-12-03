@@ -141,7 +141,9 @@
       ],
       "next": "待官方公布",
       "date": null,
-      "status": "待官方公布"
+      "status": "待官方公布",
+      "current_version_end": "2026-12-23T06:00:00+08:00",
+      "current_version_end_source": "https://www.hoyolab.com/article/47394097"
     },
     "zzz": {
       "for_version": "3.3",
