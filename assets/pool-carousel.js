@@ -1,3 +1,34 @@
+const lifecycleActivation = Date.parse('2026-12-03T11:18:33+08:00');
+
+function publicPoolCutoff(value) {
+  const exact = verifiedTime(value);
+  if (exact) return Date.parse(exact);
+  const text = String(value || '');
+  const clock = text.match(/(20\d\d-\d\d-\d\d)[ T](\d\d:\d\d)(?::(\d\d))?/);
+  if (clock) return Date.parse(`${clock[1]}T${clock[2]}:${clock[3] || '59'}+08:00`);
+  if (/^20\d\d-\d\d-\d\d$/.test(text)) return Date.parse(`${text}T23:59:59+08:00`);
+  return NaN;
+}
+
+const renderLegacyCountdown = bannerRemaining;
+bannerRemaining = function (end) {
+  if (Date.now() < lifecycleActivation) return renderLegacyCountdown(end);
+  const target = publicPoolCutoff(end);
+  if (!Number.isFinite(target)) return '';
+  return `<span class="banner-count live-countdown${target <= Date.now() ? ' ended' : ''}" data-end-ms="${target}" title="台灣時間結束：${e(displayTime(end))}">${countdownText(target - Date.now())}</span>`;
+};
+
+const advanceLegacyVersions = advanceWebsiteVersions;
+advanceWebsiteVersions = function (now = Date.now()) {
+  return now < lifecycleActivation && advanceLegacyVersions(now);
+};
+
+function endedArchivePools(entry) {
+  const now = Date.now();
+  return (entry.phases || []).filter(pool =>
+    !pool.time_unverified && publicPoolCutoff(pool.end || pool.end_date || pool.end_note) <= now);
+}
+
 function mergeDuplicateBanners(pools, preferReviewed = false) {
   const nameKey = name => name.normalize('NFKC').replace(/[\s·・•･‧]/g, '');
   const timeKey = time => {
@@ -12,11 +43,11 @@ function mergeDuplicateBanners(pools, preferReviewed = false) {
   const kind = pool => {
     if (pool.pool_type) return pool.pool_type;
     const label = pool.label || pool.phase || '';
-    if (/免費領取|免費獲取|登入贈送/.test(label)) return 'free';
-    if (/時裝抽取|服裝抽取/.test(label)) return 'costume';
-    if (/自選/.test(label)) return 'selection';
+    if (/免費領取|免費獲取|登入領取|登入贈送/.test(label)) return 'free';
+    if (/時裝抽取|服裝抽取|造型幸運|尊爵不凡/.test(label)) return 'costume';
+    if (/自選|篩選|集錄/.test(label)) return 'selection';
     if (/武器活動|武器池|音擎池|音擎頻道|裝備池|軍備提升|靈子池|羈點觀測/.test(label)) return 'equipment';
-    return 'recruitment';
+    return /step\s*up/i.test(label) ? 'step-up' : 'recruitment';
   };
   const sameTime = (a, b, allowRelative) => {
     if (!a.text || !b.text) return false;
@@ -30,13 +61,15 @@ function mergeDuplicateBanners(pools, preferReviewed = false) {
   for (const pool of pools) {
     const names = [...new Set(poolNames(pool).map(nameKey))].sort();
     const identity = JSON.stringify([kind(pool), names]);
+    const region = String(pool.server || pool.region || '').normalize('NFKC').trim();
     const startValue = pool.start || pool.start_note || pool.start_date;
     const start = timeKey(startValue);
     const end = timeKey(pool.end || pool.end_note || pool.end_date);
     const previous = names.length && rows.find(row => row.identity === identity &&
+      (!region || !row.region || region === row.region) &&
       sameTime(start, row.start, true) && (!end.text || !row.end.text || sameTime(end, row.end, false)));
     if (!previous) {
-      rows.push({ pool, names, identity, start, end, exactStart: startValue });
+      rows.push({ pool, names, identity, region, start, end, exactStart: startValue });
       continue;
     }
     const fields = Object.fromEntries(Object.entries(pool).filter(([, value]) => value != null && value !== ''));
@@ -366,7 +399,9 @@ function estimatedUpdate(game, today) {
 
   const originalHistoryRelease = isHistoryReleased;
   isHistoryReleased = function (entry) {
-    if (!originalHistoryRelease(entry) || entry.mergedIntoVersion) return false;
+    if (entry.mergedIntoVersion) return false;
+    if (entry.partial_lifecycle) return endedArchivePools(entry).length > 0;
+    if (!originalHistoryRelease(entry)) return false;
     const now = Date.now();
     const game = seed.find(item => item.id === entry.game);
     const scheduled = [...(game?.phases || []), ...(game?.special_banners || []), ...(game?.next_phases || [])];
@@ -561,11 +596,12 @@ function estimatedUpdate(game, today) {
 
   function archivedPools(entry) {
     const groups = new Map();
-    for (const pool of entry.phases || []) {
+    const pools = entry.partial_lifecycle ? endedArchivePools(entry) : entry.phases || [];
+    for (const pool of pools) {
       const start = String(displayTime(pool.start || pool.start_date || pool.start_note) || '');
       const end = String(displayTime(pool.end || pool.end_date || pool.end_note) || '');
       const label = String(pool.phase || pool.label || '');
-      const exceptional = entry.game === 'endfield' || pool.pool_type ||
+      const exceptional = entry.partial_lifecycle || entry.game === 'endfield' || pool.pool_type ||
         /自選|集錄|獨立|免費領取|免費獲取|贈送|特殊|時裝抽取|服裝抽取|武器池|音擎池|裝備池|軍備提升|靈子池/.test(label);
       const key = start && end && !exceptional ? [start, end].join('|') : pool;
       const previous = groups.get(key);
@@ -779,8 +815,29 @@ function estimatedUpdate(game, today) {
 
 // Official records may have a confirmed opening time and a pending closing time.
 {
+  function mergeArchivedPools(record) {
+    const aliases = { hsr: 'starrail', azurpromilia: 'promilia', silverpalace: 'silver', nter: 'nte' };
+    const game = aliases[record.game] || record.game;
+    const index = verifiedHistory.findIndex(entry => entry.game === game && entry.version === record.version);
+    const previous = verifiedHistory[index];
+    const incoming = endedArchivePools(record).map(pool => ({
+      ...pool, phase: pool.label || pool.phase, five_star: pool.characters,
+      start_date: displayTime(pool.start), end_date: displayTime(pool.end)
+    }));
+    const phases = mergeDuplicateBanners([...(previous ? endedArchivePools(previous) : []), ...incoming], true);
+    const entry = { ...previous, ...record, game, phases, record_type: 'banner_history',
+      source_type: 'official', verification: '已結束卡池',
+      characters: phases.map(pool => poolNames(pool).join('、')).join('、') };
+    if (index === -1) verifiedHistory.push(entry);
+    else verifiedHistory[index] = entry;
+  }
+
   const parseDatedVersion = syncedVersion;
   syncedVersion = function (record) {
+    if (record?.partial_lifecycle) {
+      mergeArchivedPools(record);
+      return null;
+    }
     let parsed = parseDatedVersion(record);
     if (!parsed && record?.end === null) {
       const start = verifiedTime(record.start);
@@ -859,6 +916,11 @@ function estimatedUpdate(game, today) {
     template.innerHTML = markup;
     const layer = template.content.querySelector('.phase-backdrop');
     if (layer) layer.dataset.reruns = JSON.stringify(reruns);
+    if (pool.origin_version) {
+      const note = document.createElement('small');
+      note.textContent = '原版本 ' + pool.origin_version;
+      template.content.querySelector('.phase-copy')?.append(note);
+    }
     const heading = template.content.querySelector('.phase-heading strong');
     if (heading && names.length) {
       heading.textContent = pool.label + ' · ';
@@ -885,7 +947,7 @@ function estimatedUpdate(game, today) {
     const row = snapshot[game.id];
     const matchesVersion = row && (game.current === row.for_version || game.current === row.current ||
       (game.id === 'promilia' && game.current === row.next));
-    const snapshotArt = matchesVersion ? row.phase_art || {} : {};
+    const snapshotArt = matchesVersion && !game.public_lifecycle ? row.phase_art || {} : {};
     for (const pool of [...game.phases, ...(game.special_banners || []), ...(game.next_phases || [])]) {
       const detail = snapshotArt[pool.characters];
       if (detail) Object.assign(pool, detail);
@@ -905,6 +967,7 @@ function estimatedUpdate(game, today) {
   }
 
   function applySnapshot(game) {
+    if (game.public_lifecycle) return false;
     const row = snapshot[game.id];
     if (!row || (game.current !== row.for_version && game.current !== row.current)) return false;
     const { for_version, replace_phases, phase_art, next, date, status, next_phases, next_version_start,
@@ -931,6 +994,18 @@ function estimatedUpdate(game, today) {
   }
 
   applyVersionFeed = function (game, patch) {
+    if (patch.public_lifecycle && Date.now() >= lifecycleActivation) {
+      const published = patch.public_lifecycle;
+      Object.assign(game, published, {
+        public_lifecycle: true,
+        version_start: displayTime(published.version_start),
+        version_end: displayTime(published.version_end),
+        preview_date: displayTime(published.preview_date),
+        banner: published.phases.map(pool => pool.characters).join('、') || '待官方公布'
+      });
+      arrangeBanners(game);
+      return true;
+    }
     const applied = applyFeed(game, patch);
     const refreshed = applySnapshot(game);
     arrangeBanners(game);

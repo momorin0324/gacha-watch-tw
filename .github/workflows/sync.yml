@@ -8,6 +8,7 @@ on:
       - 'scripts/collect_hoyolab_evidence.py'
       - 'scripts/apply_official_versions.py'
       - 'scripts/publish_snapshot_lifecycle.py'
+      - 'scripts/publish_public_lifecycle.py'
       - 'scripts/advance_versions.py'
       - 'scripts/sync_endfield.py'
       - 'tests/**'
@@ -17,7 +18,7 @@ on:
       - '.github/workflows/sync.yml'
   schedule:
     # Check every hour, away from the top of the hour.
-    - cron: '17 * * * *'
+    - cron: '19 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -28,6 +29,8 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      data_ready: ${{ steps.commit.outcome == 'success' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,6 +58,7 @@ jobs:
       - name: Publish official version lifecycle
         run: python scripts/apply_official_versions.py
       - name: Commit verified field-level updates
+        id: commit
         run: |
           set -euo pipefail
           if ! git diff --quiet -- data/updates.json data/sync_status.json || test -n "$(git ls-files --others --exclude-standard data/sync_status.json)"; then
@@ -88,6 +92,7 @@ jobs:
           exit 1
   publish:
     needs: sync
+    if: ${{ !cancelled() && needs.sync.outputs.data_ready == 'true' }}
     uses: ./.github/workflows/pages.yml
     permissions:
       contents: read

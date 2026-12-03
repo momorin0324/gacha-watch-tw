@@ -619,10 +619,12 @@
           "rerun_characters": [
             "名人兔女郎羅安"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
           "weapons": "失落魔法",
           "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Loen?costume=3"
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Loen?costume=3",
+          "banner_image": "https://image-bd2db.souseha.com/characters-large/Loen_3_large.webp",
+          "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
         },
         {
           "label": "復刻服裝",
@@ -633,9 +635,11 @@
           "rerun_characters": [
             "青雲道士奧爾施塔因"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
           "weapons": "貝魯姆盧克斯",
-          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Olstein?costume=2"
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Olstein?costume=2",
+          "banner_image": "https://image-bd2db.souseha.com/characters-large/Olstein_2_large.webp",
+          "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
         },
         {
           "label": "新服裝",
@@ -658,9 +662,11 @@
           "rerun_characters": [
             "淨化巫女葛拉娜德"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
           "weapons": "葛洛堤女王",
-          "name_source": "https://browndust2-db.souseha.com/tw/characters/Granadair?costume=2"
+          "name_source": "https://browndust2-db.souseha.com/tw/characters/Granadair?costume=2",
+          "banner_image": "https://image-bd2db.souseha.com/characters-large/Granadair_2_large.webp",
+          "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
         },
         {
           "label": "復刻服裝",
@@ -671,10 +677,12 @@
           "rerun_characters": [
             "溫泉管理者黎維塔"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
           "weapons": "黑暗玫瑰念珠",
           "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Liberta?costume=1"
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Liberta?costume=1",
+          "banner_image": "https://image-bd2db.souseha.com/characters-large/Liberta_1_large.webp",
+          "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
         },
         {
           "label": "復刻服裝",
@@ -685,9 +693,11 @@
           "rerun_characters": [
             "B 級偶像海倫娜"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
           "weapons": "頂尖偶像",
-          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Helena?costume=2"
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Helena?costume=2",
+          "banner_image": "https://image-bd2db.souseha.com/characters-large/Helena_2_large.webp",
+          "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
         },
         {
           "label": "復刻服裝",
@@ -698,10 +708,12 @@
           "rerun_characters": [
             "新進員工內布利斯"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
           "weapons": "月影",
           "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Nebris?costume=1",
-          "name_source": "https://browndust2-db.souseha.com/tw/characters/Nebris?costume=1"
+          "name_source": "https://browndust2-db.souseha.com/tw/characters/Nebris?costume=1",
+          "banner_image": "https://image-bd2db.souseha.com/characters-large/Nebris_3_large.webp",
+          "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
         },
         {
           "label": "復刻服裝",
@@ -712,10 +724,12 @@
           "rerun_characters": [
             "安卓女王萊克莉斯"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
           "weapons": "靈魂卡提那",
           "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Lecliss?costume=2"
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Lecliss?costume=2",
+          "banner_image": "https://image-bd2db.souseha.com/characters-large/Lecliss_2_large.webp",
+          "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
         },
         {
           "label": "尊爵不凡造型幸運抽抽樂",

@@ -8,6 +8,7 @@ import unicodedata
 from advance_versions import DATA, ROOT, advance, timestamp, valid_version
 from parse_official_announcements import verified_times
 from publish_snapshot_lifecycle import import_public_snapshot
+from publish_public_lifecycle import ACTIVE_FROM, load_public_schedule
 from sync_hoyolab_official import save, valid_notice
 
 # The labels must identify version boundaries, not maintenance or event times.
@@ -69,7 +70,7 @@ def publish(doc, now, *, advance_first=True):
         game = dict(original)
         if game.get("official_source_verified") is True:
             archived = {h["version"] for h in result.get("history", [])
-                        if h.get("game") == game["id"]}
+                        if h.get("game") == game["id"] and not h.get("partial_lifecycle")}
             records = {}
             previews = {}
             for notice in game.get("official_announcements", []):
@@ -133,7 +134,8 @@ def merge_verified_releases(doc, feed, now):
                 game["current_version"] = current = merge_release({}, current_patch)
         record = entries.get("next_version")
         if valid_version(record) and not any(
-                archived["game"] == game_id and archived["version"] == record["version"]
+                not archived.get("partial_lifecycle") and archived["game"] == game_id
+                and archived["version"] == record["version"]
                 for archived in doc.get("history", [])):
             start = timestamp(record["start"])
             current_start = timestamp(current.get("start"))
@@ -179,11 +181,18 @@ def merge_release(previous, incoming):
     return {**previous, **incoming, "end": incoming.get("end") or previous.get("end"), "phases": list(phases.values())}
 
 
-if __name__ == "__main__":
+def run():
     old = json.loads(DATA.read_text(encoding="utf-8"))
     now = dt.datetime.now(dt.timezone.utc)
     releases = json.loads((DATA.parent / "verified-releases.json").read_text(encoding="utf-8"))
     verified = merge_verified_releases(publish(old, now, advance_first=False), releases, now)
-    result = advance(import_public_snapshot(verified, now), now)[0]
+    if now >= ACTIVE_FROM:
+        result = load_public_schedule(ROOT, verified, now)
+    else:
+        result = advance(import_public_snapshot(verified, now), now)[0]
     if result != old:
         save(DATA, {**result, "updated_at": now.isoformat()})
+
+
+if __name__ == "__main__":
+    run()
