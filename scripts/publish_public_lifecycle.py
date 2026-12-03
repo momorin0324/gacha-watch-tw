@@ -25,7 +25,7 @@ POOL_KINDS = (
 )
 NEXT_FIELDS = (
     "next", "date", "status", "next_phases", "next_version_start", "next_version_source",
-    "next_version_end", "next_version_confirmed_open_at", "next_version_open_source",
+    "next_version_end", "next_version_confirmed_open_at", "next_version_confirmed_open_date", "next_version_open_source",
     "next_version_maintenance_start", "next_version_maintenance_end",
     "next_version_maintenance_source", "preview_date", "preview_url", "preview_source",
 )
@@ -278,19 +278,30 @@ def apply_maintenance_handoff(view, row, now):
     if not start or now < start:
         return
     confirmed = timestamp(row.get("next_version_confirmed_open_at"))
+    observed_date = row.get("next_version_confirmed_open_date") or ""
+    open_source = row.get("next_version_open_source")
+    # An official notice may be edited in place without a publication clock.
+    # A verified calendar date updates the label but supplies no opening instant.
+    confirmation_date = None
+    if confirmed and confirmed <= now:
+        confirmation_date = confirmed.astimezone(TAIPEI).date().isoformat()
+    elif (open_source and open_source.startswith("https://") and DATE.fullmatch(observed_date)
+          and start.date().isoformat() <= observed_date <= now.astimezone(TAIPEI).date().isoformat()):
+        confirmation_date = observed_date
     opening = local_time(row.get("next_version_start"))
     view["version_handoff"] = {
         "start": start.isoformat(),
         "maintenance_end": end.isoformat() if end else None,
         "source": row.get("next_version_maintenance_source") or row.get("next_version_source") or view.get("source"),
-        "status": ("官方確認已開放" if confirmed and confirmed <= now else
+        "status": ("官方確認已開放" if confirmation_date else
                    "維護中，卡池預定維護後開放" if (not end or now < end) and (not opening or now < opening)
                    else "卡池依公告時程開放" if opening and now >= opening
                    else "預定維護時段已過，實際開服待官方確認"),
     }
+    if confirmation_date and open_source:
+        view["version_handoff"]["open_source"] = open_source
     view["version_start"] = (opening.isoformat() if opening else
-                             f"{confirmed.astimezone(TAIPEI):%Y-%m-%d}（官方確認已開放）"
-                             if confirmed and confirmed <= now else None)
+                             f"{confirmation_date}（官方確認已開放）" if confirmation_date else None)
 
 
 def promote(view, row, when, reason):

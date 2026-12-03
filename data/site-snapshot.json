@@ -1082,7 +1082,9 @@
       ],
       "next_version_maintenance_start": "2026-12-03T10:00:00+08:00",
       "next_version_maintenance_end": "2026-12-03T17:00:00+08:00",
-      "next_version_maintenance_source": "https://nikke.hotcool.tw/News_detail-251"
+      "next_version_maintenance_source": "https://nikke.hotcool.tw/News_detail-251",
+      "next_version_confirmed_open_date": "2026-12-03",
+      "next_version_open_source": "https://nikke.hotcool.tw/News_detail-251"
     }
   }
 }

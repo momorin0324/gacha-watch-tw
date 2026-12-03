@@ -162,6 +162,20 @@ class PublicLifecycleTests(unittest.TestCase):
                 self.assertEqual([(h["version"], len(h["phases"])) for h in ended["history"]], [("old", 1)])
                 self.assertEqual(ended, advance_public_schedule(ended, snapshot, seed, moment("16:00:00")))
 
+    def test_edited_open_notice_without_publication_timestamp(self):
+        doc, snapshot, seed, _ = examples()
+        row = snapshot["games"]["nikke"]
+        row.update(next_version_confirmed_open_date="2026-12-03",
+                   next_version_open_source="https://nikke.hotcool.tw/News_detail-251")
+        now = moment("17:30:00")
+        result = advance_public_schedule(doc, snapshot, seed, now)
+        nikke = view(result, "nikke")
+        self.assertEqual(nikke["version_handoff"]["status"], "官方確認已開放")
+        self.assertEqual(nikke["version_handoff"]["open_source"], row["next_version_open_source"])
+        self.assertEqual(nikke["version_start"], "2026-12-03（官方確認已開放）")
+        self.assertEqual(nikke["phases"][0]["start"], "2026-12-03（維護後）")
+        self.assertEqual(result, advance_public_schedule(result, snapshot, seed, now))
+
     def test_latest_maintenance_schedule_and_cancellation(self):
         row = {"date": "2026-12-03", "status": "維護延期，時間另行公告",
                "next_version_start": moment("15:00:00").isoformat()}
