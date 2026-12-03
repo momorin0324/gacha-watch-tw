@@ -83,25 +83,29 @@ class PublicLifecycleTests(unittest.TestCase):
         by_game = {h["game"]: [p["characters"] for p in h["phases"]] for h in result["history"]}
         self.assertEqual(by_game, {"bd2": ["勝利應援貝那卡", "最後希望羅安"], "nikke": ["思凱", "紅蓮：弒神"]})
         self.assertEqual(view(result, "bd2")["special_banners"][0]["characters"], bunnies)
-        self.assertEqual(view(result, "bd2")["current"], "Cheer On! 加油！")
-        self.assertEqual(view(result, "nikke")["current"], "SKY ON THE ROCK")
+        self.assertEqual(view(result, "bd2")["current"], "3.5 週年")
+        self.assertEqual(view(result, "nikke")["current"], "A.C.P.U.! HO HO HOLD IT!")
 
     def test_scheduled_maintenance_handoffs_and_repeat(self):
         doc, snapshot, seed, bunnies = examples()
         before = advance_public_schedule(doc, snapshot, seed, moment("11:24:59"))
-        self.assertEqual(view(before, "bd2")["current"], "Cheer On! 加油！")
+        self.assertEqual(view(before, "bd2")["current"], "3.5 週年")
+        self.assertIn("維護中", view(before, "bd2")["version_handoff"]["status"])
         after = advance_public_schedule(before, snapshot, seed, moment("11:25:00"))
         bd2 = view(after, "bd2")
         self.assertEqual(bd2["current"], "3.5 週年")
         self.assertEqual(bd2["next"], "待官方公布")
-        self.assertEqual(bd2["version_start"], "2026-12-03 11:25（依預定維護結束時間切換）")
+        self.assertIsNone(bd2["version_start"])
+        self.assertEqual(bd2["version_handoff"]["start"], "2026-12-03T05:50:00+08:00")
+        self.assertEqual(bd2["phases"][0]["start"], "2026-12-03（維護後）")
         self.assertNotIn("current_version", after["games"][0])
         self.assertEqual(bd2["special_banners"][0]["origin_version"], "Cheer On! 加油！")
         self.assertEqual(bd2["special_banners"][0]["characters"], bunnies)
         self.assertEqual(bd2["special_banners"][0]["weapons"], "裝備")
         self.assertEqual(after, advance_public_schedule(after, snapshot, seed, moment("11:25:00")))
         before_nikke = advance_public_schedule(after, snapshot, seed, moment("16:59:59"))
-        self.assertEqual(view(before_nikke, "nikke")["current"], "SKY ON THE ROCK")
+        self.assertEqual(view(before_nikke, "nikke")["current"], "A.C.P.U.! HO HO HOLD IT!")
+        self.assertIn("維護中", view(before_nikke, "nikke")["version_handoff"]["status"])
         after_nikke = advance_public_schedule(before_nikke, snapshot, seed, moment("17:00:00"))
         self.assertEqual(view(after_nikke, "nikke")["current"], "A.C.P.U.! HO HO HOLD IT!")
         self.assertEqual(after_nikke, advance_public_schedule(after_nikke, snapshot, seed, moment("17:00:00")))
@@ -128,6 +132,44 @@ class PublicLifecycleTests(unittest.TestCase):
         self.assertEqual(next_gate({
             "date": "2026-12-03", "next_phases": [{"start": "2026-12-03"}],
         }), (None, None))
+
+    def test_maintenance_start_gate_across_all_games(self):
+        for game in ("genshin", "starrail", "zzz", "wuwa", "endfield", "promilia",
+                     "silver", "nikke", "nte", "gfl2", "bd2"):
+            with self.subTest(game=game):
+                row = {"for_version": "old", "next": "new", "date": "2026-12-03",
+                       "status": "改版維護",
+                       "next_version_maintenance_start": moment("14:00:00").isoformat(),
+                       "next_version_maintenance_end": moment("15:00:00").isoformat(),
+                       "next_version_start": moment("15:15:00").isoformat(),
+                       "next_phases": [{"characters": "新角色", "start": moment("15:15:00").isoformat()}]}
+                snapshot = {"games": {game: row}}
+                seed = {game: {"current": "old", "phases": [], "special_banners": [
+                    {"characters": "跨期", "start": "2026-12-01", "end": "2026-12-03T16:00:00+08:00"}
+                ]}}
+                feed_id = "hsr" if game == "starrail" else game
+                before = advance_public_schedule({"games": [], "history": []}, snapshot, seed, moment("13:59:59"))
+                self.assertEqual(view(before, feed_id)["current"], "old")
+                start = advance_public_schedule(before, snapshot, seed, moment("14:00:00"))
+                self.assertEqual(view(start, feed_id)["current"], "new")
+                self.assertIn("維護中", view(start, feed_id)["version_handoff"]["status"])
+                self.assertEqual(view(start, feed_id)["phases"][0]["start"], row["next_version_start"])
+                self.assertEqual(view(start, feed_id)["special_banners"][0]["origin_version"], "old")
+                opening = advance_public_schedule(start, snapshot, seed, moment("15:15:00"))
+                self.assertEqual(view(opening, feed_id)["version_start"], row["next_version_start"])
+                ended = advance_public_schedule(opening, snapshot, seed, moment("16:00:00"))
+                self.assertEqual(view(ended, feed_id)["special_banners"], [])
+                self.assertEqual([(h["version"], len(h["phases"])) for h in ended["history"]], [("old", 1)])
+                self.assertEqual(ended, advance_public_schedule(ended, snapshot, seed, moment("16:00:00")))
+
+    def test_latest_maintenance_schedule_and_cancellation(self):
+        row = {"date": "2026-12-03", "status": "維護延期，時間另行公告",
+               "next_version_start": moment("15:00:00").isoformat()}
+        self.assertEqual(next_gate(row), (None, None))
+        row.update(status="維護延期至新時段", next_version_maintenance_start=moment("16:00:00").isoformat())
+        self.assertEqual(next_gate(row)[0], moment("16:00:00"))
+        row["status"] = "維護已取消"
+        self.assertEqual(next_gate(row), (moment("15:00:00"), "官方版本時程"))
 
     def test_public_countdown_boundary(self):
         minute = local_time("2026-12-03 03:59", cutoff=True)

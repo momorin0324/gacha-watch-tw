@@ -26,7 +26,8 @@ POOL_KINDS = (
 NEXT_FIELDS = (
     "next", "date", "status", "next_phases", "next_version_start", "next_version_source",
     "next_version_end", "next_version_confirmed_open_at", "next_version_open_source",
-    "next_version_maintenance_end", "preview_date", "preview_url", "preview_source",
+    "next_version_maintenance_start", "next_version_maintenance_end",
+    "next_version_maintenance_source", "preview_date", "preview_url", "preview_source",
 )
 CURRENT_FIELDS = ("current", "version_start", "version_end", "source", "source_status",
                   "phases", "special_banners")
@@ -105,24 +106,33 @@ def combine_phases(*groups):
     return result
 
 
-def maintenance_end(row):
-    explicit = local_time(row.get("next_version_maintenance_end"))
-    if explicit:
-        return explicit
+def maintenance_window(row):
+    start = local_time(row.get("next_version_maintenance_start"))
+    end = local_time(row.get("next_version_maintenance_end"))
+    if start:
+        return start, end if end and end > start else None
     date = day(row.get("date"))
     status = str(row.get("status") or "")
-    if not date or "維護" not in status or re.search(r"時間待|時間另行|另行公告|延期|取消", status):
-        return None
     window = MAINTENANCE.search(status)
-    if not window or tuple(map(int, window.groups()[:2])) != tuple(map(int, date.split("-")[1:])):
-        return None
-    clock = window[4].zfill(5)
-    return local_time(f"{date} {clock}")
+    if not date or "維護" not in status or "時間待" in status or not window:
+        return None, None
+    if tuple(map(int, window.groups()[:2])) != tuple(map(int, date.split("-")[1:])):
+        return None, None
+    start, end = (local_time(f"{date} {clock.zfill(5)}") for clock in window.groups()[2:])
+    return (start, end) if start and end and start < end else (None, None)
 
 
 def next_gate(view):
-    if re.search(r"^(?:已取消|延期且|延期，時間待|延後待)", str(view.get("status") or "")):
+    status = str(view.get("status") or "")
+    start, _ = maintenance_window(view)
+    if re.search(r"版本.{0,8}取消|^已取消|延期.{0,8}(?:待|另行)|延後.{0,8}(?:待|另行)", status):
         return None, None
+    if re.search(r"維護.{0,8}取消|取消.{0,8}維護", status):
+        start = None
+    elif re.search(r"延期|延後", status) and not local_time(view.get("next_version_maintenance_start")):
+        return None, None
+    if start:
+        return start, "改版維護開始"
     exact = local_time(view.get("next_version_start"))
     if exact:
         return exact, "官方版本時程"
@@ -130,7 +140,6 @@ def next_gate(view):
     if confirmation:
         return confirmation, "官方確認已開放"
     candidates = []
-    maintenance = maintenance_end(view)
     pools = [p for p in view.get("next_phases", [])
              if not p.get("time_unverified") and phase_key(p)[1] != "free"]
     first_day = day(view.get("date"))
@@ -146,8 +155,6 @@ def next_gate(view):
         when = local_time(raw)
         if when:
             candidates.append((when, "依首批卡池時程切換"))
-        elif maintenance and re.search(r"維護(?:結束|完成)?後", raw or "") and maintenance.date().isoformat() == first:
-            candidates.append((maintenance, "依預定維護結束時間切換"))
     return min(candidates) if candidates else (None, None)
 
 
@@ -187,7 +194,13 @@ def formatted_phase(p, row, artwork, fallback_source):
 
 def structured_next(view, upcoming):
     preview = upcoming.get("preview") or {}
-    view.update(next=upcoming["version"], date=day(upcoming["start"]), status="官方已公布",
+    same_version = view.get("next") == upcoming["version"]
+    status = view.get("status") if same_version else "官方已公布"
+    if not same_version:
+        for field in NEXT_FIELDS:
+            if field != "next_phases":
+                view.pop(field, None)
+    view.update(next=upcoming["version"], date=day(upcoming["start"]), status=status,
                 next_version_start=upcoming["start"], next_version_end=upcoming.get("end"),
                 next_version_source=upcoming["source"],
                 next_phases=combine_phases(view.get("next_phases"), upcoming.get("phases")))
@@ -203,7 +216,7 @@ def archive_phase(history, game_id, view, phase, end):
     version = phase.get("origin_version") or view["current"]
     key = game_id, version
     start = phase.get("start") or phase.get("start_note")
-    version_start = phase.get("origin_version_start") or view.get("version_start") or start
+    version_start = phase.get("origin_version_start") or view.get("version_start") or (view.get("version_handoff") or {}).get("start") or start
     source = phase.get("origin_version_source") or phase.get("source") or view.get("source")
     previous = history.get(key, {})
     row = {**phase, "start": start, "end": end.astimezone(TAIPEI).isoformat()}
@@ -260,6 +273,26 @@ def process_pools(view, row, game_id, history, now, artwork):
         view[lane] = retained
 
 
+def apply_maintenance_handoff(view, row, now):
+    start, end = maintenance_window(row)
+    if not start or now < start:
+        return
+    confirmed = timestamp(row.get("next_version_confirmed_open_at"))
+    opening = local_time(row.get("next_version_start"))
+    view["version_handoff"] = {
+        "start": start.isoformat(),
+        "maintenance_end": end.isoformat() if end else None,
+        "source": row.get("next_version_maintenance_source") or row.get("next_version_source") or view.get("source"),
+        "status": ("官方確認已開放" if confirmed and confirmed <= now else
+                   "維護中，卡池預定維護後開放" if (not end or now < end) and (not opening or now < opening)
+                   else "卡池依公告時程開放" if opening and now >= opening
+                   else "預定維護時段已過，實際開服待官方確認"),
+    }
+    view["version_start"] = (opening.isoformat() if opening else
+                             f"{confirmed.astimezone(TAIPEI):%Y-%m-%d}（官方確認已開放）"
+                             if confirmed and confirmed <= now else None)
+
+
 def promote(view, row, when, reason):
     previous = combine_phases(view["phases"], view["special_banners"])
     carried = [dict(p, origin_version=p.get("origin_version") or view["current"],
@@ -282,6 +315,7 @@ def promote(view, row, when, reason):
         version_start = f"{local:%Y-%m-%d %H:%M}（{reason}）"
     end = view.get("next_version_end")
     view.update({field: None for field in NEXT_FIELDS})
+    view.pop("version_handoff", None)
     view.update(current=version, version_start=version_start, version_end=end,
                 source=source, source_status=reason, phases=phases, special_banners=carried,
                 next=PENDING, status=PENDING, next_phases=[])
@@ -319,7 +353,7 @@ def advance_public_schedule(doc, snapshot, seed, now, artwork=None):
                             version_end=current.get("end") or view.get("version_end"),
                             source=current["source"])
                 view["phases"] = combine_phases(view.get("phases"), current.get("phases"))
-            elif (not prior or day(current.get("start")) >= day(prior.get("version_start"))):
+            elif (not prior or day(current.get("start")) >= day(prior.get("version_start") or (prior.get("version_handoff") or {}).get("start"))):
                 if row.get("next") != current["version"] and view.get("next") != current["version"]:
                     view["next_phases"] = []
                 structured_next(view, current)
@@ -347,7 +381,10 @@ def advance_public_schedule(doc, snapshot, seed, now, artwork=None):
                 game.update(current_version=promoted_record)
                 if upcoming.get("version") == promoted_record["version"]:
                     game["next_version"] = None
+            maintenance = dict(view) if reason == "改版維護開始" else None
             promote(view, row, when, reason)
+            if maintenance:
+                apply_maintenance_handoff(view, maintenance, now)
             matching = row if view["current"] in (row.get("for_version"), row.get("current")) else {}
             if matching:
                 carried = view["special_banners"]
@@ -360,6 +397,12 @@ def advance_public_schedule(doc, snapshot, seed, now, artwork=None):
                     view["next_phases"] = []
                 structured_next(view, upcoming)
             process_pools(view, matching, game_id, history, now, artwork.get(public_id, {}))
+        if row.get("next") == view.get("current") and next_gate(row)[1] == "改版維護開始":
+            official_open = current if valid_version(current) and current["version"] == view["current"] else {}
+            timing = dict(row)
+            if official_open and not timing.get("next_version_start") and "官方確認已開放" not in (official_open.get("start_display") or ""):
+                timing["next_version_start"] = official_open["start"]
+            apply_maintenance_handoff(view, timing, now)
         # Keep unresolved intervals visible and make them recoverable in the feed.
         view["pending_pool_ends"] = [phase_name(p) for p in [*view["phases"], *view["special_banners"]]
                                      if not p.get("time_unverified")

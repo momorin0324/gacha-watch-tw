@@ -856,7 +856,7 @@
           "label": "當期招募",
           "characters": "勝利應援貝那卡",
           "start": "2026-11-19 11:00",
-          "end": "2026-12-03 05:50",
+          "end": "2026-12-03T05:50:00+08:00",
           "status": "官方更正收池時間",
           "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TJ48D75ABRCW5YBBK759PT",
           "rerun_characters": []
@@ -867,7 +867,7 @@
           "label": "當期招募復刻",
           "characters": "最後希望羅安",
           "start": "2026-11-19 11:00",
-          "end": "2026-12-03 05:50",
+          "end": "2026-12-03T05:50:00+08:00",
           "status": "官方更正收池時間",
           "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TJ48D75ABRCW5YBBK759PT",
           "rerun_characters": [
@@ -888,7 +888,12 @@
           ],
           "is_rerun_banner": true
         }
-      ]
+      ],
+      "next_version_maintenance_start": "2026-12-03T05:50:00+08:00",
+      "next_version_maintenance_end": "2026-12-03T11:25:00+08:00",
+      "next_version_maintenance_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TJ48D75ABRCW5YBBK759PT",
+      "next_version_confirmed_open_at": "2026-12-03T11:39:05+08:00",
+      "next_version_open_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8WZQX7DG51R5HHTP1AHWBC7"
     },
     "gfl2": {
       "for_version": "二週年",
@@ -1042,7 +1047,10 @@
           "banner_image_source": "https://disp.cc/b/ACG/imql",
           "status": "同款限定時裝的繁中官方預告圖；抽取使用專用道具「黑牡丹」"
         }
-      ]
+      ],
+      "next_version_maintenance_start": "2026-12-03T10:00:00+08:00",
+      "next_version_maintenance_end": "2026-12-03T17:00:00+08:00",
+      "next_version_maintenance_source": "https://nikke.hotcool.tw/News_detail-251"
     }
   }
 }

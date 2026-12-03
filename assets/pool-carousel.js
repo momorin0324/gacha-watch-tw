@@ -998,7 +998,9 @@ function estimatedUpdate(game, today) {
       const published = patch.public_lifecycle;
       Object.assign(game, published, {
         public_lifecycle: true,
-        version_start: displayTime(published.version_start),
+        version_start: published.version_handoff ?
+          [displayTime(published.version_start), `改版維護 ${displayTime(published.version_handoff.start)}（${published.version_handoff.status}）`]
+            .filter(Boolean).join(' · ') : displayTime(published.version_start),
         version_end: displayTime(published.version_end),
         preview_date: displayTime(published.preview_date),
         banner: published.phases.map(pool => pool.characters).join('、') || '待官方公布'
