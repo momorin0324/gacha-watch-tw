@@ -642,8 +642,10 @@
           "end": "2027-01-14（維護前）",
           "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
           "rerun_characters": [],
-          "status": "當期卡池海報待補",
-          "weapons": "E.P.G"
+          "status": "暫用同服裝的官方立繪，當期招募海報待公布。",
+          "weapons": "E.P.G",
+          "banner_image": "https://www.browndust2.com/web-assets/2026-11/01M8DSKB3KD8J6PFWTTPHP8RMG/14.png",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8BK1RMWK1CQWKVJ7EWXBDQX"
         },
         {
           "label": "復刻服裝",
@@ -817,6 +819,17 @@
           "end": "2027-01-28（維護前）",
           "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
           "status": "購買時固定取得所選 12 種服裝中的 3 種。排除限定及聯動服裝。"
+        },
+        {
+          "label": "免費特別造型",
+          "characters": "魔法冬日奧利維爾",
+          "start": "2026-12-03（維護結束後）",
+          "end": null,
+          "end_note": "常駐發放",
+          "status": "維護後起可由造型分頁直接領取，無需額外任務。",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QYK2BXZK480NQ3RA0WE08D",
+          "banner_image": "https://www.browndust2.com/web-assets/2026-11/01M8DRBX3XWZZCZRQMRSXCXQKX/19.png",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8BK1RMWK1CQWKVJ7EWXBDQX"
         }
       ],
       "next_version_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
