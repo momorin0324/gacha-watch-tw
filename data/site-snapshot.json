@@ -603,10 +603,12 @@
           "rerun_characters": [
             "奇蹟紫羅蘭帕萊特"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用同服裝的官方立繪，當期復刻招募海報待公布。",
           "weapons": "德里尼歐",
           "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Palette?costume=2"
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Palette?costume=2",
+          "banner_image": "https://www.browndust2.com/uploads/3_0782c061dc.png",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01KS1AVSH00NQFC8MVMHBSBVH6"
         },
         {
           "label": "限定復刻服裝",
