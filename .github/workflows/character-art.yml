@@ -1,7 +1,5 @@
 name: Cache character artwork
 on:
-  schedule:
-    - cron: '36 */6 * * *'
   workflow_dispatch:
 permissions:
   contents: write
