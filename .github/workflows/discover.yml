@@ -1,7 +1,5 @@
 name: Discover official announcements (review only)
 on:
-  schedule:
-    - cron: '42 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
