@@ -573,10 +573,12 @@
           "rerun_characters": [
             "化裝舞會兔女郎西利亞"
           ],
-          "status": "當期卡池海報待補",
+          "status": "暫用同一服裝的官方立繪，當期招募海報待公布。",
           "weapons": "泰拉遮瑕膏",
           "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Celia?costume=3"
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Celia?costume=3",
+          "banner_image": "https://www.browndust2.com/uploads/_ddce666369.png",
+          "banner_image_source": "https://www.browndust2.com/en-us/news/view?id=01KS1AVRTG2HF1KCGSSY7FRW0P"
         },
         {
           "label": "新服裝",
@@ -773,6 +775,47 @@
           "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/mamonir/card.png",
           "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/",
           "pool_type": "step_up"
+        },
+        {
+          "label": "1PICK篩選服裝抽抽樂",
+          "characters": "自選 1 種五星服裝",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2027-01-28（維護前）",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "status": "可篩選維護前已推出的五星服裝，排除限定及聯動服裝。"
+        },
+        {
+          "label": "12PICK專用裝備篩選抽抽樂",
+          "characters": "自選裝備",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2027-01-28（維護前）",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "status": "需指定 12 種裝備才享有機率提升，聯動專用裝備除外。",
+          "weapons": "自選 12 種五星角色的 UR 專用裝備"
+        },
+        {
+          "label": "3.5週年5星服裝保證抽抽樂",
+          "characters": "保證 1 種五星服裝",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2027-01-28（維護前）",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "status": "須使用週年五星服裝抽抽樂券，排除限定及聯動服裝。"
+        },
+        {
+          "label": "3.5週年特別無限抽抽樂",
+          "characters": "可重抽的 10 連服裝抽取",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2027-01-28（維護前）",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "status": "可反覆試抽，選定結果後購買。排除限定及聯動服裝。"
+        },
+        {
+          "label": "3.5週年12PICK篩選黃金手抽抽樂",
+          "characters": "從自選 12 種服裝中取得 3 種",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2027-01-28（維護前）",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "status": "購買時固定取得所選 12 種服裝中的 3 種。排除限定及聯動服裝。"
         }
       ],
       "next_version_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
