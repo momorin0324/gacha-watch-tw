@@ -2871,6 +2871,24 @@
         "end_date": "2025-02-27 03:59",
         "timing_source": "https://nikke.hotcool.tw/News_detail-127",
         "timing_note": "台港澳官方公告第1.2節；UTC+9轉UTC+8，收池秒數59；已與 main 原始卡池鍵核對。"
+      },
+      "招募紀錄|2025-03-27|布蕾德": {
+        "start_date": "2025-03-27（維護結束後）",
+        "end_date": "2025-04-10 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-133",
+        "timing_note": "台港澳官方公告第1.1節；UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵核對。實際開池時分未核實，不採原17:00。"
+      },
+      "招募紀錄|2025-04-10|克勞斯特": {
+        "start_date": "2025-04-10（維護結束後）",
+        "end_date": "2025-04-23 22:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-136",
+        "timing_note": "台港澳官方公告第1.1節；UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵核對。實際開池時分未核實，不採原17:00。"
+      },
+      "招募紀錄|2025-05-15|阿爾卡娜": {
+        "start_date": "2025-05-15（維護結束後）",
+        "end_date": "2025-05-29 03:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-139",
+        "timing_note": "台港澳官方公告第1.1節；UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵核對。實際開池時分未核實，不採原17:00。"
       }
     }
   }
