@@ -358,13 +358,14 @@
       "source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html",
       "phases": [
         {
-          "label": "當前招募一",
+          "label": "電子人之夢",
           "characters": "曳爾沐",
           "start": "2026-11-11（版本更新後）",
           "end": "2026-12-02 05:59",
           "status": "台港澳官方更新公告確認；背景採當期官方角色介紹圖",
           "source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html",
           "rerun_characters": [],
+          "four_star": "薄荷、埃德嘉、阿德勒",
           "weapons": "靜候彩鈴",
           "weapon_source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html",
           "banner_image": "https://nte.iwplay.com.tw/news/CmsnewsImg/2000213/build/2026111117001750862271.png",
@@ -409,7 +410,7 @@
       "status": "12/2 維護完成；官方 09:56 確認可登入及 Exe 登場，實際開服時刻待公布",
       "special_banners": [
         {
-          "label": "當前招募一復刻",
+          "label": "破曉前",
           "characters": "真紅",
           "start": "2026-11-11（版本更新後）",
           "end": "2026-12-02 05:59",
@@ -418,7 +419,10 @@
           "rerun_characters": [
             "真紅"
           ],
-          "is_rerun_banner": true
+          "is_rerun_banner": true,
+          "four_star": "薄荷、埃德嘉、阿德勒",
+          "weapons": "穿過胭紅蜃景",
+          "weapon_source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html"
         }
       ],
       "status_source": "https://x.com/NTE_ZH/status/2127944899597398338"

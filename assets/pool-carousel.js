@@ -87,7 +87,28 @@ function mergeDuplicateBanners(pools, preferReviewed = false) {
     }
     if (end.text) previous.end = end;
   }
-  return rows.filter(({ pool, names, start, end }) => {
+  return rows.filter(({ pool, names, start, end, region }) => {
+    if (preferReviewed && names.length > 1 && !pool.banner_image && !pool.portrait_image && !pool.weapon_pools?.length) {
+      // Some older summaries group individual banners and record only the
+      // closing date. Drop the summary after its source and details are covered.
+      const individuals = names.map(name => rows.find(detail => {
+        const individual = detail.pool;
+        const named = poolNames(pool).find(value => nameKey(value) === name);
+        const sameEnd = sameTime(end, detail.end, false) ||
+          (/^\d{4}-\d{2}-\d{2}$/.test(end.text) && detail.end.minute !== null && end.day === detail.end.day);
+        const sameStart = sameTime(start, detail.start, true) ||
+          (/^\d{4}-\d{2}-\d{2}$/.test(start.text) && start.day === detail.start.day &&
+            /(?:開服|版本更新|維護(?:結束|更新)?|更新)後[）)]$/.test(detail.start.text));
+        return detail.names.length === 1 && detail.names[0] === name && pool.source &&
+          individual.source === pool.source && kind(individual) === kind(pool) &&
+          (!region || !detail.region || region === detail.region) &&
+          poolIsRerun(individual, poolNames(individual)[0]) === poolIsRerun(pool, named) &&
+          sameStart && sameEnd &&
+          (!pool.four_star || pool.four_star === individual.four_star);
+      }));
+      if (individuals.every(Boolean) &&
+          (!pool.weapons || individuals.some(detail => detail.pool.weapons === pool.weapons))) return false;
+    }
     if (pool.weapons || names.length < 2) return true;
     return !names.every(name => rows.some(detail => detail.names.length === 1 && detail.names[0] === name &&
       detail.pool.weapons && kind(detail.pool) === kind(pool) &&
