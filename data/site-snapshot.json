@@ -19,9 +19,9 @@
           "banner_image_reference": "https://bannerhistory.app/tw/genshin-pickup-history"
         }
       ],
-      "next": "待官方公布",
-      "date": null,
-      "status": "待官方公布",
+      "next": "7.3",
+      "date": "2026-12-16",
+      "status": "7.3「她所眷愛的世界」官方確認 12/16 上線，維護、開服及兩期祈願起訖待公布。前瞻展示新五星武器「銀晝」與「春潮」；武器祈願時段待公布。",
       "replace_phases": true,
       "special_banners": [
         {
@@ -75,7 +75,69 @@
         "米提亞": {
           "banner_image": "assets/pool-art/gi-Mitya.webp"
         }
-      }
+      },
+      "next_version_source": "https://www.youtube.com/watch?v=Jx8JfmwdHxE",
+      "preview_date": "2026-12-04 20:00",
+      "preview_url": "https://www.youtube.com/watch?v=Zi0amxcAoqs",
+      "preview_source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167569",
+      "next_phases": [
+        {
+          "label": "第一期 · 極夜初曉時",
+          "characters": "安娜絲塔夏",
+          "start": "2026-12-16（首期，開池時刻待公布）",
+          "end": null,
+          "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
+          "status": "官方前瞻確認首期新角色，祈願詳細起訖待公布",
+          "rerun_characters": [],
+          "new_characters": [
+            "安娜絲塔夏"
+          ],
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-a510994cd3c913f5ab3f362266d61508-1920x1080.jpg",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+        },
+        {
+          "label": "第一期 · 奉星執儀",
+          "characters": "達妮卡",
+          "start": "2026-12-16（首期，開池時刻待公布）",
+          "end": null,
+          "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
+          "status": "官方前瞻確認首期新角色，祈願詳細起訖待公布",
+          "rerun_characters": [],
+          "new_characters": [
+            "達妮卡"
+          ],
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-24814253efa7550c8122ade8d335307f-1920x1080.jpg",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+        },
+        {
+          "label": "第二期復刻 · 熾天的默想曲",
+          "characters": "尼可",
+          "start": null,
+          "end": null,
+          "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
+          "status": "官方前瞻確認第二期復刻，祈願詳細起訖待公布",
+          "rerun_characters": [
+            "尼可"
+          ],
+          "is_rerun_banner": true,
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-b0eb426edd9b64c82a05dcadbe125091-1920x1080.jpg",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+        },
+        {
+          "label": "第二期復刻 · 北風的凱旋歌",
+          "characters": "法爾伽",
+          "start": null,
+          "end": null,
+          "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
+          "status": "官方前瞻確認第二期復刻，祈願詳細起訖待公布",
+          "rerun_characters": [
+            "法爾伽"
+          ],
+          "is_rerun_banner": true,
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-d95e08eb0a9b92d6f303bd520562f186-1920x1080.jpg",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+        }
+      ]
     },
     "starrail": {
       "for_version": "4.7",
@@ -935,18 +997,23 @@
       "for_version": "二週年",
       "next": "伊利昂之圍・中篇",
       "date": "2026-12-10",
-      "status": "12/10 09:00 開放中篇劇情；招募時刻另待台港澳公告",
+      "status": "12/10 09:00 開放中篇劇情，阿斯緹亞定向採購及軍備提升同時開放；中篇其他限時復刻、自選變動待公告。",
       "next_phases": [
         {
-          "label": "預告人形與武器",
-          "characters": "亞斯特莉亞",
-          "start": "2026-12-10（排程預告）",
-          "end": null,
-          "source": "https://stargamebuy.com/%E5%B0%91%E5%A5%B3%E5%89%8D%E7%B7%9A-2%EF%BC%9A%E8%BF%BD%E6%94%BE%E5%9C%8B%E9%9A%9B%E6%9C%8D%E3%80%8C%E4%BC%8A%E5%88%A9%E6%98%82%E4%B9%8B%E5%9C%8D%E3%80%8D%E4%BA%8C%E5%91%A8%E5%B9%B4%E5%A4%A7%E7%89%88/",
-          "time_unverified": true,
+          "label": "定向採購／軍備提升",
+          "characters": "阿斯緹亞",
+          "start": "2026-12-10T09:00:00+08:00",
+          "end": "2026-12-30T18:59:00+08:00",
+          "source": "https://www.youtube.com/post/Ugkxgl_1Oo6CPxRbazGl8DCMESQYSablZAvv",
           "weapons": "懺悔羅盤",
-          "status": "國際服預告；台港澳正式招募公告待確認",
-          "banner_image": "assets/pool-art/gfl2-asteria.webp"
+          "status": "台港澳官方確認；同池 UP 人形：夏克里、納甘。",
+          "banner_image": "https://yt3.ggpht.com/olAHA4Hs2v3OuG3hOdujXCIIU_xvUkt9ke7QNRBwavocjaDE9nE9ZSQ8OidE1d2JVn9vPgVeXmfZbkQ=s1080-c-fcrop64=1,00000000ffffffff-nd-v1",
+          "new_characters": [
+            "阿斯緹亞"
+          ],
+          "weapon_source": "https://www.youtube.com/post/Ugkxgl_1Oo6CPxRbazGl8DCMESQYSablZAvv",
+          "four_star": "夏克里、納甘",
+          "banner_image_source": "https://www.youtube.com/post/Ugkxgl_1Oo6CPxRbazGl8DCMESQYSablZAvv"
         }
       ],
       "replace_phases": true,

@@ -4,25 +4,25 @@
     "bd2": {
       "upcoming_preview": {
         "version": "3.5 週年",
-        "start": "2026-11-27T18:00:00+08:00",
-        "url": "https://www.youtube.com/watch?v=XpDafBMxbRo",
-        "source": "https://www.browndust2.com/en-us/news/view?id=01M7QMQWCJSWQEXTKYC3B1PX5Z"
+        "start": "2026-12-05T09:30:00+08:00",
+        "url": "https://www.youtube.com/live/Mj25H3rOgaI",
+        "source": "https://www.youtube.com/post/UgkxoalSRO7PxH47p_t0cOEQNjqgH1TQ1rWD"
       }
     },
     "silver": {
       "upcoming_preview": {
         "version": "全球公測",
         "start": "2026-12-05T19:00:00+08:00",
-        "url": "https://live.bilibili.com/1722167546",
-        "source": "https://www.taptap.cn/moment/875471442320294489"
+        "url": "https://www.youtube.com/live/t19eDFMaD4Y",
+        "source": "https://www.youtube.com/post/UgkxUG1I02W2R1V7pIqR3keOi9J6nMNLeUfF"
       }
     },
     "genshin": {
       "upcoming_preview": {
         "version": "7.3",
         "start": "2026-12-04T20:00:00+08:00",
-        "url": "https://www.youtube.com/live/JvJ3DXmwTmE",
-        "source": "https://www.hoyolab.com/article/47629506"
+        "url": "https://www.youtube.com/watch?v=Zi0amxcAoqs",
+        "source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167569"
       }
     },
     "nte": {
@@ -31,6 +31,14 @@
         "start": "2026-12-09T19:30:00+08:00",
         "url": "https://www.youtube.com/live/mrWwDQDJknA",
         "source": "https://www.youtube.com/post/UgkxEcr62Wvm77zn_tOWyYdarjEtXPQPjFgL"
+      }
+    },
+    "wuwa": {
+      "upcoming_preview": {
+        "version": "4.0",
+        "start": "2026-12-11T19:00:00+08:00",
+        "url": "https://www.youtube.com/live/G0xsBkBawdk",
+        "source": "https://www.youtube.com/live/G0xsBkBawdk"
       }
     }
   }
