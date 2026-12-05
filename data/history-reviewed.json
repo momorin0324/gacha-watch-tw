@@ -2939,6 +2939,24 @@
         "end_date": "2025-01-23 03:59",
         "timing_source": "https://nikke.hotcool.tw/News_detail-121",
         "timing_note": "台港澳官方公告第1.1節；UTC+9轉UTC+8，收池秒數59；與 main 原始卡池鍵及時間一致。"
+      },
+      "招募紀錄|2026-05-14|敏特": {
+        "start_date": "2026-05-14（維護後）",
+        "end_date": "2026-06-04 03:59:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-198",
+        "verification_note": "特殊招募；UTC+9 轉 UTC+8；維護後實際時分未核實（如適用）。BannerHistory 無法載入，另以 https://nikkehub.com/zh-tw/pickup/history 核對日期。"
+      },
+      "劍星檔案|2026-05-14|伊芙": {
+        "start_date": "2026-05-14（維護後）",
+        "end_date": "2026-06-11 03:59:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-198",
+        "verification_note": "限時復刻；UTC+9 轉 UTC+8；維護後實際時分未核實（如適用）。BannerHistory 無法載入，另以 https://nikkehub.com/zh-tw/pickup/history 核對日期。"
+      },
+      "劍星檔案|2026-05-14|渡鴉": {
+        "start_date": "2026-05-21 04:00",
+        "end_date": "2026-06-11 03:59:59",
+        "timing_source": "https://nikke.hotcool.tw/News_detail-198",
+        "verification_note": "限時復刻；台港澳官方名稱為蕾雯，原鍵保留供比對，待合併時統一名稱；UTC+9 轉 UTC+8；維護後實際時分未核實（如適用）。BannerHistory 無法載入，另以 https://nikkehub.com/zh-tw/pickup/history 核對日期。"
       }
     }
   }
