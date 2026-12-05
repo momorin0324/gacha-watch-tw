@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T01:17:07.789199+00:00",
+  "updated_at": "2026-12-05T01:07:23.536787+00:00",
   "games": [
     {
       "id": "genshin",
@@ -210,20 +210,72 @@
             "banner_image": "assets/pool-art/gi-Linnea.webp"
           }
         ],
-        "next": "待官方公布",
-        "date": null,
-        "status": "待官方公布",
-        "next_phases": [],
-        "preview_date": "2026-12-04T20:00:00+08:00",
-        "preview_url": "https://www.youtube.com/live/JvJ3DXmwTmE",
-        "preview_source": "https://www.hoyolab.com/article/47629506",
+        "next": "7.3",
+        "date": "2026-12-16",
+        "status": "7.3「她所眷愛的世界」官方確認 12/16 上線，維護、開服及兩期祈願起訖待公布。前瞻展示新五星武器「銀晝」與「春潮」；武器祈願時段待公布。",
+        "next_phases": [
+          {
+            "label": "第一期 · 極夜初曉時",
+            "characters": "安娜絲塔夏",
+            "start": "2026-12-16（首期，開池時刻待公布）",
+            "end": null,
+            "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
+            "status": "官方前瞻確認首期新角色，祈願詳細起訖待公布",
+            "rerun_characters": [],
+            "new_characters": [
+              "安娜絲塔夏"
+            ],
+            "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-a510994cd3c913f5ab3f362266d61508-1920x1080.jpg",
+            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+          },
+          {
+            "label": "第一期 · 奉星執儀",
+            "characters": "達妮卡",
+            "start": "2026-12-16（首期，開池時刻待公布）",
+            "end": null,
+            "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
+            "status": "官方前瞻確認首期新角色，祈願詳細起訖待公布",
+            "rerun_characters": [],
+            "new_characters": [
+              "達妮卡"
+            ],
+            "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-24814253efa7550c8122ade8d335307f-1920x1080.jpg",
+            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+          },
+          {
+            "label": "第二期復刻 · 熾天的默想曲",
+            "characters": "尼可",
+            "start": null,
+            "end": null,
+            "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
+            "status": "官方前瞻確認第二期復刻，祈願詳細起訖待公布",
+            "rerun_characters": [
+              "尼可"
+            ],
+            "is_rerun_banner": true,
+            "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-b0eb426edd9b64c82a05dcadbe125091-1920x1080.jpg",
+            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+          },
+          {
+            "label": "第二期復刻 · 北風的凱旋歌",
+            "characters": "法爾伽",
+            "start": null,
+            "end": null,
+            "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
+            "status": "官方前瞻確認第二期復刻，祈願詳細起訖待公布",
+            "rerun_characters": [
+              "法爾伽"
+            ],
+            "is_rerun_banner": true,
+            "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-d95e08eb0a9b92d6f303bd520562f186-1920x1080.jpg",
+            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+          }
+        ],
+        "preview_date": "2026-12-04 20:00",
+        "preview_url": "https://www.youtube.com/watch?v=Zi0amxcAoqs",
+        "next_version_source": "https://www.youtube.com/watch?v=Jx8JfmwdHxE",
+        "preview_source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167569",
         "pending_pool_ends": []
-      },
-      "upcoming_preview": {
-        "version": "7.3",
-        "start": "2026-12-04T20:00:00+08:00",
-        "url": "https://www.youtube.com/live/JvJ3DXmwTmE",
-        "source": "https://www.hoyolab.com/article/47629506"
       }
     },
     {
@@ -918,9 +970,9 @@
       "id": "bd2",
       "upcoming_preview": {
         "version": "3.5 週年",
-        "start": "2026-11-27T18:00:00+08:00",
-        "url": null,
-        "source": "https://www.browndust2.com/en-us/news/view?id=01M7QMQWCJSWQEXTKYC3B1PX5Z"
+        "start": "2026-12-05T09:30:00+08:00",
+        "url": "https://www.youtube.com/live/Mj25H3rOgaI",
+        "source": "https://www.youtube.com/post/UgkxoalSRO7PxH47p_t0cOEQNjqgH1TQ1rWD"
       },
       "public_lifecycle": {
         "current": "3.5 週年",
@@ -1351,8 +1403,8 @@
         "date": null,
         "status": "待官方公布",
         "next_phases": [],
-        "preview_date": null,
-        "preview_url": null,
+        "preview_date": "2026-12-05T09:30:00+08:00",
+        "preview_url": "https://www.youtube.com/live/Mj25H3rOgaI",
         "next_version_source": null,
         "next_version_confirmed_open_at": null,
         "next_version_open_source": null,
@@ -1361,7 +1413,7 @@
         "next_version_maintenance_source": null,
         "next_version_start": null,
         "next_version_end": null,
-        "preview_source": null,
+        "preview_source": "https://www.youtube.com/post/UgkxoalSRO7PxH47p_t0cOEQNjqgH1TQ1rWD",
         "version_handoff": {
           "start": "2026-12-03T05:50:00+08:00",
           "maintenance_end": "2026-12-03T11:25:00+08:00",
@@ -1402,8 +1454,8 @@
       "upcoming_preview": {
         "version": "全球公測",
         "start": "2026-12-05T19:00:00+08:00",
-        "url": "https://live.bilibili.com/1722167546",
-        "source": "https://www.taptap.cn/moment/875471442320294489"
+        "url": "https://www.youtube.com/live/t19eDFMaD4Y",
+        "source": "https://www.youtube.com/post/UgkxUG1I02W2R1V7pIqR3keOi9J6nMNLeUfF"
       },
       "public_lifecycle": {
         "current": "未開服",
@@ -1417,8 +1469,8 @@
         "status": "官網公布日期；開服時刻及卡池待公布",
         "next_phases": [],
         "preview_date": "2026-12-05T19:00:00+08:00",
-        "preview_url": "https://live.bilibili.com/1722167546",
-        "preview_source": "https://www.taptap.cn/moment/875471442320294489",
+        "preview_url": "https://www.youtube.com/live/t19eDFMaD4Y",
+        "preview_source": "https://www.youtube.com/post/UgkxUG1I02W2R1V7pIqR3keOi9J6nMNLeUfF",
         "special_banners": [],
         "pending_pool_ends": []
       }
@@ -1599,10 +1651,17 @@
         "date": "2026-12-22",
         "status": "官方已公布年度篇章上線日；維護時刻待公告",
         "next_phases": [],
-        "preview_date": null,
-        "preview_url": null,
+        "preview_date": "2026-12-11T19:00:00+08:00",
+        "preview_url": "https://www.youtube.com/live/G0xsBkBawdk",
         "next_version_source": "https://new-federation.kurogames-global.com/?lang=zh-tw",
+        "preview_source": "https://www.youtube.com/live/G0xsBkBawdk",
         "pending_pool_ends": []
+      },
+      "upcoming_preview": {
+        "version": "4.0",
+        "start": "2026-12-11T19:00:00+08:00",
+        "url": "https://www.youtube.com/live/G0xsBkBawdk",
+        "source": "https://www.youtube.com/live/G0xsBkBawdk"
       }
     },
     {
@@ -1688,18 +1747,23 @@
         ],
         "next": "伊利昂之圍・中篇",
         "date": "2026-12-10",
-        "status": "12/10 09:00 開放中篇劇情；招募時刻另待台港澳公告",
+        "status": "12/10 09:00 開放中篇劇情，阿斯緹亞定向採購及軍備提升同時開放；中篇其他限時復刻、自選變動待公告。",
         "next_phases": [
           {
-            "label": "預告人形與武器",
-            "characters": "亞斯特莉亞",
-            "start": "2026-12-10（排程預告）",
-            "end": null,
-            "source": "https://stargamebuy.com/%E5%B0%91%E5%A5%B3%E5%89%8D%E7%B7%9A-2%EF%BC%9A%E8%BF%BD%E6%94%BE%E5%9C%8B%E9%9A%9B%E6%9C%8D%E3%80%8C%E4%BC%8A%E5%88%A9%E6%98%82%E4%B9%8B%E5%9C%8D%E3%80%8D%E4%BA%8C%E5%91%A8%E5%B9%B4%E5%A4%A7%E7%89%88/",
-            "time_unverified": true,
+            "label": "定向採購／軍備提升",
+            "characters": "阿斯緹亞",
+            "start": "2026-12-10T09:00:00+08:00",
+            "end": "2026-12-30T18:59:00+08:00",
+            "source": "https://www.youtube.com/post/Ugkxgl_1Oo6CPxRbazGl8DCMESQYSablZAvv",
             "weapons": "懺悔羅盤",
-            "status": "國際服預告；台港澳正式招募公告待確認",
-            "banner_image": "assets/pool-art/gfl2-asteria.webp"
+            "status": "台港澳官方確認；同池 UP 人形：夏克里、納甘。",
+            "banner_image": "https://yt3.ggpht.com/olAHA4Hs2v3OuG3hOdujXCIIU_xvUkt9ke7QNRBwavocjaDE9nE9ZSQ8OidE1d2JVn9vPgVeXmfZbkQ=s1080-c-fcrop64=1,00000000ffffffff-nd-v1",
+            "new_characters": [
+              "阿斯緹亞"
+            ],
+            "weapon_source": "https://www.youtube.com/post/Ugkxgl_1Oo6CPxRbazGl8DCMESQYSablZAvv",
+            "four_star": "夏克里、納甘",
+            "banner_image_source": "https://www.youtube.com/post/Ugkxgl_1Oo6CPxRbazGl8DCMESQYSablZAvv"
           }
         ],
         "preview_date": null,
