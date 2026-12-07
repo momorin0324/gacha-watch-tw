@@ -1,3 +1,11 @@
+function addText(parent, tag, className, value) {
+  const el = document.createElement(tag);
+  el.className = className;
+  el.textContent = value;
+  parent.append(el);
+  return el;
+}
+
 const lifecycleActivation = Date.parse('2026-12-03T11:18:33+08:00');
 
 function publicPoolCutoff(value) {
@@ -120,6 +128,111 @@ function mergeDuplicateBanners(pools, preferReviewed = false) {
 function poolNames(pool) {
   const value = pool.five_star || pool.characters || '';
   return (Array.isArray(value) ? value : value.split('、')).map(name => name.trim()).filter(Boolean);
+}
+
+const reviewedHistoryGames = new Set(['genshin', 'starrail', 'zzz', 'wuwa']);
+
+function historyNameKey(name) {
+  return name.normalize('NFKC').replace(/[\s·・•･‧]/g, '');
+}
+
+function historyPoolKind(pool) {
+  const label = pool.phase || pool.label || '';
+  const type = (pool.pool_type || '').replaceAll('_', '-');
+  if (/免費|登入領取|贈送/.test(label)) return 'free';
+  if (/自選|集錄|篩選|憶旅迴響/.test(label)) return 'selection';
+  if (/獨立|跨期/.test(label)) return type || 'independent';
+  if (/武器池|音擎池|裝備池|軍備提升|靈子池/.test(label)) return 'equipment';
+  if (type && !['rerun', 'recruitment'].includes(type)) return type;
+  return 'recruitment';
+}
+
+function historyTime(value) {
+  const text = String(value || '').normalize('NFKC').trim();
+  const local = text.match(/^(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d)(:\d\d)?$/);
+  const clock = local ? local[1] + 'T' + local[2] + (local[3] || ':00') + '+08:00' : verifiedTime(text);
+  const ms = clock ? Date.parse(clock) : NaN;
+  const day = String(clock ? displayTime(clock) : text).match(/^\d{4}-\d\d-\d\d/)?.[0];
+  const relative = text.replace(/[\s()]/g, '').match(/^(?:20\d\d-\d\d-\d\d)?((?:版本)?(?:更新|維護)(?:結束|完成)?[前後])$/)?.[1];
+  return { text, day, ms, second: /T\d\d:\d\d:\d\d| \d\d:\d\d:\d\d/.test(text),
+    rough: relative || text === day, relative };
+}
+
+function compatibleHistoryTime(left, right, closing) {
+  const a = historyTime(left), b = historyTime(right);
+  if (!a.text || !b.text) return false;
+  if (a.text === b.text) return true;
+  if (Number.isFinite(a.ms) && Number.isFinite(b.ms)) {
+    return a.second && b.second ? a.ms === b.ms : Math.floor(a.ms / 60000) === Math.floor(b.ms / 60000);
+  }
+  if (!a.day || a.day !== b.day || (a.relative && b.relative && a.relative !== b.relative)) return false;
+  return (a.rough || b.rough) && (!closing || ![a, b].some(t => t.relative && !t.relative.endsWith('前')));
+}
+
+function historyClockRank(value) {
+  const t = historyTime(value);
+  return Number.isFinite(t.ms) ? (t.second ? 4 : 3) : t.relative ? 2 : t.day ? 1 : 0;
+}
+
+function reconcileHistoryPools(pools, version) {
+  const records = pools.map(pool => ({
+    pool,
+    names: new Set(poolNames(pool).map(historyNameKey)),
+    region: historyNameKey(pool.server || pool.region || ''),
+    version: pool.origin_version || version,
+    kind: historyPoolKind(pool),
+    start: pool.start || pool.start_date || pool.start_note,
+    end: pool.end || pool.end_date || pool.end_note,
+    phase: (pool.phase || pool.label || '').match(/上半|下半|上期|下期|第[一二三123]期/)?.[0]
+      ?.replace(/上期|第一期|第1期/, '上半').replace(/下期|第二期|第2期/, '下半')
+  }));
+  const sameWindow = (a, b) => a.version === b.version && a.kind === b.kind &&
+    (!a.region || !b.region || a.region === b.region) &&
+    (!a.phase || !b.phase || a.phase === b.phase) &&
+    compatibleHistoryTime(a.start, b.start, false) && compatibleHistoryTime(a.end, b.end, true);
+  const subset = (a, b) => [...a.names].every(name => b.names.has(name));
+  // A complete group keeps its equipment and source. Split rows can fill
+  // missing artwork and timing if their acquisition method and window match.
+  records.sort((a, b) => b.names.size - a.names.size);
+  const retained = [];
+  for (const record of records) {
+    const target = record.names.size && retained.find(row => sameWindow(row, record) &&
+      subset(record, row) && (record.names.size === row.names.size || row.kind === 'recruitment'));
+    if (!target) {
+      retained.push({ ...record, pool: { ...record.pool } });
+      continue;
+    }
+    const a = target.pool, b = record.pool;
+    const sameNames = target.names.size === record.names.size;
+    for (const [k, v] of Object.entries(b)) {
+      if (!sameNames && !['server', 'region', 'timing_source'].includes(k)) continue;
+      if ((a[k] == null || a[k] === '' || /^(待核對|待確認|待補)$/.test(a[k])) && v != null && v !== '') a[k] = v;
+    }
+    if (sameNames && b.weapons && b.weapon_source && !a.weapon_source) {
+      a.weapons = b.weapons;
+      a.weapon_source = b.weapon_source;
+    }
+    const sources = [...new Set([...(a.history_sources || []), a.source, b.source, b.weapon_source].filter(Boolean))];
+    if (sources.length > 1) a.history_sources = sources;
+    a.rerun_characters = poolNames(a).filter(name => [a, b].some(pool =>
+      poolNames(pool).some(alias => historyNameKey(alias) === historyNameKey(name) && poolIsRerun(pool, alias))));
+    const art = { ...(a.character_art || {}) };
+    for (const name of poolNames(a)) {
+      const alias = poolNames(b).find(value => historyNameKey(value) === historyNameKey(name));
+      if (!alias) continue;
+      const { portrait, background } = b.character_art?.[alias] || {};
+      art[name] = { portrait: portrait || art[name]?.portrait,
+        background: (record.names.size === 1 ? b.banner_image : background) || art[name]?.background };
+    }
+    a.character_art = art;
+    target.region ||= record.region;
+    target.phase ||= record.phase;
+    for (const field of ['start', 'end']) {
+      if (historyClockRank(record[field]) > historyClockRank(target[field])) target[field] = record[field];
+      a[field] = target[field];
+    }
+  }
+  return retained.map(row => row.pool);
 }
 
 function poolIsRerun(pool, name) {
@@ -258,12 +371,6 @@ function estimatedUpdate(game, today) {
     return '剩餘 ' + Math.floor(hours / 24) + ' 天 ' + hours % 24 + ' 小時';
   }
 
-  function addText(parent, tag, className, value) {
-    const el = document.createElement(tag);
-    el.className = className;
-    el.textContent = value;
-    parent.append(el);
-  }
 
   function render(advance = false) {
     const now = Date.now();
@@ -502,7 +609,7 @@ function estimatedUpdate(game, today) {
   function applyReviewedHistory() {
     for (const entry of verifiedHistory) {
       const fixes = reviewedHistory[entry.game];
-      if (!fixes) continue;
+      if (!fixes || reviewedHistoryGames.has(entry.game)) continue;
       for (const pool of entry.phases || []) {
         const key = [entry.version, String(pool.start_date || pool.start || '').slice(0, 10),
           pool.five_star || pool.characters || ''].join('|');
@@ -618,14 +725,27 @@ function estimatedUpdate(game, today) {
   function archivedPools(entry) {
     const groups = new Map();
     const pools = entry.partial_lifecycle ? endedArchivePools(entry) : entry.phases || [];
-    for (const pool of pools) {
+    for (const original of pools) {
+      const canonical = reviewedHistoryGames.has(entry.game);
+      const key = [entry.version, String(displayTime(original.start || original.start_date) || '').slice(0, 10),
+        original.five_star || original.characters || ''].join('|');
+      const reviewed = canonical ? reviewedHistory[entry.game]?.[key] : null;
+      const pool = { ...original, ...reviewed };
+      if (reviewed && canonical) {
+        for (const field of ['start', 'end']) {
+          const checked = reviewed[field] || reviewed[field + '_date'];
+          if (checked && (reviewed[field] || historyClockRank(checked) >= historyClockRank(pool[field]))) {
+            pool[field] = checked;
+          }
+        }
+      }
       const start = String(displayTime(pool.start || pool.start_date || pool.start_note) || '');
       const end = String(displayTime(pool.end || pool.end_date || pool.end_note) || '');
       const label = String(pool.phase || pool.label || '');
       const exceptional = entry.partial_lifecycle || entry.game === 'endfield' || pool.pool_type ||
         /自選|集錄|獨立|免費領取|免費獲取|贈送|特殊|時裝抽取|服裝抽取|武器池|音擎池|裝備池|軍備提升|靈子池/.test(label);
-      const key = start && end && !exceptional ? [start, end].join('|') : pool;
-      const previous = groups.get(key);
+      const groupKey = start && end && !exceptional && !canonical ? [start, end].join('|') : pool;
+      const previous = groups.get(groupKey);
       const names = poolNames(pool);
       const portraitList = pool.portraits || [];
       const image = {};
@@ -645,11 +765,12 @@ function estimatedUpdate(game, today) {
         previous.character_art = { ...previous.character_art, ...image };
         previous.weapons = [...new Set([previous.weapons, pool.weapons].filter(Boolean))].join('、');
       } else {
-        groups.set(key, { ...pool, five_star: names.join('、'), rerun_characters: reruns, character_art: image });
+        groups.set(groupKey, { ...pool, five_star: names.join('、'), rerun_characters: reruns, character_art: image });
       }
     }
     const grouped = [...groups.values()];
     if (entry.game === 'endfield') return grouped;
+    if (reviewedHistoryGames.has(entry.game)) return reconcileHistoryPools(grouped, entry.version);
     // The archived feed can describe an opening as "after the update" while
     // the reviewed record gives the exact time for the same period.
     return mergeDuplicateBanners(grouped.map(pool => ({
@@ -744,12 +865,12 @@ function estimatedUpdate(game, today) {
         } else {
           if (labels[1]) addText(copy, 'div', '', labels[1] + '：' + (pool.weapons || '待核對'));
           if (pool.weapon_banner_name) addText(copy, 'div', 'small', pool.weapon_banner_name);
-          if (entry.game === 'zzz' && officialURL(pool.weapon_source)) {
+          if (officialURL(pool.weapon_source)) {
             const link = document.createElement('a');
             link.href = pool.weapon_source;
             link.target = '_blank';
             link.rel = 'noopener noreferrer';
-            link.textContent = '音擎資料來源';
+            link.textContent = labels[1] + '資料來源';
             copy.append(link);
           }
         }
@@ -845,7 +966,10 @@ function estimatedUpdate(game, today) {
       ...pool, phase: pool.label || pool.phase, five_star: pool.characters,
       start_date: displayTime(pool.start), end_date: displayTime(pool.end)
     }));
-    const phases = mergeDuplicateBanners([...(previous ? endedArchivePools(previous) : []), ...incoming], true);
+    const earlier = previous ? endedArchivePools(previous) : [];
+    const phases = reviewedHistoryGames.has(game)
+      ? [...new Map([...earlier, ...incoming].map(pool => [JSON.stringify(pool), pool])).values()]
+      : mergeDuplicateBanners([...earlier, ...incoming], true);
     const entry = { ...previous, ...record, game, phases, record_type: 'banner_history',
       source_type: 'official', verification: '已結束卡池',
       characters: phases.map(pool => poolNames(pool).join('、')).join('、') };
@@ -928,13 +1052,28 @@ function estimatedUpdate(game, today) {
     const version = game.next_phases?.includes(pool) ? game.next : game.current;
     const known = confirmedDebuts[game.id]?.[version] || [];
     const explicit = Array.isArray(pool.rerun_characters);
+    const displayPool = pool.weapon_pools?.length ? { ...pool, weapons: undefined } : pool;
     const markup = renderPhase(game, explicit ? {
-      ...pool,
+      ...displayPool,
       disable_inferred_rerun: false,
       new_characters: names.filter(name => !reruns.includes(name))
-    } : pool);
+    } : displayPool);
     const template = document.createElement('template');
     template.innerHTML = markup;
+    const schedule = template.content.querySelector('.phase-copy p');
+    for (const weapon of [...(pool.weapon_pools || [])].reverse()) {
+      const line = document.createElement('div');
+      line.className = 'weapon-line';
+      addText(line, 'strong', '', (weapon.pool || '武器池') + '：' + weapon.name);
+      addText(line, 'div', 'small', `開始：${displayTime(weapon.start) || '待公布'} · 結束：${displayTime(weapon.end) || '待公布'}`);
+      if (officialURL(weapon.source)) {
+        const link = addText(line, 'a', '', '武器池公告 ↗');
+        link.href = weapon.source;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+      }
+      schedule?.after(line);
+    }
     const layer = template.content.querySelector('.phase-backdrop');
     if (layer) layer.dataset.reruns = JSON.stringify(reruns);
     if (pool.origin_version) {

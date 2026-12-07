@@ -84,9 +84,9 @@
         {
           "label": "第一期 · 極夜初曉時",
           "characters": "安娜絲塔夏",
-          "start": "2026-12-16（首期，開池時刻待公布）",
+          "start": "2026-12-16（7.3 版本更新後）",
           "end": null,
-          "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
+          "source": "https://genshin.hoyoverse.com/ja/news/detail/167566",
           "status": "官方前瞻確認首期新角色，祈願詳細起訖待公布",
           "rerun_characters": [],
           "new_characters": [
@@ -548,17 +548,17 @@
           "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
           "status": "開池時刻及收池時間待公布；暫用官方角色立繪",
           "banner_image": "https://yt3.ggpht.com/4k5vv7cT9uRH3CR_5IkF6Mwubj6juY3oeHfRsgsqyRTA6-5Q0A2d3z2OWLdOLltAMoUX0KiUPMiR=s1920-c-fcrop64=1,00000000ffff8000-nd-v1",
-          "banner_image_source": "https://www.youtube.com/post/UgkxjoJOXunQIunS9d1HS-mJqIYQpmYaS4uS"
-        },
-        {
-          "label": "上半・她心、爐芯",
-          "characters": "石中流火之謎",
-          "pool_type": "equipment",
-          "start": null,
-          "end": null,
-          "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
-          "status": "開收池時間待公布；限時獨白海報待補",
-          "weapons": "石中流火之謎"
+          "banner_image_source": "https://www.youtube.com/post/UgkxjoJOXunQIunS9d1HS-mJqIYQpmYaS4uS",
+          "weapons": "石中流火之謎",
+          "weapon_pools": [
+            {
+              "pool": "限時獨白「她心、爐芯」",
+              "name": "石中流火之謎",
+              "start": null,
+              "end": null,
+              "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227"
+            }
+          ]
         },
         {
           "label": "下半・血色聖像枝頭的玫瑰",
@@ -569,17 +569,17 @@
           "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
           "status": "開收池時間待公布；暫用官方角色立繪",
           "banner_image": "https://yt3.ggpht.com/98H_e_U-mzFmk9J5xDGPOBnPncea-MAmlS881XYmpuq4fjpaeLKU99rg1YEYhjuKVNTs083d6L1zbg=s1920-c-fcrop64=1,00000000ffff8000-nd-v1",
-          "banner_image_source": "https://www.youtube.com/post/UgkxyLL0y4hTiwSEdxdn2zxDdyYfo7UZV9tP"
-        },
-        {
-          "label": "下半・薔薇戰爭",
-          "characters": "血洗禮之謎",
-          "pool_type": "equipment",
-          "start": null,
-          "end": null,
-          "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
-          "status": "開收池時間待公布；限時獨白海報待補",
-          "weapons": "血洗禮之謎"
+          "banner_image_source": "https://www.youtube.com/post/UgkxyLL0y4hTiwSEdxdn2zxDdyYfo7UZV9tP",
+          "weapons": "血洗禮之謎",
+          "weapon_pools": [
+            {
+              "pool": "限時獨白「薔薇戰爭」",
+              "name": "血洗禮之謎",
+              "start": null,
+              "end": null,
+              "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227"
+            }
+          ]
         }
       ]
     },
