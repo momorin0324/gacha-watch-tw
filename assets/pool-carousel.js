@@ -191,6 +191,20 @@ function reconcileHistoryPools(pools, version) {
     (!a.phase || !b.phase || a.phase === b.phase) &&
     compatibleHistoryTime(a.start, b.start, false) && compatibleHistoryTime(a.end, b.end, true);
   const subset = (a, b) => [...a.names].every(name => b.names.has(name));
+  // Older imports may have dropped a local Taipei start time. Recover it
+  // only from the same announcement, character set, and closing window.
+  for (const row of records) {
+    if (row.start || !row.pool.source || !row.names.size) continue;
+    const matches = records.filter(other => other.start &&
+      row.pool.source === other.pool.source && row.version === other.version &&
+      row.kind === other.kind && row.region === other.region && row.phase === other.phase &&
+      row.names.size === other.names.size && subset(row, other) &&
+      compatibleHistoryTime(row.end, other.end, true));
+    if (matches.length && matches.every(other => compatibleHistoryTime(matches[0].start, other.start, false))) {
+      row.start = matches[0].start;
+      row.pool = { ...row.pool, start: row.start };
+    }
+  }
   // A complete group keeps its equipment and source. Split rows can fill
   // missing artwork and timing if their acquisition method and window match.
   records.sort((a, b) => b.names.size - a.names.size);
