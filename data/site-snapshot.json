@@ -21,7 +21,7 @@
       ],
       "next": "7.3",
       "date": "2026-12-16",
-      "status": "7.3「她所眷愛的世界」官方確認 12/16 上線，維護、開服及兩期祈願起訖待公布。前瞻展示新五星武器「銀晝」與「春潮」；武器祈願時段待公布。",
+      "status": "7.3「她所眷愛的世界」官方確認 12/16 上線；安娜絲塔夏、達妮卡首期祈願於版本更新後開放。維護、開服及各池確切時刻待公布。前瞻展示新五星武器「銀晝」與「春潮」，武器祈願時段待公布。",
       "replace_phases": true,
       "special_banners": [
         {
@@ -66,6 +66,26 @@
             "莉奈婭"
           ],
           "banner_image": "assets/pool-art/gi-Linnea.webp"
+        },
+        {
+          "label": "集錄祈願 · 炎天鑄名",
+          "characters": "瓦雷莎、恰斯卡、希諾寧、瑪拉妮、基尼奇",
+          "pool_type": "selection",
+          "start": "2026-11-24T18:00:00+08:00",
+          "end": "2026-12-15T14:59:00+08:00",
+          "weapons": "溢彩心念、星鷲赤羽、岩峰巡歌、衝浪時光、山王長牙",
+          "four_star": "伊法、伊安珊、歐洛倫、卡齊娜",
+          "rerun_characters": [
+            "瓦雷莎",
+            "恰斯卡",
+            "希諾寧",
+            "瑪拉妮",
+            "基尼奇"
+          ],
+          "status": "可從本期五星角色或武器中擇一定軌。",
+          "source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167370",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/25/432380171/dbc2fc13aa9787ffddd45ba02b7bd946_6663122919172752176.jpg",
+          "banner_image_source": "https://www.hoyolab.com/article/47558002?reply=1"
         }
       ],
       "phase_art": {
@@ -98,10 +118,10 @@
         {
           "label": "第一期 · 奉星執儀",
           "characters": "達妮卡",
-          "start": "2026-12-16（首期，開池時刻待公布）",
+          "start": "2026-12-16（7.3 版本更新後）",
           "end": null,
-          "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
-          "status": "官方前瞻確認首期新角色，祈願詳細起訖待公布",
+          "source": "https://genshin.hoyoverse.com/en/news/detail/167656",
+          "status": "官方確認 12/16 版本更新後開放；確切開收池時刻待公布。",
           "rerun_characters": [],
           "new_characters": [
             "達妮卡"
@@ -398,7 +418,7 @@
       "date": null,
       "status": "已公開前瞻，開放日期待公告",
       "preview_date": "2026-11-21 19:30",
-      "preview_url": "https://www.youtube.com/watch?v=7YZ4VIUwn5c",
+      "preview_url": "https://www.youtube.com/watch?v=sqgWEQRBZZo",
       "phase_art": {
         "小刻": {
           "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/551eb614bd6ccca9cd9b3b957386c787.png",
@@ -413,7 +433,8 @@
           "banner_image": "https://static.icy-veins.com/images/arknights-endfield/operators/rossi-splash.jpg",
           "weapons": "狼之緋"
         }
-      }
+      },
+      "preview_source": "https://www.youtube.com/watch?v=sqgWEQRBZZo"
     },
     "nte": {
       "for_version": "1.5",

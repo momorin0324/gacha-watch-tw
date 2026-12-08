@@ -40,6 +40,14 @@
         "url": "https://www.youtube.com/live/G0xsBkBawdk",
         "source": "https://www.youtube.com/live/G0xsBkBawdk"
       }
+    },
+    "hsr": {
+      "upcoming_preview": {
+        "version": "4.8",
+        "start": "2026-12-11T19:30:00+08:00",
+        "url": "https://www.youtube.com/watch?v=AaW6XK_tETg",
+        "source": "https://www.youtube.com/watch?v=AaW6XK_tETg"
+      }
     }
   }
 }
