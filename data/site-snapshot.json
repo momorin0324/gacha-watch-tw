@@ -488,9 +488,9 @@
           "banner_source": "https://x.com/NTE_ZH/status/2127251272038551796"
         }
       ],
-      "next": "待官方公布",
-      "date": null,
-      "status": "12/2 維護完成；官方 09:56 確認可登入及 Exe 登場，實際開服時刻待公布",
+      "next": "1.6「緋願的終幕曲」",
+      "date": "2026-12-23",
+      "status": "台港澳官方確認 2026/12/23 登場。國際前瞻公布兩期角色與弧盤日期，台港澳開服、維護及各池確切時刻待公告。",
       "special_banners": [
         {
           "label": "破曉前",
@@ -508,7 +508,75 @@
           "weapon_source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html"
         }
       ],
-      "status_source": "https://x.com/NTE_ZH/status/2127944899597398338"
+      "status_source": "https://x.com/NTE_ZH/status/2127944899597398338",
+      "next_version_source": "https://www.youtube.com/watch?v=sxpUc6i8R0o",
+      "preview_date": "2026-12-09 19:30",
+      "preview_url": "https://www.youtube.com/watch?v=mrWwDQDJknA",
+      "preview_source": "https://www.youtube.com/watch?v=mrWwDQDJknA",
+      "next_phases": [
+        {
+          "label": "上半・新限定棋盤",
+          "characters": "妮夏",
+          "weapons": "EG=Q#",
+          "start": "2026-12-23（時刻待公布）",
+          "end": "2027-01-13（時刻待公布）",
+          "source": "https://www.youtube.com/watch?v=347on91Y0GM",
+          "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
+          "status": "國際前瞻日期；台港澳確切開收池時刻待公布。暫用同角色官方實機畫面，當期海報待補。",
+          "rerun_characters": [],
+          "new_characters": [
+            "妮夏"
+          ],
+          "banner_image": "https://i.ytimg.com/vi/ICxk9yAo6nM/maxresdefault.jpg",
+          "banner_image_source": "https://www.youtube.com/watch?v=ICxk9yAo6nM"
+        },
+        {
+          "label": "上半・復刻棋盤",
+          "characters": "伊洛伊",
+          "weapons": "錯誤的門",
+          "start": "2026-12-23（時刻待公布）",
+          "end": "2027-01-13（時刻待公布）",
+          "source": "https://www.youtube.com/watch?v=347on91Y0GM",
+          "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
+          "status": "國際前瞻日期；台港澳確切開收池時刻待公布。暫用同角色官方實機畫面，當期海報待補。",
+          "rerun_characters": [
+            "伊洛伊"
+          ],
+          "new_characters": [],
+          "banner_image": "https://i.ytimg.com/vi/B23mEGfMo5c/maxresdefault.jpg",
+          "banner_image_source": "https://www.youtube.com/watch?v=B23mEGfMo5c"
+        },
+        {
+          "label": "下半・新限定棋盤",
+          "characters": "繪莉",
+          "weapons": "The Flower Theater",
+          "start": "2027-01-13（時刻待公布）",
+          "end": "2027-02-03（時刻待公布）",
+          "source": "https://www.youtube.com/watch?v=347on91Y0GM",
+          "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
+          "status": "國際前瞻日期；台港澳確切開收池時刻待公布。弧盤繁中名稱及當期海報待補。",
+          "rerun_characters": [],
+          "new_characters": [
+            "繪莉"
+          ]
+        },
+        {
+          "label": "下半・復刻棋盤",
+          "characters": "真紅",
+          "weapons": "穿過胭紅蜃景",
+          "start": "2027-01-13（時刻待公布）",
+          "end": "2027-02-03（時刻待公布）",
+          "source": "https://www.youtube.com/watch?v=347on91Y0GM",
+          "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
+          "status": "國際前瞻日期；台港澳確切開收池時刻待公布。暫用同角色官方實機畫面，當期海報待補。",
+          "rerun_characters": [
+            "真紅"
+          ],
+          "new_characters": [],
+          "banner_image": "https://i.ytimg.com/vi/3Ohd4rnMxQw/maxresdefault.jpg",
+          "banner_image_source": "https://www.youtube.com/watch?v=3Ohd4rnMxQw"
+        }
+      ]
     },
     "promilia": {
       "for_version": "公測前",
@@ -1062,10 +1130,23 @@
     },
     "gfl2": {
       "for_version": "二週年",
-      "next": "伊利昂之圍・中篇",
-      "date": "2026-12-10",
-      "status": "12/10 09:00 開放中篇劇情，阿斯緹亞定向採購及軍備提升同時開放；中篇其他限時復刻、自選變動待公告。",
-      "next_phases": [
+      "next": "待官方公布",
+      "date": null,
+      "status": "二週年「伊利昂之圍・中篇」已開放；Haoplay Steam 公告列下篇 2026/12/17 05:00（台灣時間）。",
+      "next_phases": [],
+      "replace_phases": true,
+      "phases": [
+        {
+          "label": "定向採購",
+          "characters": "克萊妲",
+          "weapons": "切爾諾伯格",
+          "banner_image": "assets/pool-art/gfl2-koleda.webp",
+          "rerun_characters": [],
+          "start": "2026-11-19T09:00:00+08:00",
+          "end": "2026-12-09T18:59:00+08:00",
+          "source": "https://steamcommunity.com/app/3308670/allnews/?l=tchinese",
+          "status": "11/19 更新公告 · 標準人形 UP：莉塔拉、科謝尼婭"
+        },
         {
           "label": "定向採購／軍備提升",
           "characters": "阿斯緹亞",
@@ -1081,20 +1162,6 @@
           "weapon_source": "https://www.youtube.com/post/Ugkxgl_1Oo6CPxRbazGl8DCMESQYSablZAvv",
           "four_star": "夏克里、納甘",
           "banner_image_source": "https://www.youtube.com/post/Ugkxgl_1Oo6CPxRbazGl8DCMESQYSablZAvv"
-        }
-      ],
-      "replace_phases": true,
-      "phases": [
-        {
-          "label": "定向採購",
-          "characters": "克萊妲",
-          "weapons": "切爾諾伯格",
-          "banner_image": "assets/pool-art/gfl2-koleda.webp",
-          "rerun_characters": [],
-          "start": "2026-11-19T09:00:00+08:00",
-          "end": "2026-12-09T18:59:00+08:00",
-          "source": "https://steamcommunity.com/app/3308670/allnews/?l=tchinese",
-          "status": "11/19 更新公告 · 標準人形 UP：莉塔拉、科謝尼婭"
         }
       ],
       "special_banners": [
@@ -1142,8 +1209,41 @@
           "end": "2026-12-30T18:59:00+08:00",
           "source": "https://steamcommunity.com/app/3308670/allnews/?l=tchinese",
           "status": "各選 1 名精英人形與 1 把精英武器，各限一次；背景使用候選人形威瑪西娜立繪"
+        },
+        {
+          "label": "復刻定向採購／軍備提升",
+          "characters": "索普",
+          "weapons": "碎穹嚎歌",
+          "start": "2026-12-10T09:00:00+08:00",
+          "end": "2026-12-30T18:59:00+08:00",
+          "source": "https://www.youtube.com/post/UgkxBFAscBDB_vxagELahiQIpjQma8L41Gx1",
+          "weapon_source": "https://www.youtube.com/post/UgkxBFAscBDB_vxagELahiQIpjQma8L41Gx1",
+          "four_star": "閃電、寇爾芙",
+          "rerun_characters": [
+            "索普"
+          ],
+          "status": "台港澳官方確認；標準人形 UP：閃電、寇爾芙。",
+          "banner_image": "https://yt3.ggpht.com/X0bs4wazINzZUC-YhsVmDWVpIAuYuIAqgOCLp5quj4XWhTfeiC4dtkJV_FhZ90n58UIeO-bt14j1=s1080-c-fcrop64=1,00000000ffffffff-nd-v1",
+          "banner_image_source": "https://www.youtube.com/post/UgkxBFAscBDB_vxagELahiQIpjQma8L41Gx1"
+        },
+        {
+          "label": "復刻定向採購／軍備提升",
+          "characters": "萊妮",
+          "weapons": "驕陽構想",
+          "start": "2026-12-10T09:00:00+08:00",
+          "end": "2026-12-30T18:59:00+08:00",
+          "source": "https://www.youtube.com/post/UgkxG5qZZIydWf3AvFCGftK7xDYb2Ac2O3TO",
+          "weapon_source": "https://www.youtube.com/post/UgkxG5qZZIydWf3AvFCGftK7xDYb2Ac2O3TO",
+          "four_star": "閃電、寇爾芙",
+          "rerun_characters": [
+            "萊妮"
+          ],
+          "status": "台港澳官方確認；標準人形 UP：閃電、寇爾芙。",
+          "banner_image": "https://yt3.ggpht.com/PkydDv3AgT6VPJqN33j8gPU2OGP5m7ZuHAR28bgEdtDp28ATcvYbXqR6BG5Hdldu6yl65armqRmf9lQ=s1080-c-fcrop64=1,00000000ffffffff-nd-v1",
+          "banner_image_source": "https://www.youtube.com/post/UgkxG5qZZIydWf3AvFCGftK7xDYb2Ac2O3TO"
         }
-      ]
+      ],
+      "event_schedule_source": "https://steamcommunity.com/app/3308670/allnews/?l=tchinese"
     },
     "nikke": {
       "for_version": "SKY ON THE ROCK",
