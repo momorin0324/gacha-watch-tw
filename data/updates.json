@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T01:05:33.159717+00:00",
+  "updated_at": "2026-12-11T01:08:58.354888+00:00",
   "games": [
     {
       "id": "genshin",
@@ -1477,7 +1477,7 @@
         "phases": [],
         "next": "1.0「焚盡灰姑娘」",
         "date": "2026-12-14",
-        "status": "2026/12/11 開放預下載；2026/12/14 全球公測，伺服器開放時刻待公布。台灣 PlayStation 列示 PS5 版 2026/12/14 11:00 發售。1.0 公布期間至 2027/01/24；後續版本「舊願與新雪」2027/01/25 開啟，時刻待公布。",
+        "status": "2026/12/11 查核：iPhone／iPad 可從台灣 App Store 取得公測客戶端；其他平台預下載時刻待核實。2026/12/14 全球公測，伺服器開放時刻待公布。台灣 PlayStation 列示 PS5 版 2026/12/14 11:00 發售。1.0 公布期間至 2027/01/24；後續版本「舊願與新雪」2027/01/25 開啟，時刻待公布。",
         "next_phases": [
           {
             "label": "上半・螻蟻的復仇",
@@ -1765,17 +1765,17 @@
         "special_banners": [],
         "next": "1.6「緋願的終幕曲」",
         "date": "2026-12-23",
-        "status": "台港澳官方確認 2026/12/23 登場。國際前瞻公布兩期角色與弧盤日期，台港澳開服、維護及各池確切時刻待公告。",
+        "status": "台港澳前瞻確認 2026/12/23 登場及兩期棋盤、弧盤日期，開服、維護及各池確切時刻待公告。",
         "next_phases": [
           {
-            "label": "上半・新限定棋盤",
+            "label": "上半・流形理論",
             "characters": "妮夏",
             "weapons": "EG=Q#",
             "start": "2026-12-23（時刻待公布）",
             "end": "2027-01-13（時刻待公布）",
-            "source": "https://www.youtube.com/watch?v=347on91Y0GM",
+            "source": "https://www.youtube.com/watch?v=mrWwDQDJknA&t=1730s",
             "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
-            "status": "國際前瞻日期；台港澳確切開收池時刻待公布。暫用同角色官方實機畫面，當期海報待補。",
+            "status": "台港澳前瞻已列日期；確切開收池時刻待公布。暫用同角色官方實機畫面，當期海報待補。",
             "rerun_characters": [],
             "new_characters": [
               "妮夏"
@@ -1784,14 +1784,14 @@
             "banner_image_source": "https://www.youtube.com/watch?v=ICxk9yAo6nM"
           },
           {
-            "label": "上半・復刻棋盤",
+            "label": "上半・生命線",
             "characters": "伊洛伊",
             "weapons": "錯誤的門",
             "start": "2026-12-23（時刻待公布）",
             "end": "2027-01-13（時刻待公布）",
-            "source": "https://www.youtube.com/watch?v=347on91Y0GM",
+            "source": "https://www.youtube.com/watch?v=mrWwDQDJknA&t=1730s",
             "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
-            "status": "國際前瞻日期；台港澳確切開收池時刻待公布。暫用同角色官方實機畫面，當期海報待補。",
+            "status": "台港澳前瞻已列日期；確切開收池時刻待公布。暫用同角色官方實機畫面，當期海報待補。",
             "rerun_characters": [
               "伊洛伊"
             ],
@@ -1800,34 +1800,34 @@
             "banner_image_source": "https://www.youtube.com/watch?v=B23mEGfMo5c"
           },
           {
-            "label": "下半・新限定棋盤",
+            "label": "下半・人偶的悖論",
             "characters": "繪莉",
             "weapons": "The Flower Theater",
             "start": "2027-01-13（時刻待公布）",
             "end": "2027-02-03（時刻待公布）",
-            "source": "https://www.youtube.com/watch?v=347on91Y0GM",
+            "source": "https://www.youtube.com/watch?v=mrWwDQDJknA&t=1730s",
             "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
-            "status": "國際前瞻日期；台港澳確切開收池時刻待公布。弧盤繁中名稱及當期海報待補。",
+            "status": "台港澳前瞻已列日期；確切開收池時刻待公布。弧盤繁中名稱及當期海報待補。",
             "rerun_characters": [],
             "new_characters": [
               "繪莉"
             ]
           },
           {
-            "label": "下半・復刻棋盤",
-            "characters": "真紅",
-            "weapons": "穿過胭紅蜃景",
+            "label": "下半・惑心譎影",
+            "characters": "殘虹",
+            "weapons": "噬心詭刃",
             "start": "2027-01-13（時刻待公布）",
             "end": "2027-02-03（時刻待公布）",
-            "source": "https://www.youtube.com/watch?v=347on91Y0GM",
-            "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
-            "status": "國際前瞻日期；台港澳確切開收池時刻待公布。暫用同角色官方實機畫面，當期海報待補。",
+            "source": "https://www.youtube.com/watch?v=mrWwDQDJknA&t=1730s",
+            "weapon_source": "https://www.youtube.com/watch?v=mrWwDQDJknA&t=1730s",
+            "status": "台港澳前瞻已列日期；確切開收池時刻待公布。暫用同角色官方 PV 畫面，當期海報待補。",
             "rerun_characters": [
-              "真紅"
+              "殘虹"
             ],
             "new_characters": [],
-            "banner_image": "https://i.ytimg.com/vi/3Ohd4rnMxQw/maxresdefault.jpg",
-            "banner_image_source": "https://www.youtube.com/watch?v=3Ohd4rnMxQw"
+            "banner_image": "https://i.ytimg.com/vi/ibXDBgVcuoQ/maxresdefault.jpg",
+            "banner_image_source": "https://www.youtube.com/watch?v=ibXDBgVcuoQ"
           }
         ],
         "preview_date": "2026-12-09 19:30",
