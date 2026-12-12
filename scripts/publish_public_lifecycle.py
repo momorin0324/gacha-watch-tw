@@ -78,8 +78,16 @@ def phase_key(phase):
 
 def same_pool(left, right):
     a, b = phase_key(left), phase_key(right)
-    if a[:3] != b[:3] or not a[2] or (a[3] and b[3] and a[3] != b[3]):
+    if a[:3] != b[:3] or (a[3] and b[3] and a[3] != b[3]):
         return False
+    if not a[2]:
+        # A preview can carry an undated pool through promotion and replay.
+        # Match only when its published phase and announcement agree.
+        left_label = left.get("label") or left.get("phase")
+        right_label = right.get("label") or right.get("phase")
+        return bool(left_label and right_label and normalize(left_label) == normalize(right_label)
+                    and left.get("source") and left.get("source") == right.get("source")
+                    and left.get("origin_version") == right.get("origin_version"))
     left_start = local_time(left.get("start") or left.get("start_date"))
     right_start = local_time(right.get("start") or right.get("start_date"))
     return not (left_start and right_start

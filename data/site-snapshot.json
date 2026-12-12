@@ -221,12 +221,92 @@
           "status": "背景為日本官方發布的 4.7 第二期招募海報"
         }
       ],
-      "next": "待官方公布",
-      "date": null,
-      "status": "待官方公布",
+      "next": "4.8",
+      "date": "2026-12-23",
+      "status": "「來自膠捲的旅客」官方預告 2026/12/23 上線，與《絕區零》聯動。維護與開服時刻待公布。",
       "current_version_end": "2026-12-23T06:00:00+08:00",
       "current_version_end_source": "https://www.hoyolab.com/article/47394097",
-      "version_end": "2026-12-23 06:00"
+      "version_end": "2026-12-23 06:00",
+      "next_version_source": "https://www.youtube.com/watch?v=AaW6XK_tETg",
+      "preview_date": "2026-12-11 19:30",
+      "preview_url": "https://www.youtube.com/watch?v=AaW6XK_tETg",
+      "preview_source": "https://www.youtube.com/watch?v=AaW6XK_tETg",
+      "next_phases": [
+        {
+          "label": "4.8 聯動限定躍遷",
+          "characters": "艾蓮",
+          "pool_type": "recruitment",
+          "start": "2026-12-23（版本更新後）",
+          "end": null,
+          "source": "https://www.youtube.com/watch?v=AaW6XK_tETg&t=1190s",
+          "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
+          "end_note": "4.8 版本結束",
+          "weapons": "雨天請勿排班",
+          "new_characters": [
+            "艾蓮"
+          ],
+          "banner_image": "https://yt3.ggpht.com/xHpGDm9g__-Hni81sKIFxVOyx8v1McqMrH6mek8tfgQef1spZrqefATnxy1HIUTETWAxyuSPxxKmhg=s1800-c-fcrop64=1,00000000ffffffff-nd-v1",
+          "banner_image_source": "https://www.youtube.com/post/UgkxUiirFbPU0opeIb4Z0tjC0F7yrmRN8I7-"
+        },
+        {
+          "label": "4.8 聯動限定躍遷",
+          "characters": "耀嘉音",
+          "pool_type": "recruitment",
+          "start": "2026-12-23（版本更新後）",
+          "end": null,
+          "source": "https://www.youtube.com/watch?v=AaW6XK_tETg&t=1190s",
+          "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
+          "end_note": "4.8 版本結束",
+          "weapons": "閃亮如她",
+          "new_characters": [
+            "耀嘉音"
+          ],
+          "banner_image": "https://yt3.ggpht.com/yTQ3fhz1qqNb6el7skGcYsASHnK33Vqgx-RDa4Mf09VG_RfSZG0nXpMmsLQ_VVxiQ3NB4JYWEnZA=s1800-c-fcrop64=1,00000000ffffffff-nd-v1",
+          "banner_image_source": "https://www.youtube.com/post/UgkxIkze7D5hpCB0sbFXJATpFlgy3Ysk92UA"
+        },
+        {
+          "label": "4.8 登入免費領取",
+          "characters": "耀嘉音",
+          "pool_type": "free",
+          "start": "2026-12-23（版本更新後）",
+          "end": null,
+          "source": "https://www.hoyolab.com/article/47507004?lang=zh-tw",
+          "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
+          "end_note": "5.0 版本結束前",
+          "banner_image": "https://yt3.ggpht.com/yTQ3fhz1qqNb6el7skGcYsASHnK33Vqgx-RDa4Mf09VG_RfSZG0nXpMmsLQ_VVxiQ3NB4JYWEnZA=s1800-c-fcrop64=1,00000000ffffffff-nd-v1",
+          "banner_image_source": "https://www.youtube.com/post/UgkxIkze7D5hpCB0sbFXJATpFlgy3Ysk92UA"
+        },
+        {
+          "label": "4.8 上半復刻",
+          "characters": "知更鳥・晴歌",
+          "pool_type": "recruitment",
+          "start": "2026-12-23（版本更新後）",
+          "end": null,
+          "source": "https://www.youtube.com/watch?v=AaW6XK_tETg&t=1190s",
+          "status": "前瞻已確認；各池確切時刻待公告；暫用同角色官方 PV 封面",
+          "weapons": "你將起身歌唱",
+          "rerun_characters": [
+            "知更鳥・晴歌"
+          ],
+          "banner_image": "https://i.ytimg.com/vi/CRITqzEy5JI/maxresdefault.jpg",
+          "banner_image_source": "https://www.youtube.com/watch?v=CRITqzEy5JI"
+        },
+        {
+          "label": "4.8 下半復刻",
+          "characters": "砂金・戲浪",
+          "pool_type": "recruitment",
+          "start": null,
+          "end": null,
+          "source": "https://www.youtube.com/watch?v=AaW6XK_tETg&t=1190s",
+          "status": "前瞻已確認；各池確切時刻待公告；暫用同角色官方 PV 封面",
+          "weapons": "向浪花擲下盛夏",
+          "rerun_characters": [
+            "砂金・戲浪"
+          ],
+          "banner_image": "https://i.ytimg.com/vi/hRPifvKxSUE/maxresdefault.jpg",
+          "banner_image_source": "https://www.youtube.com/watch?v=hRPifvKxSUE"
+        }
+      ]
     },
     "zzz": {
       "for_version": "3.3",
@@ -314,9 +394,9 @@
     "wuwa": {
       "for_version": "3.8",
       "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5753",
-      "next": "永明的燼焰",
+      "next": "4.0「永明的燼焰」",
       "date": "2026-12-22",
-      "status": "官方已公布年度篇章上線日；維護時刻待公告",
+      "status": "4.0 前瞻已公布兩期限定喚取與《電馭叛客：邊緣行者》聯動復刻；維護、開服及各池確切時刻待公布。",
       "phase_art": {
         "莉莉": {
           "start": "2026-11-12 11:00",
@@ -331,7 +411,7 @@
           "timing_source": "https://bannerhistory.app/tw/wuwa-pickup-history"
         }
       },
-      "next_version_source": "https://new-federation.kurogames-global.com/?lang=zh-tw",
+      "next_version_source": "https://www.youtube.com/watch?v=itXbW61XLPM",
       "phases": [
         {
           "label": "牽翎祈萬聲",
@@ -409,6 +489,121 @@
           "status": "同時只能指定一把五星武器，可更換目標",
           "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/37/144940-37-14ded88e2b902ed628884b9ab6774ced-1920x1080.jpg",
           "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000037.000144940.html"
+        }
+      ],
+      "preview_date": "2026-12-11 19:00",
+      "preview_url": "https://www.youtube.com/watch?v=G0xsBkBawdk",
+      "preview_source": "https://www.youtube.com/watch?v=G0xsBkBawdk",
+      "next_phases": [
+        {
+          "label": "沉溺緋紅夜色",
+          "characters": "安娜",
+          "pool_type": "recruitment",
+          "start": "2026-12-22（版本更新後）",
+          "end": null,
+          "weapons": "魘慾",
+          "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4240s",
+          "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
+          "new_characters": [
+            "安娜"
+          ],
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/39/144940-39-4085286b1c20b8bfe4bb99f4b8ef7c73-3840x2160.jpg",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000039.000144940.html"
+        },
+        {
+          "label": "4.0 上半復刻",
+          "characters": "愛彌斯",
+          "pool_type": "recruitment",
+          "start": "2026-12-22（版本更新後）",
+          "end": null,
+          "weapons": "永遠的啟明星",
+          "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4240s",
+          "status": "前瞻已確認；各池確切時刻待公告",
+          "rerun_characters": [
+            "愛彌斯"
+          ]
+        },
+        {
+          "label": "4.0 上半復刻",
+          "characters": "莫寧",
+          "pool_type": "recruitment",
+          "start": "2026-12-22（版本更新後）",
+          "end": null,
+          "weapons": "宙算儀軌",
+          "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4240s",
+          "status": "前瞻已確認；各池確切時刻待公告",
+          "rerun_characters": [
+            "莫寧"
+          ]
+        },
+        {
+          "label": "4.0 下半限定",
+          "characters": "露希爾",
+          "pool_type": "recruitment",
+          "start": null,
+          "end": null,
+          "weapons": "喵嗚",
+          "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4280s",
+          "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
+          "new_characters": [
+            "露希爾"
+          ],
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/39/144940-39-560c88510b68b83accc185ea105bb0d5-3840x2160.jpg",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000039.000144940.html"
+        },
+        {
+          "label": "4.0 下半復刻",
+          "characters": "清宵",
+          "pool_type": "recruitment",
+          "start": null,
+          "end": null,
+          "weapons": "雲琅",
+          "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4280s",
+          "status": "前瞻已確認；各池確切時刻待公告",
+          "rerun_characters": [
+            "清宵"
+          ]
+        },
+        {
+          "label": "4.0 下半復刻",
+          "characters": "達妮婭",
+          "pool_type": "recruitment",
+          "start": null,
+          "end": null,
+          "weapons": "贗作的矮星",
+          "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4280s",
+          "status": "前瞻已確認；各池確切時刻待公告",
+          "rerun_characters": [
+            "達妮婭"
+          ]
+        },
+        {
+          "label": "4.0 聯動復刻",
+          "characters": "露西",
+          "pool_type": "recruitment",
+          "start": "2026-12-22（版本更新後）",
+          "end": null,
+          "weapons": "蜃影",
+          "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4330s",
+          "status": "前瞻已確認；各池確切時刻待公告",
+          "end_note": "4.0 版本結束",
+          "rerun_characters": [
+            "露西"
+          ]
+        },
+        {
+          "label": "4.0 聯動復刻",
+          "characters": "蕾貝卡",
+          "pool_type": "recruitment",
+          "start": "2026-12-22（版本更新後）",
+          "end": null,
+          "weapons": "碎骨",
+          "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4330s",
+          "status": "前瞻已確認；各池確切時刻待公告",
+          "end_note": "4.0 版本結束",
+          "rerun_characters": [
+            "蕾貝卡"
+          ]
         }
       ]
     },
@@ -622,21 +817,21 @@
       "for_version": "未開服",
       "next": "1.0「焚盡灰姑娘」",
       "date": "2026-12-14",
-      "status": "2026/12/11 查核：iPhone／iPad 可從台灣 App Store 取得公測客戶端；其他平台預下載時刻待核實。2026/12/14 全球公測，伺服器開放時刻待公布。台灣 PlayStation 列示 PS5 版 2026/12/14 11:00 發售。1.0 公布期間至 2027/01/24；後續版本「舊願與新雪」2027/01/25 開啟，時刻待公布。",
+      "status": "官方公告：2026/12/14 11:00 全球同步公測。PC、iOS、Android、Epic Games Store 與 PS5 已開放預下載。後續版本「舊願與新雪」預告 2027/01/25 開啟，時刻待公布。",
       "platform_release_source": "https://www.playstation.com/zh-hant-tw/games/silver-palace/",
       "preview_date": "2026-12-05 19:00",
       "preview_url": "https://www.youtube.com/watch?v=t19eDFMaD4Y",
       "preview_source": "https://www.youtube.com/post/UgkxYBvdUpA3w9pBM3CiUA3lgJ0sAubke6YU",
-      "next_version_source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
+      "next_version_source": "https://www.youtube.com/post/Ugkxu7CxB2t3G4oB6ahV1p_qoZ1xuDiDdOCA",
       "next_phases": [
         {
           "label": "上半・螻蟻的復仇",
           "characters": "灰姑娘",
           "pool_type": "recruitment",
-          "start": "2026-12-14（公測開啟後）",
+          "start": "2026-12-14T11:00:00+08:00",
           "end": null,
           "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
-          "status": "開池時刻及收池時間待公布；暫用官方角色立繪",
+          "status": "隨全球公測開啟；收池時間待公布；暫用官方角色立繪",
           "banner_image": "https://yt3.ggpht.com/4k5vv7cT9uRH3CR_5IkF6Mwubj6juY3oeHfRsgsqyRTA6-5Q0A2d3z2OWLdOLltAMoUX0KiUPMiR=s1920-c-fcrop64=1,00000000ffff8000-nd-v1",
           "banner_image_source": "https://www.youtube.com/post/UgkxjoJOXunQIunS9d1HS-mJqIYQpmYaS4uS",
           "weapons": "石中流火之謎",
@@ -672,7 +867,8 @@
           ]
         }
       ],
-      "ios_predownload_source": "https://apps.apple.com/tw/app/id6758292278"
+      "ios_predownload_source": "https://apps.apple.com/tw/app/id6758292278",
+      "next_version_start": "2026-12-14T11:00:00+08:00"
     },
     "bd2": {
       "for_version": "營運中",

@@ -15,6 +15,36 @@
         "start": "2026-12-05T19:00:00+08:00",
         "url": "https://www.youtube.com/live/t19eDFMaD4Y",
         "source": "https://www.youtube.com/post/UgkxUG1I02W2R1V7pIqR3keOi9J6nMNLeUfF"
+      },
+      "next_version": {
+        "version": "1.0「焚盡灰姑娘」",
+        "start": "2026-12-14T11:00:00+08:00",
+        "end": null,
+        "verified": true,
+        "source": "https://www.youtube.com/post/Ugkxu7CxB2t3G4oB6ahV1p_qoZ1xuDiDdOCA",
+        "phases": [
+          {
+            "label": "上半・螻蟻的復仇",
+            "characters": "灰姑娘",
+            "pool_type": "recruitment",
+            "start": "2026-12-14T11:00:00+08:00",
+            "end": null,
+            "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
+            "status": "隨全球公測開啟；收池時間待公布；暫用官方角色立繪",
+            "banner_image": "https://yt3.ggpht.com/4k5vv7cT9uRH3CR_5IkF6Mwubj6juY3oeHfRsgsqyRTA6-5Q0A2d3z2OWLdOLltAMoUX0KiUPMiR=s1920-c-fcrop64=1,00000000ffff8000-nd-v1",
+            "banner_image_source": "https://www.youtube.com/post/UgkxjoJOXunQIunS9d1HS-mJqIYQpmYaS4uS",
+            "weapons": "石中流火之謎",
+            "weapon_pools": [
+              {
+                "pool": "限時獨白「她心、爐芯」",
+                "name": "石中流火之謎",
+                "start": null,
+                "end": null,
+                "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227"
+              }
+            ]
+          }
+        ]
       }
     },
     "genshin": {

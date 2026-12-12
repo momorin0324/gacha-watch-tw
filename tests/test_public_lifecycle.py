@@ -124,6 +124,33 @@ class PublicLifecycleTests(unittest.TestCase):
         self.assertEqual(archived["weapons"], crossover["weapons"])
         self.assertEqual(result, advance_public_schedule(result, snapshot, seed, moment("11:26:00")))
 
+    def test_undated_silver_second_half_is_preserved_once_after_launch(self):
+        release = "https://www.youtube.com/post/launch"
+        banner = "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227"
+        version = "1.0「焚盡灰姑娘」"
+        start = "2026-12-14T11:00:00+08:00"
+        phases = [
+            {"label": "上半", "characters": "灰姑娘", "start": start, "source": banner},
+            {"label": "下半", "characters": "紅薔薇", "source": banner,
+             "weapon_pools": [{"name": "血洗禮之謎", "source": banner}]},
+        ]
+        doc = {"games": [{"id": "silver", "next_version": {
+            "version": version, "start": start, "end": None, "verified": True,
+            "source": release, "phases": phases[:1],
+        }}]}
+        snapshot = {"games": {"silver": {"for_version": "未開服", "next": version,
+                                         "date": "2026-12-14", "next_phases": phases}}}
+        seed = {"silver": {"current": "未開服", "phases": []}}
+        before = advance_public_schedule(doc, snapshot, seed,
+                                         datetime.fromisoformat("2026-12-14T10:59:59+08:00"))
+        self.assertEqual(view(before, "silver")["current"], "未開服")
+        now = datetime.fromisoformat(start)
+        opened = advance_public_schedule(before, snapshot, seed, now)
+        self.assertEqual(view(opened, "silver")["current"], version)
+        self.assertEqual([p["characters"] for p in view(opened, "silver")["phases"]], ["灰姑娘", "紅薔薇"])
+        self.assertEqual(view(opened, "silver")["phases"][1]["weapon_pools"], phases[1]["weapon_pools"])
+        self.assertEqual(opened, advance_public_schedule(opened, snapshot, seed, now))
+
     def test_uncertain_first_pool_is_not_replaced_by_second_pool_clock(self):
         self.assertEqual(next_gate({
             "next_phases": [{"start": "2026-12-03（維護後）"}, {"start": "2026-12-10 08:00"}],
