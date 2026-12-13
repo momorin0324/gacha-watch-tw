@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T01:12:08.769129+00:00",
+  "updated_at": "2026-12-13T01:05:29.307935+00:00",
   "games": [
     {
       "id": "genshin",
@@ -261,6 +261,15 @@
             ],
             "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-24814253efa7550c8122ade8d335307f-1920x1080.jpg",
             "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+          },
+          {
+            "label": "第一期武器祈願 · 神鑄賦形",
+            "characters": "銀晝、春潮",
+            "pool_type": "equipment",
+            "start": "2026-12-16（7.3 版本更新後）",
+            "end": null,
+            "source": "https://www.hoyolab.com/article/47722989",
+            "status": "限定五星弓「銀晝」與雙手劍「春潮」機率提升。確切開收池時刻待公布。"
           },
           {
             "label": "第二期復刻 · 熾天的默想曲",
@@ -1547,37 +1556,43 @@
         "phases": [],
         "next": "1.0「焚盡灰姑娘」",
         "date": "2026-12-14",
-        "status": "官方公告：2026/12/14 11:00 全球同步公測。PC、iOS、Android、Epic Games Store 與 PS5 已開放預下載。後續版本「舊願與新雪」預告 2027/01/25 開啟，時刻待公布。",
+        "status": "2026/12/14 11:00 全球同步公測。官方日曆列 2027/01/04 為紅薔薇及「薔薇戰爭」登場日，2027/01/25 開啟「舊願與新雪」，兩日的確切開放時刻待公布。",
         "next_phases": [
           {
             "label": "上半・螻蟻的復仇",
             "characters": "灰姑娘",
             "pool_type": "recruitment",
             "start": "2026-12-14T11:00:00+08:00",
-            "end": null,
-            "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
-            "status": "隨全球公測開啟；收池時間待公布；暫用官方角色立繪",
-            "banner_image": "https://yt3.ggpht.com/4k5vv7cT9uRH3CR_5IkF6Mwubj6juY3oeHfRsgsqyRTA6-5Q0A2d3z2OWLdOLltAMoUX0KiUPMiR=s1920-c-fcrop64=1,00000000ffff8000-nd-v1",
-            "banner_image_source": "https://www.youtube.com/post/UgkxjoJOXunQIunS9d1HS-mJqIYQpmYaS4uS",
+            "end": "2027-01-04（官方公告 11:59:59 伺服器時間，台港澳服時刻待遊戲內確認）",
+            "source": "https://www.youtube.com/post/Ugkxnvr7pISwjUF-lhKlnGPb9v4XyMFm64iX",
+            "status": "當期官方海報。開池隨公測，收池時刻依台港澳遊戲內顯示。",
+            "banner_image": "https://yt3.ggpht.com/R1xxEvHso_gKloqxGdeDs17Wd6HbYSSWtJ1N-5AlLv8uzyLdEf8g70WmmN76IrexhRnFOh1_Aa8W=s0",
+            "banner_image_source": "https://www.youtube.com/post/Ugkxnvr7pISwjUF-lhKlnGPb9v4XyMFm64iX",
             "weapons": "石中流火之謎",
             "weapon_pools": [
               {
-                "pool": "限時獨白「她心、爐芯」",
+                "pool": "限時獨白「她心、爐心」",
                 "name": "石中流火之謎",
-                "start": null,
-                "end": null,
-                "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227"
+                "start": "2026-12-14T11:00:00+08:00",
+                "end": "2027-01-04（官方公告 11:59:59 伺服器時間，台港澳服時刻待遊戲內確認）",
+                "source": "https://www.youtube.com/post/Ugkx4yEqT6MqO0JhyHy2skKaLw9bTOK2_6_2",
+                "four_star": "辦公室之謎、假真心之謎、心跳率之謎",
+                "banner_image": "https://yt3.ggpht.com/A_-6w7XW2rXUs9q45EnSAPNxHfMpJyhy6vK-B5bHOovm84c63-CRfvXOfYuXAFBVd-z2cRVLy8OKtA=s0",
+                "banner_image_source": "https://www.youtube.com/post/Ugkx4yEqT6MqO0JhyHy2skKaLw9bTOK2_6_2"
               }
-            ]
+            ],
+            "end_note": "2027-01-04（官方公告 11:59:59 伺服器時間，台港澳服時刻待遊戲內確認）",
+            "server": "台港澳",
+            "four_star": "邊沁、爾閣、法索"
           },
           {
             "label": "下半・血色聖像枝頭的玫瑰",
             "characters": "紅薔薇",
             "pool_type": "recruitment",
-            "start": null,
+            "start": "2027-01-04（官方日曆，時刻待公布）",
             "end": null,
             "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
-            "status": "開收池時間待公布；暫用官方角色立繪",
+            "status": "官方日曆列 2027/01/04 登場，確切開收池時刻待公布。暫用同角色官方立繪。",
             "banner_image": "https://yt3.ggpht.com/98H_e_U-mzFmk9J5xDGPOBnPncea-MAmlS881XYmpuq4fjpaeLKU99rg1YEYhjuKVNTs083d6L1zbg=s1920-c-fcrop64=1,00000000ffff8000-nd-v1",
             "banner_image_source": "https://www.youtube.com/post/UgkxyLL0y4hTiwSEdxdn2zxDdyYfo7UZV9tP",
             "weapons": "血洗禮之謎",
@@ -1585,11 +1600,25 @@
               {
                 "pool": "限時獨白「薔薇戰爭」",
                 "name": "血洗禮之謎",
-                "start": null,
+                "start": "2027-01-04（官方日曆，時刻待公布）",
                 "end": null,
-                "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227"
+                "source": "https://www.youtube.com/post/UgkxeGHOGVHC5UMw7SCWcyXAJciedmVSFRj8"
               }
-            ]
+            ],
+            "server": "台港澳",
+            "timing_source": "https://www.youtube.com/post/UgkxeGHOGVHC5UMw7SCWcyXAJciedmVSFRj8"
+          },
+          {
+            "label": "限時外觀抽取「拾星入夜」",
+            "characters": "厄什栗・魔法一夜、夜馳（馬匹）",
+            "pool_type": "cosmetic",
+            "server": "台港澳",
+            "start": "2026-12-14T11:00:00+08:00",
+            "end": "2027-01-25T05:59:59+08:00",
+            "source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C",
+            "status": "限定角色外觀及馬匹抽取，使用「流光之鑰」。",
+            "banner_image": "https://yt3.ggpht.com/56XfPkGoTiVfN-mH7VmlOFSCikrQxKxDapIiseoMQwYr0KyX-kKiNKYC721kXdG8xIq3dXfjYBwAFts=s0",
+            "banner_image_source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C"
           }
         ],
         "preview_date": "2026-12-05 19:00",
@@ -1614,20 +1643,38 @@
             "pool_type": "recruitment",
             "start": "2026-12-14T11:00:00+08:00",
             "end": null,
-            "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
-            "status": "隨全球公測開啟；收池時間待公布；暫用官方角色立繪",
-            "banner_image": "https://yt3.ggpht.com/4k5vv7cT9uRH3CR_5IkF6Mwubj6juY3oeHfRsgsqyRTA6-5Q0A2d3z2OWLdOLltAMoUX0KiUPMiR=s1920-c-fcrop64=1,00000000ffff8000-nd-v1",
-            "banner_image_source": "https://www.youtube.com/post/UgkxjoJOXunQIunS9d1HS-mJqIYQpmYaS4uS",
+            "source": "https://www.youtube.com/post/Ugkxnvr7pISwjUF-lhKlnGPb9v4XyMFm64iX",
+            "status": "當期官方海報。開池隨公測，收池時刻依台港澳遊戲內顯示。",
+            "banner_image": "https://yt3.ggpht.com/R1xxEvHso_gKloqxGdeDs17Wd6HbYSSWtJ1N-5AlLv8uzyLdEf8g70WmmN76IrexhRnFOh1_Aa8W=s0",
+            "banner_image_source": "https://www.youtube.com/post/Ugkxnvr7pISwjUF-lhKlnGPb9v4XyMFm64iX",
             "weapons": "石中流火之謎",
             "weapon_pools": [
               {
-                "pool": "限時獨白「她心、爐芯」",
+                "pool": "限時獨白「她心、爐心」",
                 "name": "石中流火之謎",
-                "start": null,
-                "end": null,
-                "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227"
+                "start": "2026-12-14T11:00:00+08:00",
+                "end": "2027-01-04（官方公告 11:59:59 伺服器時間，台港澳服時刻待遊戲內確認）",
+                "source": "https://www.youtube.com/post/Ugkx4yEqT6MqO0JhyHy2skKaLw9bTOK2_6_2",
+                "four_star": "辦公室之謎、假真心之謎、心跳率之謎",
+                "banner_image": "https://yt3.ggpht.com/A_-6w7XW2rXUs9q45EnSAPNxHfMpJyhy6vK-B5bHOovm84c63-CRfvXOfYuXAFBVd-z2cRVLy8OKtA=s0",
+                "banner_image_source": "https://www.youtube.com/post/Ugkx4yEqT6MqO0JhyHy2skKaLw9bTOK2_6_2"
               }
-            ]
+            ],
+            "end_note": "2027-01-04（官方公告 11:59:59 伺服器時間，台港澳服時刻待遊戲內確認）",
+            "server": "台港澳",
+            "four_star": "邊沁、爾閣、法索"
+          },
+          {
+            "label": "限時外觀抽取「拾星入夜」",
+            "characters": "厄什栗・魔法一夜、夜馳（馬匹）",
+            "pool_type": "cosmetic",
+            "server": "台港澳",
+            "start": "2026-12-14T11:00:00+08:00",
+            "end": "2027-01-25T05:59:59+08:00",
+            "source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C",
+            "status": "限定角色外觀及馬匹抽取，使用「流光之鑰」。",
+            "banner_image": "https://yt3.ggpht.com/56XfPkGoTiVfN-mH7VmlOFSCikrQxKxDapIiseoMQwYr0KyX-kKiNKYC721kXdG8xIq3dXfjYBwAFts=s0",
+            "banner_image_source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C"
           }
         ]
       }
@@ -1804,18 +1851,18 @@
             "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000037.000144940.html"
           }
         ],
-        "next": "4.0「永明的燼焰」",
+        "next": "4.0「歸於暮鄉的舊痂」",
         "date": "2026-12-22",
-        "status": "4.0 前瞻已公布兩期限定喚取與《電馭叛客：邊緣行者》聯動復刻；維護、開服及各池確切時刻待公布。",
+        "status": "年度篇章「永明的燼焰」首章 2026/12/22 更新。聯動兩個角色池和對應武器池開至 2027/02/01 11:59。維護及開服時刻待公布。",
         "next_phases": [
           {
-            "label": "沉溺緋紅夜色",
+            "label": "沉溺猩紅夜色",
             "characters": "安娜",
             "pool_type": "recruitment",
             "start": "2026-12-22（版本更新後）",
             "end": null,
-            "weapons": "魘慾",
-            "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4240s",
+            "weapons": "魘欲",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
             "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
             "new_characters": [
               "安娜"
@@ -1824,39 +1871,39 @@
             "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000039.000144940.html"
           },
           {
-            "label": "4.0 上半復刻",
+            "label": "飛星自春天啟航",
             "characters": "愛彌斯",
             "pool_type": "recruitment",
             "start": "2026-12-22（版本更新後）",
             "end": null,
             "weapons": "永遠的啟明星",
-            "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4240s",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
             "status": "前瞻已確認；各池確切時刻待公告",
             "rerun_characters": [
               "愛彌斯"
             ]
           },
           {
-            "label": "4.0 上半復刻",
+            "label": "縱使星光於無窮遠",
             "characters": "莫寧",
             "pool_type": "recruitment",
             "start": "2026-12-22（版本更新後）",
             "end": null,
             "weapons": "宙算儀軌",
-            "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4240s",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
             "status": "前瞻已確認；各池確切時刻待公告",
             "rerun_characters": [
               "莫寧"
             ]
           },
           {
-            "label": "4.0 下半限定",
+            "label": "沙與淚的晨曲",
             "characters": "露希爾",
             "pool_type": "recruitment",
             "start": null,
             "end": null,
             "weapons": "喵嗚",
-            "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4280s",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
             "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
             "new_characters": [
               "露希爾"
@@ -1865,63 +1912,85 @@
             "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000039.000144940.html"
           },
           {
-            "label": "4.0 下半復刻",
+            "label": "仙風玉影水天清",
             "characters": "清宵",
             "pool_type": "recruitment",
             "start": null,
             "end": null,
             "weapons": "雲琅",
-            "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4280s",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
             "status": "前瞻已確認；各池確切時刻待公告",
             "rerun_characters": [
               "清宵"
             ]
           },
           {
-            "label": "4.0 下半復刻",
+            "label": "予明日以謊言",
             "characters": "達妮婭",
             "pool_type": "recruitment",
             "start": null,
             "end": null,
             "weapons": "贗作的矮星",
-            "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4280s",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
             "status": "前瞻已確認；各池確切時刻待公告",
             "rerun_characters": [
               "達妮婭"
             ]
           },
           {
-            "label": "4.0 聯動復刻",
+            "label": "夢行於月畔",
             "characters": "露西",
             "pool_type": "recruitment",
             "start": "2026-12-22（版本更新後）",
-            "end": "4.0 版本結束",
+            "end": "2027-02-01 11:59",
             "weapons": "蜃影",
-            "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4330s",
-            "status": "前瞻已確認；各池確切時刻待公告",
-            "end_note": "4.0 版本結束",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5884",
+            "status": "4.0 版本更新後開放，開池時刻待公布。官方公告本次喚取結束後不再返場。",
             "rerun_characters": [
               "露西"
+            ],
+            "server": "亞洲",
+            "four_star": "熾霞、莫特斐、燈燈",
+            "weapon_pools": [
+              {
+                "pool": "武器聯動喚取",
+                "name": "蜃影",
+                "start": "2026-12-22（版本更新後）",
+                "end": "2027-02-01 11:59",
+                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5884",
+                "four_star": "異響空靈、不歸孤軍、今州守望"
+              }
             ]
           },
           {
-            "label": "4.0 聯動復刻",
+            "label": "怒燼中重燃",
             "characters": "蕾貝卡",
             "pool_type": "recruitment",
             "start": "2026-12-22（版本更新後）",
-            "end": "4.0 版本結束",
+            "end": "2027-02-01 11:59",
             "weapons": "碎骨",
-            "source": "https://www.youtube.com/watch?v=G0xsBkBawdk&t=4330s",
-            "status": "前瞻已確認；各池確切時刻待公告",
-            "end_note": "4.0 版本結束",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5884",
+            "status": "4.0 版本更新後開放，開池時刻待公布。官方公告本次喚取結束後不再返場。",
             "rerun_characters": [
               "蕾貝卡"
+            ],
+            "server": "亞洲",
+            "four_star": "熾霞、莫特斐、燈燈",
+            "weapon_pools": [
+              {
+                "pool": "武器聯動喚取",
+                "name": "碎骨",
+                "start": "2026-12-22（版本更新後）",
+                "end": "2027-02-01 11:59",
+                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5884",
+                "four_star": "異響空靈、不歸孤軍、今州守望"
+              }
             ]
           }
         ],
         "preview_date": "2026-12-11 19:00",
         "preview_url": "https://www.youtube.com/watch?v=G0xsBkBawdk",
-        "next_version_source": "https://www.youtube.com/watch?v=itXbW61XLPM",
+        "next_version_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
         "preview_source": "https://www.youtube.com/watch?v=G0xsBkBawdk",
         "pending_pool_ends": []
       },
