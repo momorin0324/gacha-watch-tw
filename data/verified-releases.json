@@ -29,20 +29,38 @@
             "pool_type": "recruitment",
             "start": "2026-12-14T11:00:00+08:00",
             "end": null,
-            "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227",
-            "status": "隨全球公測開啟；收池時間待公布；暫用官方角色立繪",
-            "banner_image": "https://yt3.ggpht.com/4k5vv7cT9uRH3CR_5IkF6Mwubj6juY3oeHfRsgsqyRTA6-5Q0A2d3z2OWLdOLltAMoUX0KiUPMiR=s1920-c-fcrop64=1,00000000ffff8000-nd-v1",
-            "banner_image_source": "https://www.youtube.com/post/UgkxjoJOXunQIunS9d1HS-mJqIYQpmYaS4uS",
+            "source": "https://www.youtube.com/post/Ugkxnvr7pISwjUF-lhKlnGPb9v4XyMFm64iX",
+            "status": "當期官方海報。開池隨公測，收池時刻依台港澳遊戲內顯示。",
+            "banner_image": "https://yt3.ggpht.com/R1xxEvHso_gKloqxGdeDs17Wd6HbYSSWtJ1N-5AlLv8uzyLdEf8g70WmmN76IrexhRnFOh1_Aa8W=s0",
+            "banner_image_source": "https://www.youtube.com/post/Ugkxnvr7pISwjUF-lhKlnGPb9v4XyMFm64iX",
             "weapons": "石中流火之謎",
             "weapon_pools": [
               {
-                "pool": "限時獨白「她心、爐芯」",
+                "pool": "限時獨白「她心、爐心」",
                 "name": "石中流火之謎",
-                "start": null,
-                "end": null,
-                "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=227"
+                "start": "2026-12-14T11:00:00+08:00",
+                "end": "2027-01-04（官方公告 11:59:59 伺服器時間，台港澳服時刻待遊戲內確認）",
+                "source": "https://www.youtube.com/post/Ugkx4yEqT6MqO0JhyHy2skKaLw9bTOK2_6_2",
+                "four_star": "辦公室之謎、假真心之謎、心跳率之謎",
+                "banner_image": "https://yt3.ggpht.com/A_-6w7XW2rXUs9q45EnSAPNxHfMpJyhy6vK-B5bHOovm84c63-CRfvXOfYuXAFBVd-z2cRVLy8OKtA=s0",
+                "banner_image_source": "https://www.youtube.com/post/Ugkx4yEqT6MqO0JhyHy2skKaLw9bTOK2_6_2"
               }
-            ]
+            ],
+            "end_note": "2027-01-04（官方公告 11:59:59 伺服器時間，台港澳服時刻待遊戲內確認）",
+            "server": "台港澳",
+            "four_star": "邊沁、爾閣、法索"
+          },
+          {
+            "label": "限時外觀抽取「拾星入夜」",
+            "characters": "厄什栗・魔法一夜、夜馳（馬匹）",
+            "pool_type": "cosmetic",
+            "server": "台港澳",
+            "start": "2026-12-14T11:00:00+08:00",
+            "end": "2027-01-25T05:59:59+08:00",
+            "source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C",
+            "status": "限定角色外觀及馬匹抽取，使用「流光之鑰」。",
+            "banner_image": "https://yt3.ggpht.com/56XfPkGoTiVfN-mH7VmlOFSCikrQxKxDapIiseoMQwYr0KyX-kKiNKYC721kXdG8xIq3dXfjYBwAFts=s0",
+            "banner_image_source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C"
           }
         ]
       }
