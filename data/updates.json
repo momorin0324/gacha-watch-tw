@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T01:12:00.195824+00:00",
+  "updated_at": "2026-12-15T01:15:30.281889+00:00",
   "games": [
     {
       "id": "genshin",
@@ -1772,15 +1772,15 @@
             ]
           },
           {
-            "label": "公測第二期",
+            "label": "下半・朧月綺影",
             "characters": "源千代",
             "start": "2026-12-17（維護後）",
             "end": "待官方公布",
-            "source": "https://www.sina.cn/news/detail/5367427077768159.html",
-            "time_unverified": true,
+            "source": "https://azurpromilia.jimi-global.com/home/news/detail/920744010300133376",
+            "time_unverified": false,
             "banner_image": "assets/pool-art/promilia-minamoto-chiyo.webp",
-            "start_note": "2026-12-17（台港澳時刻待核）",
-            "end_note": "2027-01-05（台港澳時刻待核）",
+            "start_note": "2026-12-17（維護後）",
+            "end_note": "待官方公布",
             "server": "台港澳",
             "pool_type": "recruitment",
             "new_characters": [
@@ -1817,7 +1817,9 @@
         "next_version_open_source": null,
         "next_version_maintenance_end": null,
         "preview_source": null,
-        "pending_pool_ends": []
+        "pending_pool_ends": [
+          "源千代"
+        ]
       }
     },
     {
