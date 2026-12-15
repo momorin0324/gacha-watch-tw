@@ -8,7 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from publish_public_lifecycle import (ACTIVE_FROM, advance_public_schedule, local_time,
+from publish_public_lifecycle import (ACTIVE_FROM, advance_public_schedule, combine_phases, local_time,
                                       next_gate)
 
 
@@ -75,6 +75,16 @@ def view(doc, game):
 
 
 class PublicLifecycleTests(unittest.TestCase):
+    def test_preliminary_pool_cannot_restore_superseded_schedule(self):
+        verified = {"characters": "源千代", "label": "朧月綺影", "start": "2026-12-17（維護後）",
+                    "end": "待官方公布", "source": "https://example.com/official", "time_unverified": False}
+        preliminary = {"characters": "源千代", "label": "公測第二期", "start_note": "2026-12-17（待核）",
+                       "end_note": "2027-01-05（待核）", "source": "https://example.com/placeholder",
+                       "time_unverified": True, "banner_image": "https://example.com/portrait.webp"}
+        merged = combine_phases([verified], [preliminary])
+        self.assertEqual(merged, [{**verified, "banner_image": preliminary["banner_image"]}])
+        self.assertEqual(combine_phases(merged, [preliminary]), merged)
+
     def test_before_gate_archive_at_gate_and_repeat(self):
         doc, snapshot, seed, bunnies = examples()
         self.assertIs(advance_public_schedule(doc, snapshot, seed, moment("11:18:32")), doc)

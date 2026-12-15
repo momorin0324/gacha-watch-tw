@@ -106,6 +106,10 @@ def combine_phases(*groups):
                 result.append(new)
             else:
                 previous = result[pos]
+                if previous.get("time_unverified") is False and new.get("time_unverified") is True:
+                    # A verified regional announcement supersedes its earlier placeholder.
+                    for key in ("label", "start", "start_note", "end", "end_note", "source", "status", "time_unverified"):
+                        new.pop(key, None)
                 fields = {k: v for k, v in new.items() if v not in (None, "")}
                 for key in ("start", "end"):
                     if local_time(previous.get(key)) and not local_time(new.get(key)):
