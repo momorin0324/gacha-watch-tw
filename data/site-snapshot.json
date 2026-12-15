@@ -21,7 +21,7 @@
       ],
       "next": "7.3",
       "date": "2026-12-16",
-      "status": "7.3「她所眷愛的世界」官方確認 12/16 上線；安娜絲塔夏、達妮卡首期祈願於版本更新後開放。維護、開服及各池確切時刻待公布。前瞻展示新五星武器「銀晝」與「春潮」，武器祈願時段待公布。",
+      "status": "7.3「她所眷愛的世界」2026/12/16 06:00 開始維護，預計 5 小時（約 11:00 完成）。實際開服及開池時刻待維護結束。首期祈願於更新後至 2027/01/05 17:59。",
       "replace_phases": true,
       "special_banners": [
         {
@@ -105,38 +105,47 @@
           "label": "第一期 · 極夜初曉時",
           "characters": "安娜絲塔夏",
           "start": "2026-12-16（7.3 版本更新後）",
-          "end": null,
-          "source": "https://genshin.hoyoverse.com/ja/news/detail/167566",
-          "status": "官方前瞻確認首期新角色，祈願詳細起訖待公布",
+          "end": "2027-01-05T17:59:00+08:00",
+          "source": "https://www.hoyolab.com/article/47788145?lang=zh-tw",
+          "status": "官方首期祈願公告。版本更新後開放，確切開池時刻待公布。",
           "rerun_characters": [],
           "new_characters": [
             "安娜絲塔夏"
           ],
-          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-a510994cd3c913f5ab3f362266d61508-1920x1080.jpg",
-          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/e81e2bedebfbb1ff8f55ba13c2e0dec8_7982470749307470093.jpg",
+          "banner_image_source": "https://www.hoyolab.com/article/47788145?lang=zh-tw",
+          "server": "亞洲",
+          "four_star": "阿羅夏、萊依拉、砂糖"
         },
         {
           "label": "第一期 · 奉星執儀",
           "characters": "達妮卡",
           "start": "2026-12-16（7.3 版本更新後）",
-          "end": null,
-          "source": "https://genshin.hoyoverse.com/en/news/detail/167656",
-          "status": "官方確認 12/16 版本更新後開放；確切開收池時刻待公布。",
+          "end": "2027-01-05T17:59:00+08:00",
+          "source": "https://www.hoyolab.com/article/47788145?lang=zh-tw",
+          "status": "官方首期祈願公告。版本更新後開放，確切開池時刻待公布。",
           "rerun_characters": [],
           "new_characters": [
             "達妮卡"
           ],
-          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-24814253efa7550c8122ade8d335307f-1920x1080.jpg",
-          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/75a4da740e1e59b5c73e7ef89a8e81c8_7620389528800437779.jpg",
+          "banner_image_source": "https://www.hoyolab.com/article/47788145?lang=zh-tw",
+          "server": "亞洲",
+          "four_star": "阿羅夏、萊依拉、砂糖"
         },
         {
           "label": "第一期武器祈願 · 神鑄賦形",
           "characters": "銀晝、春潮",
           "pool_type": "equipment",
           "start": "2026-12-16（7.3 版本更新後）",
-          "end": null,
-          "source": "https://www.hoyolab.com/article/47722989",
-          "status": "限定五星弓「銀晝」與雙手劍「春潮」機率提升。確切開收池時刻待公布。"
+          "end": "2027-01-05T17:59:00+08:00",
+          "source": "https://www.hoyolab.com/article/47788145?lang=zh-tw",
+          "status": "官方首期祈願公告。版本更新後開放，確切開池時刻待公布。",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/b36f73e4a4a9ab2bf8b868a9ac602003_4307735231322672165.jpg",
+          "banner_image_source": "https://www.hoyolab.com/article/47788145?lang=zh-tw",
+          "server": "亞洲",
+          "weapons": "銀晝、春潮",
+          "four_star_weapons": "柔風遊弦（限定）、匣裡龍吟、雨裁、西風長槍、祭禮殘章"
         },
         {
           "label": "第二期復刻 · 熾天的默想曲",
@@ -166,7 +175,9 @@
           "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-d95e08eb0a9b92d6f303bd520562f186-1920x1080.jpg",
           "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
         }
-      ]
+      ],
+      "next_version_maintenance_start": "2026-12-16T06:00:00+08:00",
+      "next_version_maintenance_source": "https://www.hoyolab.com/article/47787792?lang=zh-tw"
     },
     "starrail": {
       "for_version": "4.7",
@@ -720,7 +731,7 @@
       ],
       "next": "1.6「緋願的終幕曲」",
       "date": "2026-12-23",
-      "status": "台港澳前瞻確認 2026/12/23 登場及兩期棋盤、弧盤日期，開服、維護及各池確切時刻待公告。",
+      "status": "台港澳 1.5 於 2026/12/15 14:00 線上更新，修正及最佳化 Exe 和「鋪滿全城」活動。1.6 仍排定 2026/12/23 登場，維護、開服及各池確切時刻待公告。",
       "special_banners": [
         {
           "label": "破曉前",
@@ -738,7 +749,7 @@
           "weapon_source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html"
         }
       ],
-      "status_source": "https://x.com/NTE_ZH/status/2127944899597398338",
+      "status_source": "https://www.youtube.com/post/UgkxYNwWEzj5y5i601Oxb8tk3FhYnbHnNmQU",
       "next_version_source": "https://www.youtube.com/watch?v=sxpUc6i8R0o",
       "preview_date": "2026-12-09 19:30",
       "preview_url": "https://www.youtube.com/watch?v=mrWwDQDJknA",
@@ -844,12 +855,34 @@
           ]
         },
         {
-          "label": "公測第二期",
+          "label": "下半・朧月綺影",
           "characters": "源千代",
-          "start": "2026-12-17（台港澳時刻待核）",
-          "end": "2027-01-05（台港澳時刻待核）",
-          "source": "https://www.sina.cn/news/detail/5367427077768159.html",
-          "time_unverified": true
+          "start": "2026-12-17（維護後）",
+          "end": "待官方公布",
+          "source": "https://azurpromilia.jimi-global.com/home/news/detail/920744010300133376",
+          "time_unverified": false,
+          "server": "台港澳",
+          "pool_type": "recruitment",
+          "start_note": "2026-12-17（維護後）",
+          "end_note": "待官方公布",
+          "new_characters": [
+            "源千代"
+          ],
+          "rerun_characters": [],
+          "four_star": "諾諾、卡塔露",
+          "weapons": "斬盡妖影",
+          "status": "12/17 06:00 停機維護，預計 11:00 完成。實際開收池時刻待公布。暫用源千代官方角色圖。",
+          "weapon_pools": [
+            {
+              "pool": "羈點觀測「一刃入鞘」",
+              "name": "斬盡妖影",
+              "origin": "朧月綺影",
+              "start": "2026-12-17（維護後）",
+              "end": "待官方公布",
+              "source": "https://azurpromilia.jimi-global.com/home/news/detail/920744010300133376",
+              "four_star": "庭有時雨（限定）、汁石就是力量、攀高的幼崽"
+            }
+          ]
         }
       ],
       "phase_art": {
@@ -892,12 +925,14 @@
               "source": "https://www.youtube.com/post/Ugkx4yEqT6MqO0JhyHy2skKaLw9bTOK2_6_2",
               "four_star": "辦公室之謎、假真心之謎、心跳率之謎",
               "banner_image": "https://yt3.ggpht.com/A_-6w7XW2rXUs9q45EnSAPNxHfMpJyhy6vK-B5bHOovm84c63-CRfvXOfYuXAFBVd-z2cRVLy8OKtA=s0",
-              "banner_image_source": "https://www.youtube.com/post/Ugkx4yEqT6MqO0JhyHy2skKaLw9bTOK2_6_2"
+              "banner_image_source": "https://www.youtube.com/post/Ugkx4yEqT6MqO0JhyHy2skKaLw9bTOK2_6_2",
+              "timing_source": "https://silverpalace.elementagames.com/en-us/newsDetail?id=292"
             }
           ],
           "end_note": "2027-01-04（官方公告 11:59:59 伺服器時間，台港澳服時刻待遊戲內確認）",
           "server": "台港澳",
-          "four_star": "邊沁、爾閣、法索"
+          "four_star": "邊沁、爾閣、法索",
+          "timing_source": "https://silverpalace.elementagames.com/en-us/newsDetail?id=256"
         },
         {
           "label": "下半・血色聖像枝頭的玫瑰",
@@ -932,11 +967,13 @@
           "source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C",
           "status": "限定角色外觀及馬匹抽取，使用「流光之鑰」。",
           "banner_image": "https://yt3.ggpht.com/56XfPkGoTiVfN-mH7VmlOFSCikrQxKxDapIiseoMQwYr0KyX-kKiNKYC721kXdG8xIq3dXfjYBwAFts=s0",
-          "banner_image_source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C"
+          "banner_image_source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C",
+          "timing_source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=303"
         }
       ],
       "ios_predownload_source": "https://apps.apple.com/tw/app/id6758292278",
-      "next_version_start": "2026-12-14T11:00:00+08:00"
+      "next_version_start": "2026-12-14T11:00:00+08:00",
+      "next_version_open_source": "https://www.youtube.com/post/Ugkx18x_UzigssaV-yWz9mFwi3HSj35hEyhb"
     },
     "bd2": {
       "for_version": "營運中",
