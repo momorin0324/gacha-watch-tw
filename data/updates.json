@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T01:15:30.281889+00:00",
+  "updated_at": "2026-12-16T01:04:55.411393+00:00",
   "games": [
     {
       "id": "genshin",
@@ -174,66 +174,12 @@
         "title": "「壞滅肇始之時」7.2版本更新說明"
       },
       "public_lifecycle": {
-        "current": "7.2",
-        "version_start": "2026-11-04",
+        "current": "7.3",
+        "version_start": null,
         "version_end": null,
-        "source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167370",
-        "source_status": "待逐筆核驗",
-        "phases": [],
-        "special_banners": [
-          {
-            "label": "下半復刻 · 華黍由儀",
-            "characters": "茲白",
-            "start": "2026-11-24 18:00",
-            "end": "2026-12-15 14:59",
-            "status": "官方第二期祈願公告",
-            "source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167370",
-            "four_star": "葉洛亞、愛諾、凝光",
-            "weapons": "朏魄含光、霜結的誓金枝",
-            "rerun_characters": [
-              "茲白"
-            ],
-            "banner_image": "assets/pool-art/gi-Zibai.webp"
-          },
-          {
-            "label": "下半復刻",
-            "characters": "莉奈婭",
-            "start": "2026-11-24 18:00",
-            "end": "2026-12-15 14:59",
-            "status": "官方第二期祈願公告",
-            "source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167370",
-            "four_star": "葉洛亞、愛諾、凝光",
-            "weapons": "朏魄含光、霜結的誓金枝",
-            "rerun_characters": [
-              "莉奈婭"
-            ],
-            "banner_image": "assets/pool-art/gi-Linnea.webp"
-          },
-          {
-            "label": "集錄祈願 · 炎天鑄名",
-            "characters": "瓦雷莎、恰斯卡、希諾寧、瑪拉妮、基尼奇",
-            "pool_type": "selection",
-            "start": "2026-11-24T18:00:00+08:00",
-            "end": "2026-12-15T14:59:00+08:00",
-            "weapons": "溢彩心念、星鷲赤羽、岩峰巡歌、衝浪時光、山王長牙",
-            "four_star": "伊法、伊安珊、歐洛倫、卡齊娜",
-            "rerun_characters": [
-              "瓦雷莎",
-              "恰斯卡",
-              "希諾寧",
-              "瑪拉妮",
-              "基尼奇"
-            ],
-            "status": "可從本期五星角色或武器中擇一定軌。",
-            "source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167370",
-            "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/25/432380171/dbc2fc13aa9787ffddd45ba02b7bd946_6663122919172752176.jpg",
-            "banner_image_source": "https://www.hoyolab.com/article/47558002?reply=1"
-          }
-        ],
-        "next": "7.3",
-        "date": "2026-12-16",
-        "status": "7.3「她所眷愛的世界」2026/12/16 06:00 開始維護，預計 5 小時（約 11:00 完成）。實際開服及開池時刻待維護結束。首期祈願於更新後至 2027/01/05 17:59。",
-        "next_phases": [
+        "source": "https://www.hoyolab.com/article/47807626?lang=zh-tw",
+        "source_status": "改版維護開始",
+        "phases": [
           {
             "label": "第一期 · 極夜初曉時",
             "characters": "安娜絲塔夏",
@@ -309,13 +255,33 @@
             "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
           }
         ],
-        "preview_date": "2026-12-04 20:00",
-        "preview_url": "https://www.youtube.com/watch?v=Zi0amxcAoqs",
-        "next_version_source": "https://www.youtube.com/watch?v=Jx8JfmwdHxE",
-        "next_version_maintenance_start": "2026-12-16T06:00:00+08:00",
-        "next_version_maintenance_source": "https://www.hoyolab.com/article/47787792?lang=zh-tw",
-        "preview_source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167569",
-        "pending_pool_ends": []
+        "special_banners": [],
+        "next": "待官方公布",
+        "date": null,
+        "status": "待官方公布",
+        "next_phases": [],
+        "preview_date": null,
+        "preview_url": null,
+        "next_version_source": null,
+        "next_version_maintenance_start": null,
+        "next_version_maintenance_end": null,
+        "next_version_maintenance_source": null,
+        "preview_source": null,
+        "next_version_start": null,
+        "next_version_end": null,
+        "next_version_confirmed_open_at": null,
+        "next_version_confirmed_open_date": null,
+        "next_version_open_source": null,
+        "version_handoff": {
+          "start": "2026-12-16T06:00:00+08:00",
+          "maintenance_end": "2026-12-16T11:00:00+08:00",
+          "source": "https://www.hoyolab.com/article/47787792?lang=zh-tw",
+          "status": "維護中，卡池預定維護後開放"
+        },
+        "pending_pool_ends": [
+          "尼可",
+          "法爾伽"
+        ]
       }
     },
     {
@@ -998,11 +964,15 @@
             "start": "2026-11-25T12:00:00+08:00",
             "end": "2026-12-16T11:59:00+08:00",
             "end_note": null,
-            "source": "https://endfield.gryphline.com/zh-tw/news/0740",
-            "banner_image": null,
+            "source": "https://endfield.gryphline.com/zh-tw/news/8992",
+            "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/b476a15ac2371934b0806d4a23bf466e.png",
             "rerun_characters": [
               "潔爾佩塔"
-            ]
+            ],
+            "server": "亞洲",
+            "time_unverified": false,
+            "status": "官方尋訪公告確認亞洲服於 12/16 11:59 收池。",
+            "weapons": "使命必達"
           },
           {
             "label": "緋紅瑰寶",
@@ -1010,11 +980,29 @@
             "start": "2026-12-16T12:00:00+08:00",
             "end": null,
             "end_note": "版本更新維護前",
-            "source": "https://endfield.gryphline.com/zh-tw/news/0740",
-            "banner_image": null,
+            "source": "https://endfield.gryphline.com/zh-tw/news/0733",
+            "banner_image": "https://web-static.hg-cdn.com/upload/image/20261214/41cc317bcfb047149ef1a8aaf050c2e8.png",
             "rerun_characters": [
               "洛西"
-            ]
+            ],
+            "server": "亞洲",
+            "time_unverified": false,
+            "status": "亞洲服 12/16 12:00 開放，至版本更新維護前。",
+            "weapons": "狼之緋",
+            "weapon_pools": [
+              {
+                "pool": "「赤獠申領」重構申領 #1",
+                "name": "狼之緋",
+                "origin": "緋紅瑰寶",
+                "start": "2026-12-16T12:00:00+08:00",
+                "end": null,
+                "end_note": "版本更新維護前",
+                "source": "https://endfield.gryphline.com/zh-tw/news/0733",
+                "banner_image": "https://web-static.hg-cdn.com/upload/image/20261214/aa659a4a49e30ad11df1074346c5f069.png",
+                "banner_image_source": "https://endfield.gryphline.com/zh-tw/news/0733"
+              }
+            ],
+            "banner_image_source": "https://endfield.gryphline.com/zh-tw/news/0733"
           }
         ]
       },
@@ -1041,14 +1029,15 @@
             "characters": "潔爾佩塔",
             "start": "2026-11-25T12:00:00+08:00",
             "end": "2026-12-16T11:59:00+08:00",
-            "status": "沿用先前資料，待核對正式卡池公告",
-            "time_unverified": true,
+            "status": "官方尋訪公告確認亞洲服於 12/16 11:59 收池。",
+            "time_unverified": false,
             "source": "https://endfield.gryphline.com/zh-tw/news/8992",
             "rerun_characters": [
               "潔爾佩塔"
             ],
             "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/b476a15ac2371934b0806d4a23bf466e.png",
-            "weapons": "使命必達"
+            "weapons": "使命必達",
+            "server": "亞洲"
           },
           {
             "label": "緋紅瑰寶",
@@ -1056,12 +1045,29 @@
             "start": "2026-12-16T12:00:00+08:00",
             "end": "版本更新維護前",
             "end_note": "版本更新維護前",
-            "source": "https://endfield.gryphline.com/zh-tw/news/0740",
-            "banner_image": "https://static.icy-veins.com/images/arknights-endfield/operators/rossi-splash.jpg",
+            "source": "https://endfield.gryphline.com/zh-tw/news/0733",
+            "banner_image": "https://web-static.hg-cdn.com/upload/image/20261214/41cc317bcfb047149ef1a8aaf050c2e8.png",
             "rerun_characters": [
               "洛西"
             ],
-            "weapons": "狼之緋"
+            "weapons": "狼之緋",
+            "server": "亞洲",
+            "time_unverified": false,
+            "status": "亞洲服 12/16 12:00 開放，至版本更新維護前。",
+            "weapon_pools": [
+              {
+                "pool": "「赤獠申領」重構申領 #1",
+                "name": "狼之緋",
+                "origin": "緋紅瑰寶",
+                "start": "2026-12-16T12:00:00+08:00",
+                "end": null,
+                "end_note": "版本更新維護前",
+                "source": "https://endfield.gryphline.com/zh-tw/news/0733",
+                "banner_image": "https://web-static.hg-cdn.com/upload/image/20261214/aa659a4a49e30ad11df1074346c5f069.png",
+                "banner_image_source": "https://endfield.gryphline.com/zh-tw/news/0733"
+              }
+            ],
+            "banner_image_source": "https://endfield.gryphline.com/zh-tw/news/0733"
           }
         ],
         "special_banners": [],
@@ -2514,6 +2520,54 @@
           "is_rerun_banner": true,
           "banner_image_label": "眾水的頌詩 · 芙寧娜",
           "banner_image": "assets/pool-art/gi-Furina.webp"
+        },
+        {
+          "label": "下半復刻 · 華黍由儀",
+          "characters": "茲白",
+          "start": "2026-11-24 18:00",
+          "end": "2026-12-15T14:59:59+08:00",
+          "status": "官方第二期祈願公告",
+          "source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167370",
+          "four_star": "葉洛亞、愛諾、凝光",
+          "weapons": "朏魄含光、霜結的誓金枝",
+          "rerun_characters": [
+            "茲白"
+          ],
+          "banner_image": "assets/pool-art/gi-Zibai.webp"
+        },
+        {
+          "label": "下半復刻",
+          "characters": "莉奈婭",
+          "start": "2026-11-24 18:00",
+          "end": "2026-12-15T14:59:59+08:00",
+          "status": "官方第二期祈願公告",
+          "source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167370",
+          "four_star": "葉洛亞、愛諾、凝光",
+          "weapons": "朏魄含光、霜結的誓金枝",
+          "rerun_characters": [
+            "莉奈婭"
+          ],
+          "banner_image": "assets/pool-art/gi-Linnea.webp"
+        },
+        {
+          "label": "集錄祈願 · 炎天鑄名",
+          "characters": "瓦雷莎、恰斯卡、希諾寧、瑪拉妮、基尼奇",
+          "pool_type": "selection",
+          "start": "2026-11-24T18:00:00+08:00",
+          "end": "2026-12-15T14:59:00+08:00",
+          "weapons": "溢彩心念、星鷲赤羽、岩峰巡歌、衝浪時光、山王長牙",
+          "four_star": "伊法、伊安珊、歐洛倫、卡齊娜",
+          "rerun_characters": [
+            "瓦雷莎",
+            "恰斯卡",
+            "希諾寧",
+            "瑪拉妮",
+            "基尼奇"
+          ],
+          "status": "可從本期五星角色或武器中擇一定軌。",
+          "source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167370",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/25/432380171/dbc2fc13aa9787ffddd45ba02b7bd946_6663122919172752176.jpg",
+          "banner_image_source": "https://www.hoyolab.com/article/47558002?reply=1"
         }
       ],
       "partial_lifecycle": true
