@@ -96,6 +96,63 @@
         "url": "https://www.youtube.com/watch?v=AaW6XK_tETg",
         "source": "https://www.youtube.com/watch?v=AaW6XK_tETg"
       }
+    },
+    "endfield": {
+      "current_version": {
+        "version": "1.7",
+        "start": "2026-11-25T12:00:00+08:00",
+        "end": null,
+        "source": "https://endfield.gryphline.com/zh-tw/news/0740",
+        "verified": true,
+        "phases": [
+          {
+            "label": "緋紅瑰寶",
+            "characters": "洛西",
+            "start": "2026-12-16T12:00:00+08:00",
+            "end": null,
+            "end_note": "版本更新維護前",
+            "source": "https://endfield.gryphline.com/zh-tw/news/0733",
+            "banner_image": "https://web-static.hg-cdn.com/upload/image/20261214/41cc317bcfb047149ef1a8aaf050c2e8.png",
+            "rerun_characters": [
+              "洛西"
+            ],
+            "server": "亞洲",
+            "time_unverified": false,
+            "status": "亞洲服 12/16 12:00 開放，至版本更新維護前。",
+            "weapons": "狼之緋",
+            "weapon_pools": [
+              {
+                "pool": "「赤獠申領」重構申領 #1",
+                "name": "狼之緋",
+                "origin": "緋紅瑰寶",
+                "start": "2026-12-16T12:00:00+08:00",
+                "end": null,
+                "end_note": "版本更新維護前",
+                "source": "https://endfield.gryphline.com/zh-tw/news/0733",
+                "banner_image": "https://web-static.hg-cdn.com/upload/image/20261214/aa659a4a49e30ad11df1074346c5f069.png",
+                "banner_image_source": "https://endfield.gryphline.com/zh-tw/news/0733"
+              }
+            ],
+            "banner_image_source": "https://endfield.gryphline.com/zh-tw/news/0733"
+          },
+          {
+            "label": "致每一個飄遊之願",
+            "characters": "潔爾佩塔",
+            "start": "2026-11-25T12:00:00+08:00",
+            "end": "2026-12-16T11:59:00+08:00",
+            "end_note": null,
+            "source": "https://endfield.gryphline.com/zh-tw/news/8992",
+            "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/b476a15ac2371934b0806d4a23bf466e.png",
+            "rerun_characters": [
+              "潔爾佩塔"
+            ],
+            "server": "亞洲",
+            "time_unverified": false,
+            "status": "官方尋訪公告確認亞洲服於 12/16 11:59 收池。",
+            "weapons": "使命必達"
+          }
+        ]
+      }
     }
   }
 }

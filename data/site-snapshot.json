@@ -96,7 +96,7 @@
           "banner_image": "assets/pool-art/gi-Mitya.webp"
         }
       },
-      "next_version_source": "https://www.youtube.com/watch?v=Jx8JfmwdHxE",
+      "next_version_source": "https://www.hoyolab.com/article/47807626?lang=zh-tw",
       "preview_date": "2026-12-04 20:00",
       "preview_url": "https://www.youtube.com/watch?v=Zi0amxcAoqs",
       "preview_source": "https://genshin.hoyoverse.com/zh-tw/news/detail/167569",
@@ -177,7 +177,8 @@
         }
       ],
       "next_version_maintenance_start": "2026-12-16T06:00:00+08:00",
-      "next_version_maintenance_source": "https://www.hoyolab.com/article/47787792?lang=zh-tw"
+      "next_version_maintenance_source": "https://www.hoyolab.com/article/47787792?lang=zh-tw",
+      "next_version_maintenance_end": "2026-12-16T11:00:00+08:00"
     },
     "starrail": {
       "for_version": "4.7",
@@ -671,8 +672,10 @@
           "source": "https://endfield.gryphline.com/zh-tw/news/8992"
         },
         "洛西": {
-          "banner_image": "https://static.icy-veins.com/images/arknights-endfield/operators/rossi-splash.jpg",
-          "weapons": "狼之緋"
+          "banner_image": "https://web-static.hg-cdn.com/upload/image/20261214/41cc317bcfb047149ef1a8aaf050c2e8.png",
+          "weapons": "狼之緋",
+          "banner_image_source": "https://endfield.gryphline.com/zh-tw/news/0733",
+          "source": "https://endfield.gryphline.com/zh-tw/news/0733"
         }
       },
       "preview_source": "https://www.youtube.com/watch?v=sqgWEQRBZZo"
