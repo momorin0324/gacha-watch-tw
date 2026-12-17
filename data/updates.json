@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T01:57:38.549254+00:00",
+  "updated_at": "2026-12-17T01:08:21.386471+00:00",
   "games": [
     {
       "id": "genshin",
@@ -276,7 +276,7 @@
           "start": "2026-12-16T06:00:00+08:00",
           "maintenance_end": "2026-12-16T11:00:00+08:00",
           "source": "https://www.hoyolab.com/article/47787792?lang=zh-tw",
-          "status": "維護中，卡池預定維護後開放"
+          "status": "預定維護時段已過，實際開服待官方確認"
         },
         "pending_pool_ends": [
           "尼可",
@@ -1025,21 +1025,6 @@
             "weapons": "甜美交易（武庫申領）"
           },
           {
-            "label": "致每一個飄遊之願",
-            "characters": "潔爾佩塔",
-            "start": "2026-11-25T12:00:00+08:00",
-            "end": "2026-12-16T11:59:00+08:00",
-            "status": "官方尋訪公告確認亞洲服於 12/16 11:59 收池。",
-            "time_unverified": false,
-            "source": "https://endfield.gryphline.com/zh-tw/news/8992",
-            "rerun_characters": [
-              "潔爾佩塔"
-            ],
-            "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/b476a15ac2371934b0806d4a23bf466e.png",
-            "weapons": "使命必達",
-            "server": "亞洲"
-          },
-          {
             "label": "緋紅瑰寶",
             "characters": "洛西",
             "start": "2026-12-16T12:00:00+08:00",
@@ -1118,32 +1103,6 @@
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
           },
           {
-            "label": "新服裝",
-            "characters": "奇蹟聖誕馬莫尼勒",
-            "start": "2026-12-03（維護後）",
-            "end": "2026-12-17（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
-            "rerun_characters": [],
-            "status": "使用週年專頁同服裝官方立繪",
-            "weapons": "闇影之鋒",
-            "banner_image": "https://yt3.ggpht.com/2LrLD20ClGQJcsWtMqLDAa0LhHIb6-Fwy7FqZw53-wqZsAu46yRL-MMK_OenYrykYwDUg9agB3rxxOI=s1200-c-fcrop64=1,00000000ffffffff-nd-v1",
-            "banner_image_source": "https://www.youtube.com/post/UgkxVXH721wKEHIG_6_ZFJHAO5JvG7gyOVoO"
-          },
-          {
-            "label": "復刻服裝",
-            "characters": "找回的命運神聖悠絲緹亞",
-            "start": "2026-12-03（維護後）",
-            "end": "2026-12-17（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
-            "rerun_characters": [
-              "找回的命運神聖悠絲緹亞"
-            ],
-            "status": "暫用當期公告同服裝官方立繪，招募橫幅待補",
-            "name_source": "https://browndust2-db.souseha.com/tw/game-news",
-            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A4R5D3M5W34G0H6RAVDX/11.png",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
-          },
-          {
             "label": "復刻服裝",
             "characters": "羅賓漢傑尼斯",
             "start": "2026-12-03（維護後）",
@@ -1206,65 +1165,55 @@
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
           },
           {
-            "label": "限定復刻服裝",
-            "characters": "化裝舞會兔女郎西利亞",
-            "start": "2026-12-10 08:00",
-            "end": "2026-12-17（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
-            "rerun_characters": [
-              "化裝舞會兔女郎西利亞"
-            ],
-            "status": "暫用同一服裝的官方立繪，當期招募海報待公布。",
-            "weapons": "泰拉遮瑕膏",
-            "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-            "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Celia?costume=3",
-            "banner_image": "https://www.browndust2.com/uploads/_ddce666369.png",
-            "banner_image_source": "https://www.browndust2.com/en-us/news/view?id=01KS1AVRTG2HF1KCGSSY7FRW0P"
-          },
-          {
             "label": "新服裝",
             "characters": "聖誕主宰斐傑",
             "start": "2026-12-17（維護後）",
             "end": "2027-01-14（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "rerun_characters": [],
-            "status": "使用週年專頁同服裝官方立繪",
+            "status": "12/17 預定 07:50–11:20 維護，服裝與專用裝備於維護後開放；保留同服裝立繪，當期招募橫幅待補。",
             "weapons": "深紅君主",
             "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/santavalze/card.png",
             "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/",
-            "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Valze"
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q275TBW2ZN5V2NXKN1A/6.png"
           },
           {
             "label": "復刻服裝",
             "characters": "奇蹟紫羅蘭帕萊特",
             "start": "2026-12-17（維護後）",
             "end": "2027-01-14（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "rerun_characters": [
               "奇蹟紫羅蘭帕萊特"
             ],
-            "status": "暫用同服裝的官方立繪，當期復刻招募海報待公布。",
+            "status": "12/17 預定 07:50–11:20 維護，服裝與專用裝備於維護後開放；保留同服裝立繪，當期招募橫幅待補。",
             "weapons": "德里尼歐",
             "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-            "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Palette?costume=2",
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "banner_image": "https://www.browndust2.com/uploads/3_0782c061dc.png",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01KS1AVSH00NQFC8MVMHBSBVH6"
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01KS1AVSH00NQFC8MVMHBSBVH6",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32QC9HQ4Y8VHRJEHFSTPM/8.png"
           },
           {
             "label": "限定復刻服裝",
             "characters": "名人兔女郎羅安",
             "start": "2026-12-17（維護後）",
             "end": "2026-12-24 07:59",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "rerun_characters": [
               "名人兔女郎羅安"
             ],
-            "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
+            "status": "12/17 預定 07:50–11:20 維護，服裝與專用裝備於維護後開放；保留同服裝立繪，當期招募橫幅待補。",
             "weapons": "失落魔法",
             "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-            "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Loen?costume=3",
-            "banner_image": "https://image-bd2db.souseha.com/characters-large/Loen_3_large.webp",
-            "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q065J3MDV0D22KF956G/9.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q0ZKHTBBZDTHKS8SQV7/10.png"
           },
           {
             "label": "復刻服裝",
@@ -1424,18 +1373,6 @@
             "pool_type": "step_up"
           },
           {
-            "label": "Step Up 抽抽樂",
-            "characters": "奇蹟聖誕馬莫尼勒",
-            "start": "2026-12-03（維護後）",
-            "end": "2026-12-17（維護前）",
-            "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
-            "rerun_characters": [],
-            "status": "階段購買獨立抽取；暫用同服裝官方立繪",
-            "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/mamonir/card.png",
-            "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/",
-            "pool_type": "step_up"
-          },
-          {
             "label": "1PICK篩選服裝抽抽樂",
             "characters": "自選 1 種五星服裝",
             "start": "2026-12-03（維護結束後）",
@@ -1488,24 +1425,7 @@
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8BK1RMWK1CQWKVJ7EWXBDQX"
           }
         ],
-        "special_banners": [
-          {
-            "label": "當期招募（跨期）復刻",
-            "characters": "苦甜兔女郎達麗安、酷魅兔女郎艾尼爾",
-            "start": "2026-11-19 11:00",
-            "end": "2026-12-17 維護前",
-            "status": "既有跨期招募",
-            "source": "https://bannerhistory.app/tw/bd2-pickup-history",
-            "rerun_characters": [
-              "苦甜兔女郎達麗安",
-              "酷魅兔女郎艾尼爾"
-            ],
-            "is_rerun_banner": true,
-            "origin_version": "Cheer On! 加油！",
-            "origin_version_start": "2026-11-19（當期活動開始）",
-            "origin_version_source": "https://bannerhistory.app/tw/bd2-pickup-history"
-          }
-        ],
+        "special_banners": [],
         "next": "待官方公布",
         "date": null,
         "status": "待官方公布",
@@ -1530,13 +1450,10 @@
         },
         "pending_pool_ends": [
           "純白聖誕神聖悠絲緹亞",
-          "奇蹟聖誕馬莫尼勒",
-          "找回的命運神聖悠絲緹亞",
           "羅賓漢傑尼斯",
           "引退的傳奇奧利維爾",
           "印鑑掠奪者盧班希亞",
           "回歸偶像尤里",
-          "化裝舞會兔女郎西利亞",
           "聖誕主宰斐傑",
           "奇蹟紫羅蘭帕萊特",
           "青雲道士奧爾施塔因",
@@ -1546,13 +1463,11 @@
           "B 級偶像海倫娜",
           "新進員工內布利斯",
           "純白聖誕神聖悠絲緹亞",
-          "奇蹟聖誕馬莫尼勒",
           "自選 1 種五星服裝",
           "自選裝備",
           "保證 1 種五星服裝",
           "可重抽的 10 連服裝抽取",
-          "從自選 12 種服裝中取得 3 種",
-          "苦甜兔女郎達麗安、酷魅兔女郎艾尼爾"
+          "從自選 12 種服裝中取得 3 種"
         ]
       }
     },
@@ -1752,32 +1667,6 @@
         "source_status": "官方版本時程",
         "phases": [
           {
-            "label": "桃箋為契",
-            "characters": "塗山小玉",
-            "start": "2026-11-26T10:00:00+08:00",
-            "end": "2026-12-17T03:59:00+08:00",
-            "source": "https://apps.apple.com/mo/app/%E8%97%8D%E8%89%B2%E6%98%9F%E5%8E%9F-%E6%97%85%E8%AC%A0/id6789139052?platform=ipad",
-            "weapons": "花之舞（限定五星靈子）",
-            "weapon_source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/",
-            "weapon_banner_image": "https://l1-prod-plat-server-rgn1.jimi-global.com/websiteManagementRgn1/img/notice/6160c56a3a5a82f0bf48de283f730a83-1795254469571-0.png",
-            "weapon_banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/",
-            "status": "同期羈點觀測「緋影入懷」獨立開放，2026-11-26 開服後至 2026-12-17 03:59",
-            "banner_image": "assets/pool-art/discovered/promilia-39cda128624cbb7fda86.webp",
-            "weapon_pools": [
-              {
-                "pool": "羈點觀測「緋影入懷」",
-                "name": "花之舞（限定五星靈子）",
-                "origin": "桃箋為契",
-                "start": "2026-11-26T10:00:00+08:00",
-                "end": "2026-12-17T03:59:00+08:00",
-                "source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/",
-                "four_star": "摺紙寄情（限定）、未來之星、一點都不痛",
-                "banner_image": "https://l1-prod-plat-server-rgn1.jimi-global.com/websiteManagementRgn1/img/notice/6160c56a3a5a82f0bf48de283f730a83-1795254469571-0.png",
-                "banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/"
-              }
-            ]
-          },
-          {
             "label": "下半・朧月綺影",
             "characters": "源千代",
             "start": "2026-12-17（維護後）",
@@ -1917,7 +1806,7 @@
         ],
         "next": "4.0「歸於暮鄉的舊痂」",
         "date": "2026-12-22",
-        "status": "年度篇章「永明的燼焰」首章 2026/12/22 更新。聯動兩個角色池和對應武器池開至 2027/02/01 11:59。維護及開服時刻待公布。",
+        "status": "年度篇章「永明的燼焰」首章 2026/12/22 更新，預定 04:00–11:00 維護，實際開服待公告。聯動兩個角色池和對應武器池開至 2027/02/01 11:59。",
         "next_phases": [
           {
             "label": "沉溺猩紅夜色",
@@ -2059,6 +1948,9 @@
         "preview_date": "2026-12-11 19:00",
         "preview_url": "https://www.youtube.com/watch?v=G0xsBkBawdk",
         "next_version_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
+        "next_version_maintenance_start": "2026-12-22T04:00:00+08:00",
+        "next_version_maintenance_end": "2026-12-22T11:00:00+08:00",
+        "next_version_maintenance_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5915",
         "preview_source": "https://www.youtube.com/watch?v=G0xsBkBawdk",
         "pending_pool_ends": []
       },
@@ -2700,6 +2592,24 @@
           ],
           "is_rerun_banner": true,
           "banner_image": "assets/pool-art/bd2-loen-last-hope.webp"
+        },
+        {
+          "label": "當期招募（跨期）復刻",
+          "characters": "苦甜兔女郎達麗安、酷魅兔女郎艾尼爾",
+          "start": "2026-11-19 11:00",
+          "end": "2026-12-17T07:50:00+08:00",
+          "status": "既有跨期招募",
+          "source": "https://bannerhistory.app/tw/bd2-pickup-history",
+          "rerun_characters": [
+            "苦甜兔女郎達麗安",
+            "酷魅兔女郎艾尼爾"
+          ],
+          "is_rerun_banner": true,
+          "origin_version": "Cheer On! 加油！",
+          "origin_version_start": "2026-11-19（當期活動開始）",
+          "origin_version_source": "https://bannerhistory.app/tw/bd2-pickup-history",
+          "end_note": "原公告為 2026/12/17 維護前，維護自 07:50 開始。",
+          "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT"
         }
       ],
       "partial_lifecycle": true
@@ -2754,6 +2664,68 @@
           "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
           "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A4X0H12HA7YRWG24KT0Y/20.png",
           "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
+        },
+        {
+          "label": "新服裝",
+          "characters": "奇蹟聖誕馬莫尼勒",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-17T07:50:00+08:00",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [],
+          "status": "使用週年專頁同服裝官方立繪",
+          "weapons": "闇影之鋒",
+          "banner_image": "https://yt3.ggpht.com/2LrLD20ClGQJcsWtMqLDAa0LhHIb6-Fwy7FqZw53-wqZsAu46yRL-MMK_OenYrykYwDUg9agB3rxxOI=s1200-c-fcrop64=1,00000000ffffffff-nd-v1",
+          "banner_image_source": "https://www.youtube.com/post/UgkxVXH721wKEHIG_6_ZFJHAO5JvG7gyOVoO",
+          "end_note": "原公告為 2026/12/17 維護前，維護自 07:50 開始。",
+          "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT"
+        },
+        {
+          "label": "復刻服裝",
+          "characters": "找回的命運神聖悠絲緹亞",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-17T07:50:00+08:00",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "找回的命運神聖悠絲緹亞"
+          ],
+          "status": "暫用當期公告同服裝官方立繪，招募橫幅待補",
+          "name_source": "https://browndust2-db.souseha.com/tw/game-news",
+          "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A4R5D3M5W34G0H6RAVDX/11.png",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+          "end_note": "原公告為 2026/12/17 維護前，維護自 07:50 開始。",
+          "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT"
+        },
+        {
+          "label": "限定復刻服裝",
+          "characters": "化裝舞會兔女郎西利亞",
+          "start": "2026-12-10 08:00",
+          "end": "2026-12-17T07:50:00+08:00",
+          "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+          "rerun_characters": [
+            "化裝舞會兔女郎西利亞"
+          ],
+          "status": "暫用同一服裝的官方立繪，當期招募海報待公布。",
+          "weapons": "泰拉遮瑕膏",
+          "name_source": "https://browndust2-db.souseha.com/tw/costumes",
+          "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Celia?costume=3",
+          "banner_image": "https://www.browndust2.com/uploads/_ddce666369.png",
+          "banner_image_source": "https://www.browndust2.com/en-us/news/view?id=01KS1AVRTG2HF1KCGSSY7FRW0P",
+          "end_note": "原公告為 2026/12/17 維護前，維護自 07:50 開始。",
+          "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT"
+        },
+        {
+          "label": "Step Up 抽抽樂",
+          "characters": "奇蹟聖誕馬莫尼勒",
+          "start": "2026-12-03（維護後）",
+          "end": "2026-12-17T07:50:00+08:00",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
+          "rerun_characters": [],
+          "status": "階段購買獨立抽取；暫用同服裝官方立繪",
+          "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/mamonir/card.png",
+          "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/",
+          "pool_type": "step_up",
+          "end_note": "原公告為 2026/12/17 維護前，維護自 07:50 開始。",
+          "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT"
         }
       ],
       "partial_lifecycle": true
@@ -2801,6 +2773,67 @@
           "end": "2026-12-09T18:59:00+08:00",
           "source": "https://steamcommunity.com/app/3308670/allnews/?l=tchinese",
           "status": "11/19 更新公告 · 標準人形 UP：克羅麗科、納美西絲"
+        }
+      ],
+      "partial_lifecycle": true
+    },
+    {
+      "game": "endfield",
+      "version": "1.7",
+      "date": "2026-11-25",
+      "start_display": "2026-11-25T12:00:00+08:00",
+      "source": "https://endfield.gryphline.com/zh-tw/news/8992",
+      "phases": [
+        {
+          "label": "致每一個飄遊之願",
+          "characters": "潔爾佩塔",
+          "start": "2026-11-25T12:00:00+08:00",
+          "end": "2026-12-16T11:59:00+08:00",
+          "status": "官方尋訪公告確認亞洲服於 12/16 11:59 收池。",
+          "time_unverified": false,
+          "source": "https://endfield.gryphline.com/zh-tw/news/8992",
+          "rerun_characters": [
+            "潔爾佩塔"
+          ],
+          "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/b476a15ac2371934b0806d4a23bf466e.png",
+          "weapons": "使命必達",
+          "server": "亞洲"
+        }
+      ],
+      "partial_lifecycle": true
+    },
+    {
+      "game": "promilia",
+      "version": "1.0 公測",
+      "date": "2026-11-26",
+      "start_display": "2026-11-26T10:00:00+08:00",
+      "source": "https://apps.apple.com/mo/app/%E8%97%8D%E8%89%B2%E6%98%9F%E5%8E%9F-%E6%97%85%E8%AC%A0/id6789139052?platform=ipad",
+      "phases": [
+        {
+          "label": "桃箋為契",
+          "characters": "塗山小玉",
+          "start": "2026-11-26T10:00:00+08:00",
+          "end": "2026-12-17T03:59:00+08:00",
+          "source": "https://apps.apple.com/mo/app/%E8%97%8D%E8%89%B2%E6%98%9F%E5%8E%9F-%E6%97%85%E8%AC%A0/id6789139052?platform=ipad",
+          "weapons": "花之舞（限定五星靈子）",
+          "weapon_source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/",
+          "weapon_banner_image": "https://l1-prod-plat-server-rgn1.jimi-global.com/websiteManagementRgn1/img/notice/6160c56a3a5a82f0bf48de283f730a83-1795254469571-0.png",
+          "weapon_banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/",
+          "status": "同期羈點觀測「緋影入懷」獨立開放，2026-11-26 開服後至 2026-12-17 03:59",
+          "banner_image": "assets/pool-art/discovered/promilia-39cda128624cbb7fda86.webp",
+          "weapon_pools": [
+            {
+              "pool": "羈點觀測「緋影入懷」",
+              "name": "花之舞（限定五星靈子）",
+              "origin": "桃箋為契",
+              "start": "2026-11-26T10:00:00+08:00",
+              "end": "2026-12-17T03:59:00+08:00",
+              "source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/",
+              "four_star": "摺紙寄情（限定）、未來之星、一點都不痛",
+              "banner_image": "https://l1-prod-plat-server-rgn1.jimi-global.com/websiteManagementRgn1/img/notice/6160c56a3a5a82f0bf48de283f730a83-1795254469571-0.png",
+              "banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/"
+            }
+          ]
         }
       ],
       "partial_lifecycle": true
