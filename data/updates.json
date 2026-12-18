@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T01:48:00.547624+00:00",
+  "updated_at": "2026-12-18T01:05:36.900065+00:00",
   "games": [
     {
       "id": "genshin",
@@ -1171,13 +1171,14 @@
             "end": "2027-01-14（維護前）",
             "source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "rerun_characters": [],
-            "status": "12/17 預定 07:50–11:20 維護，服裝與專用裝備於維護後開放；保留同服裝立繪，當期招募橫幅待補。",
+            "status": "2026/12/17 官方確認可登入，卡池依原公告於維護後開放。",
             "weapons": "深紅君主",
-            "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/santavalze/card.png",
-            "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/",
+            "banner_image": "https://yt3.ggpht.com/0PSDlkNyb6-1ksAkm2gvWeMirvYQd9EiICNcRAfuDfXB0qByAblWSE6vCyTuoPpPvk5xav8mSMZv3Q=s1920",
+            "banner_image_source": "https://www.youtube.com/post/UgkxflCQMHXEBmFDzZHvasVrGeWpTw1yOd1n",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q275TBW2ZN5V2NXKN1A/6.png"
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q275TBW2ZN5V2NXKN1A/6.png",
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA0YB71BSCVH9MBCCTD8SYCA"
           },
           {
             "label": "復刻服裝",
@@ -1188,14 +1189,15 @@
             "rerun_characters": [
               "奇蹟紫羅蘭帕萊特"
             ],
-            "status": "12/17 預定 07:50–11:20 維護，服裝與專用裝備於維護後開放；保留同服裝立繪，當期招募橫幅待補。",
+            "status": "2026/12/17 官方確認可登入，卡池依原公告於維護後開放。暫用同服裝立繪，當期招募橫幅待補。",
             "weapons": "德里尼歐",
             "name_source": "https://browndust2-db.souseha.com/tw/costumes",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "banner_image": "https://www.browndust2.com/uploads/3_0782c061dc.png",
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01KS1AVSH00NQFC8MVMHBSBVH6",
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32QC9HQ4Y8VHRJEHFSTPM/8.png"
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32QC9HQ4Y8VHRJEHFSTPM/8.png",
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA0YB71BSCVH9MBCCTD8SYCA"
           },
           {
             "label": "限定復刻服裝",
@@ -1206,14 +1208,15 @@
             "rerun_characters": [
               "名人兔女郎羅安"
             ],
-            "status": "12/17 預定 07:50–11:20 維護，服裝與專用裝備於維護後開放；保留同服裝立繪，當期招募橫幅待補。",
+            "status": "2026/12/17 官方確認可登入，卡池依原公告於維護後開放。暫用同服裝立繪，當期招募橫幅待補。",
             "weapons": "失落魔法",
             "name_source": "https://browndust2-db.souseha.com/tw/costumes",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q065J3MDV0D22KF956G/9.png",
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q0ZKHTBBZDTHKS8SQV7/10.png"
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q0ZKHTBBZDTHKS8SQV7/10.png",
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA0YB71BSCVH9MBCCTD8SYCA"
           },
           {
             "label": "復刻服裝",
@@ -1423,6 +1426,20 @@
             "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QYK2BXZK480NQ3RA0WE08D",
             "banner_image": "https://www.browndust2.com/web-assets/2026-11/01M8DRBX3XWZZCZRQMRSXCXQKX/19.png",
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8BK1RMWK1CQWKVJ7EWXBDQX"
+          },
+          {
+            "label": "Step Up 抽抽樂",
+            "characters": "聖誕主宰斐傑",
+            "start": "2026-12-17（維護後）",
+            "end": "2027-01-14（維護前）",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W25MYAP5719QGDKA3SMCPR",
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA0YB71BSCVH9MBCCTD8SYCA",
+            "status": "階段購買獨立抽取。12/17 21:18 資源更新修正直向畫面說明。背景採同服裝官方 Pickup 宣傳圖。",
+            "status_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA22Y251QN9DJB1T9DE8JWR4",
+            "pool_type": "step_up",
+            "rerun_characters": [],
+            "banner_image": "https://yt3.ggpht.com/0PSDlkNyb6-1ksAkm2gvWeMirvYQd9EiICNcRAfuDfXB0qByAblWSE6vCyTuoPpPvk5xav8mSMZv3Q=s1920",
+            "banner_image_source": "https://www.youtube.com/post/UgkxflCQMHXEBmFDzZHvasVrGeWpTw1yOd1n"
           }
         ],
         "special_banners": [],
@@ -1467,7 +1484,8 @@
           "自選裝備",
           "保證 1 種五星服裝",
           "可重抽的 10 連服裝抽取",
-          "從自選 12 種服裝中取得 3 種"
+          "從自選 12 種服裝中取得 3 種",
+          "聖誕主宰斐傑"
         ]
       }
     },
@@ -1670,12 +1688,12 @@
             "label": "下半・朧月綺影",
             "characters": "源千代",
             "start": "2026-12-17（維護後）",
-            "end": "待官方公布",
-            "source": "https://azurpromilia.jimi-global.com/home/news/detail/920744010300133376",
+            "end": "2027-01-05T03:59:00+08:00",
+            "source": "https://azurpromilia.jimi-global.com/home/news/detail/921452927871225856/",
             "time_unverified": false,
-            "banner_image": "assets/pool-art/promilia-minamoto-chiyo.webp",
+            "banner_image": "https://l1-prod-plat-server-rgn1.jimi-global.com/websiteManagementRgn1/img/notice/56267c33e33ce0ba4778564be9b06930-1797404432577-0.png",
             "start_note": "2026-12-17（維護後）",
-            "end_note": "待官方公布",
+            "end_note": "2027/01/05 03:59（UTC+8）",
             "server": "台港澳",
             "pool_type": "recruitment",
             "new_characters": [
@@ -1684,18 +1702,25 @@
             "rerun_characters": [],
             "four_star": "諾諾、卡塔露",
             "weapons": "斬盡妖影",
-            "status": "12/17 06:00 停機維護，預計 11:00 完成。實際開收池時刻待公布。暫用源千代官方角色圖。",
+            "status": "台港澳官方已確認兩池開放；開池時刻依官方相對描述。",
             "weapon_pools": [
               {
                 "pool": "羈點觀測「一刃入鞘」",
                 "name": "斬盡妖影",
                 "origin": "朧月綺影",
                 "start": "2026-12-17（維護後）",
-                "end": "待官方公布",
-                "source": "https://azurpromilia.jimi-global.com/home/news/detail/920744010300133376",
-                "four_star": "庭有時雨（限定）、汁石就是力量、攀高的幼崽"
+                "end": "2027-01-05T03:59:00+08:00",
+                "source": "https://azurpromilia.jimi-global.com/home/news/detail/921453300975538176/",
+                "four_star": "庭有時雨（限定）、汁石就是力量、攀高的幼崽",
+                "banner_image": "https://l1-prod-plat-server-rgn1.jimi-global.com/websiteManagementRgn1/img/notice/88bc60636de037a158b57e8f1dd358b4-1797404521185-0.png",
+                "banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/921453300975538176/"
               }
-            ]
+            ],
+            "banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/921452927871225856/",
+            "opening_source": "https://azurpromilia.jimi-global.com/home/news/detail/921750056812548096/",
+            "weapon_source": "https://azurpromilia.jimi-global.com/home/news/detail/921453300975538176/",
+            "weapon_banner_image": "https://l1-prod-plat-server-rgn1.jimi-global.com/websiteManagementRgn1/img/notice/88bc60636de037a158b57e8f1dd358b4-1797404521185-0.png",
+            "weapon_banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/921453300975538176/"
           }
         ],
         "next": "待官方公布",
@@ -1712,9 +1737,7 @@
         "next_version_open_source": null,
         "next_version_maintenance_end": null,
         "preview_source": null,
-        "pending_pool_ends": [
-          "源千代"
-        ]
+        "pending_pool_ends": []
       }
     },
     {
