@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T01:49:12.001818+00:00",
+  "updated_at": "2026-12-19T01:15:08.999537+00:00",
   "games": [
     {
       "id": "genshin",
@@ -175,7 +175,7 @@
       },
       "public_lifecycle": {
         "current": "7.3",
-        "version_start": null,
+        "version_start": "2026-12-17（官方確認已開放）",
         "version_end": null,
         "source": "https://www.hoyolab.com/article/47807626?lang=zh-tw",
         "source_status": "改版維護開始",
@@ -276,7 +276,8 @@
           "start": "2026-12-16T06:00:00+08:00",
           "maintenance_end": "2026-12-16T11:00:00+08:00",
           "source": "https://www.hoyolab.com/article/47787792?lang=zh-tw",
-          "status": "預定維護時段已過，實際開服待官方確認"
+          "status": "官方確認已開放",
+          "open_source": "https://www.hoyolab.com/article/47832778?lang=zh-tw"
         },
         "pending_pool_ends": [
           "尼可",
@@ -1434,12 +1435,13 @@
             "end": "2027-01-14（維護前）",
             "source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W25MYAP5719QGDKA3SMCPR",
             "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA0YB71BSCVH9MBCCTD8SYCA",
-            "status": "階段購買獨立抽取。12/17 21:18 資源更新修正直向畫面說明。背景採同服裝官方 Pickup 宣傳圖。",
+            "status": "階段購買獨立抽取。12/17 21:18 資源更新修正直向畫面說明。背景採同服裝官方 Pickup 宣傳圖。客戶端 2.41.13 已發布，官方請玩家先更新；公會聯合戰補償至 12/21 22:59。",
             "status_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA22Y251QN9DJB1T9DE8JWR4",
             "pool_type": "step_up",
             "rerun_characters": [],
             "banner_image": "https://yt3.ggpht.com/0PSDlkNyb6-1ksAkm2gvWeMirvYQd9EiICNcRAfuDfXB0qByAblWSE6vCyTuoPpPvk5xav8mSMZv3Q=s1920",
-            "banner_image_source": "https://www.youtube.com/post/UgkxflCQMHXEBmFDzZHvasVrGeWpTw1yOd1n"
+            "banner_image_source": "https://www.youtube.com/post/UgkxflCQMHXEBmFDzZHvasVrGeWpTw1yOd1n",
+            "client_update_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA3RM5PK3TCYEHSA0ZNFW1SX"
           }
         ],
         "special_banners": [],
@@ -1829,7 +1831,7 @@
         ],
         "next": "4.0「歸於暮鄉的舊痂」",
         "date": "2026-12-22",
-        "status": "年度篇章「永明的燼焰」首章 2026/12/22 更新，預定 04:00–11:00 維護，實際開服待公告。聯動兩個角色池和對應武器池開至 2027/02/01 11:59。",
+        "status": "年度篇章「永明的燼焰」首章 2026/12/22 更新，預定 04:00–11:00 維護，實際開服待公告。聯動兩個角色池和對應武器池開至 2027/02/01 11:59。PC、Android、iOS 預下載於 2026/12/20 10:00 開放。",
         "next_phases": [
           {
             "label": "沉溺猩紅夜色",
@@ -2040,13 +2042,13 @@
             "end": "2027-01-13（時刻待公布）",
             "source": "https://www.youtube.com/watch?v=mrWwDQDJknA&t=1730s",
             "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
-            "status": "台港澳前瞻已列日期；確切開收池時刻待公布。暫用同角色官方實機畫面，當期海報待補。",
+            "status": "台港澳官方確認 2026/12/23 登場，開收池時分待公布。暫用同角色官方立繪，當期招募海報待補。",
             "rerun_characters": [],
             "new_characters": [
               "妮夏"
             ],
-            "banner_image": "https://i.ytimg.com/vi/ICxk9yAo6nM/maxresdefault.jpg",
-            "banner_image_source": "https://www.youtube.com/watch?v=ICxk9yAo6nM"
+            "banner_image": "https://yt3.ggpht.com/NL6A0nmlnFZUhUH4YvbSrCzsBZ6eOlwpclSahYjspq04PgoNUcaP4aDW3xJooNTmMtb7d4AjVyj_rA=s1920",
+            "banner_image_source": "https://www.youtube.com/post/UgkxhxQXvT2vJ3tr3DssN0dR0rFnZvcc112s"
           },
           {
             "label": "上半・生命線",
@@ -2265,8 +2267,8 @@
         "date": null,
         "status": "待官方公布",
         "next_phases": [],
-        "preview_date": null,
-        "preview_url": null,
+        "preview_date": "2026-12-27T18:00:00+08:00",
+        "preview_url": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
         "special_banners": [],
         "next_version_maintenance_start": null,
         "next_version_maintenance_end": null,
@@ -2276,7 +2278,7 @@
         "next_version_end": null,
         "next_version_confirmed_open_at": null,
         "next_version_open_source": null,
-        "preview_source": null,
+        "preview_source": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
         "version_handoff": {
           "start": "2026-12-03T10:00:00+08:00",
           "maintenance_end": "2026-12-03T17:00:00+08:00",
@@ -2285,6 +2287,12 @@
           "open_source": "https://nikke.hotcool.tw/News_detail-251"
         },
         "pending_pool_ends": []
+      },
+      "upcoming_preview": {
+        "version": "妮姬年末SP生放送",
+        "start": "2026-12-27T18:00:00+08:00",
+        "url": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
+        "source": "https://www.youtube.com/watch?v=Tw0Gjlrdze4"
       }
     }
   ],
