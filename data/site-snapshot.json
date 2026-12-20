@@ -246,7 +246,7 @@
       ],
       "next": "4.8",
       "date": "2026-12-23",
-      "status": "「來自膠捲的旅客」官方預告 2026/12/23 上線，與《絕區零》聯動。維護與開服時刻待公布。",
+      "status": "「來自膠捲的旅客」官方預告 2026/12/23 上線，與《絕區零》聯動。維護與開服時刻待公布。官方速覽已確認各期角色與光錐躍遷收池時刻；下半 2027/01/13 12:00 開放（亞洲服）。",
       "current_version_end": "2026-12-23T06:00:00+08:00",
       "current_version_end_source": "https://www.hoyolab.com/article/47394097",
       "version_end": "2026-12-23 06:00",
@@ -260,32 +260,32 @@
           "characters": "艾蓮",
           "pool_type": "recruitment",
           "start": "2026-12-23（版本更新後）",
-          "end": null,
-          "source": "https://www.youtube.com/watch?v=AaW6XK_tETg&t=1190s",
-          "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
-          "end_note": "4.8 版本結束",
+          "end": "2027-02-01T03:59:00+08:00",
+          "source": "https://www.hoyolab.com/article/47867192?lang=zh-tw",
+          "status": "官方速覽已確認收池；開放時間依官方相對描述。沿用同角色官方宣傳圖，招募海報待補。",
           "weapons": "雨天請勿排班",
           "new_characters": [
             "艾蓮"
           ],
           "banner_image": "https://yt3.ggpht.com/xHpGDm9g__-Hni81sKIFxVOyx8v1McqMrH6mek8tfgQef1spZrqefATnxy1HIUTETWAxyuSPxxKmhg=s1800-c-fcrop64=1,00000000ffffffff-nd-v1",
-          "banner_image_source": "https://www.youtube.com/post/UgkxUiirFbPU0opeIb4Z0tjC0F7yrmRN8I7-"
+          "banner_image_source": "https://www.youtube.com/post/UgkxUiirFbPU0opeIb4Z0tjC0F7yrmRN8I7-",
+          "server": "亞洲服"
         },
         {
           "label": "4.8 聯動限定躍遷",
           "characters": "耀嘉音",
           "pool_type": "recruitment",
           "start": "2026-12-23（版本更新後）",
-          "end": null,
-          "source": "https://www.youtube.com/watch?v=AaW6XK_tETg&t=1190s",
-          "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
-          "end_note": "4.8 版本結束",
+          "end": "2027-02-01T03:59:00+08:00",
+          "source": "https://www.hoyolab.com/article/47867192?lang=zh-tw",
+          "status": "官方速覽已確認收池；開放時間依官方相對描述。沿用同角色官方宣傳圖，招募海報待補。",
           "weapons": "閃亮如她",
           "new_characters": [
             "耀嘉音"
           ],
           "banner_image": "https://yt3.ggpht.com/yTQ3fhz1qqNb6el7skGcYsASHnK33Vqgx-RDa4Mf09VG_RfSZG0nXpMmsLQ_VVxiQ3NB4JYWEnZA=s1800-c-fcrop64=1,00000000ffffffff-nd-v1",
-          "banner_image_source": "https://www.youtube.com/post/UgkxIkze7D5hpCB0sbFXJATpFlgy3Ysk92UA"
+          "banner_image_source": "https://www.youtube.com/post/UgkxIkze7D5hpCB0sbFXJATpFlgy3Ysk92UA",
+          "server": "亞洲服"
         },
         {
           "label": "4.8 登入免費領取",
@@ -304,30 +304,32 @@
           "characters": "知更鳥・晴歌",
           "pool_type": "recruitment",
           "start": "2026-12-23（版本更新後）",
-          "end": null,
-          "source": "https://www.youtube.com/watch?v=AaW6XK_tETg&t=1190s",
-          "status": "前瞻已確認；各池確切時刻待公告；暫用同角色官方 PV 封面",
+          "end": "2027-01-13T11:59:00+08:00",
+          "source": "https://www.hoyolab.com/article/47867192?lang=zh-tw",
+          "status": "官方速覽已確認收池；開放時間依官方相對描述。沿用同角色官方 PV 封面，招募海報待補。",
           "weapons": "你將起身歌唱",
           "rerun_characters": [
             "知更鳥・晴歌"
           ],
           "banner_image": "https://i.ytimg.com/vi/CRITqzEy5JI/maxresdefault.jpg",
-          "banner_image_source": "https://www.youtube.com/watch?v=CRITqzEy5JI"
+          "banner_image_source": "https://www.youtube.com/watch?v=CRITqzEy5JI",
+          "server": "亞洲服"
         },
         {
           "label": "4.8 下半復刻",
           "characters": "砂金・戲浪",
           "pool_type": "recruitment",
-          "start": null,
-          "end": null,
-          "source": "https://www.youtube.com/watch?v=AaW6XK_tETg&t=1190s",
-          "status": "前瞻已確認；各池確切時刻待公告；暫用同角色官方 PV 封面",
+          "start": "2027-01-13T12:00:00+08:00",
+          "end": "2027-02-01T03:59:00+08:00",
+          "source": "https://www.hoyolab.com/article/47867192?lang=zh-tw",
+          "status": "官方速覽已確認。開始時刻依亞洲伺服器公告。沿用同角色官方 PV 封面，招募海報待補。",
           "weapons": "向浪花擲下盛夏",
           "rerun_characters": [
             "砂金・戲浪"
           ],
           "banner_image": "https://i.ytimg.com/vi/hRPifvKxSUE/maxresdefault.jpg",
-          "banner_image_source": "https://www.youtube.com/watch?v=hRPifvKxSUE"
+          "banner_image_source": "https://www.youtube.com/watch?v=hRPifvKxSUE",
+          "server": "亞洲服"
         }
       ]
     },
@@ -986,6 +988,26 @@
           "banner_image": "https://yt3.ggpht.com/56XfPkGoTiVfN-mH7VmlOFSCikrQxKxDapIiseoMQwYr0KyX-kKiNKYC721kXdG8xIq3dXfjYBwAFts=s0",
           "banner_image_source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C",
           "timing_source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=303"
+        },
+        {
+          "label": "自選搭檔・自選動機（免費信件）",
+          "pool_type": "free",
+          "characters": "助手履歷集・五星",
+          "weapons": "無心謎題集・五星",
+          "start": "2026-12-19T18:00:00+08:00",
+          "end": null,
+          "end_note": "自收到信件起 180 天內有效",
+          "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=375",
+          "status": "符合條件後發放五星搭檔與五星動機各一份自選道具。須完成第一幕第二節〈檔案〉並解鎖破幕。"
+        },
+        {
+          "label": "破幕修復補償（免費信件）",
+          "pool_type": "free",
+          "characters": "審視彈×10、解謎彈×10、演繹彈×10",
+          "start": "2026-12-19T18:00:00+08:00",
+          "end": "2027-01-25T05:59:00+08:00",
+          "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=375",
+          "status": "發放至版本維護前；信件自收到起 30 天內有效。須完成第一幕第二節〈檔案〉並解鎖破幕。"
         }
       ],
       "ios_predownload_source": "https://apps.apple.com/tw/app/id6758292278",
