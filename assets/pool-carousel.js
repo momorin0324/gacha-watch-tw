@@ -285,15 +285,27 @@ function nextUpdateDate(game, today) {
   const versionEnd = updateDateOnly(game.version_end);
   if (versionEnd && versionEnd >= today) return { date: versionEnd, basis: '依版本時程推估' };
 
-  const pools = [...(game.phases || []), ...(game.special_banners || [])].filter(pool => !pool.time_unverified &&
+  const pools = [...(game.phases || []), ...(game.special_banners || [])].filter(pool =>
     (!pool.origin_version || pool.origin_version === game.current) &&
-    !/跨期|獨立|特殊|自選|篩選|免費|贈送|集錄|時裝|外觀|造型|武器|裝備|音擎|光錐|保證|step\s*up/i.test(pool.label || ''));
-  const lastEnd = pools.map(pool => updateDateOnly(pool.end || pool.end_note))
-    .filter(Boolean).sort().at(-1);
-  if (!lastEnd || pools.some(pool => !updateDateOnly(pool.end || pool.end_note) &&
+    !/跨期|獨立|特殊|自選|篩選|免費|贈送|集錄|時裝|外觀|造型|武器池|裝備池|音擎池|光錐池|保證|step\s*up/i.test(pool.label || ''));
+  const phaseNumber = pool => {
+    const label = String(pool.label || pool.phase || '').normalize('NFKC');
+    if (pool.is_final_phase === true || /最後一期|末期/.test(label)) return Infinity;
+    const numbered = label.match(/第?\s*([0-9]+|[一二三四五])\s*期/);
+    if (numbered) return Number(numbered[1]) || '一二三四五'.indexOf(numbered[1]) + 1;
+    return /下半/.test(label) ? 2 : /上半/.test(label) ? 1 : 0;
+  };
+  const finalPhase = Math.max(0, ...pools.map(phaseNumber));
+  if (finalPhase < 2) return null;
+
+  const endDate = pool => updateDateOnly(pool.end || pool.end_note);
+  const finalPools = pools.filter(pool => phaseNumber(pool) === finalPhase);
+  if (finalPools.some(pool => pool.time_unverified || !endDate(pool))) return null;
+  const lastEnd = finalPools.map(endDate).sort().at(-1);
+  if (pools.some(pool => !phaseNumber(pool) &&
     (updateDateOnly(pool.start || pool.start_note) || '') >= lastEnd)) return null;
 
-  const lastPool = pools.find(pool => updateDateOnly(pool.end || pool.end_note) === lastEnd &&
+  const lastPool = finalPools.find(pool => endDate(pool) === lastEnd &&
     /維護前/.test(pool.end || pool.end_note || ''));
   const nextDay = new Date(Date.parse(lastEnd + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10);
   const estimate = lastPool ? lastEnd : nextDay;
@@ -303,7 +315,7 @@ function nextUpdateDate(game, today) {
 function nextUpdateLabel(game, today) {
   const next = nextUpdateDate(game, today);
   if (!next) return '預計更新日期：待確認';
-  return '預計更新日期：' + next.date + (next.basis ? '（' + next.basis + '）' : '');
+  return next.basis ? '預計更新日期：' + next.date + '（' + next.basis + '）' : null;
 }
 
 (function poolCarousel() {
@@ -937,7 +949,8 @@ function nextUpdateLabel(game, today) {
       card.querySelector(':scope > .row')?.classList.add('overview-heading');
       const date = card.querySelector('.summaryline .date');
       if (!date) continue;
-      addText(date.parentElement, 'div', 'overview-estimated-date', nextUpdateLabel(game, today));
+      const label = nextUpdateLabel(game, today);
+      if (label) addText(date.parentElement, 'div', 'overview-estimated-date', label);
     }
   }
 
@@ -955,10 +968,11 @@ function nextUpdateLabel(game, today) {
     if (tab === 'games') {
       const game = seed.find(item => item.id === chosen) || seed[0];
       const heading = app.querySelector('.game-detail .card.wide > h2');
-      if (game && heading) {
+      const label = game && nextUpdateLabel(game, taiwanTodayISO());
+      if (heading && label) {
         const date = document.createElement('p');
         date.className = 'overview-estimated-date';
-        date.textContent = nextUpdateLabel(game, taiwanTodayISO());
+        date.textContent = label;
         heading.after(date);
       }
     }
