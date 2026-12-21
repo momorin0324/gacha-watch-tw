@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T01:42:33.877196+00:00",
+  "updated_at": "2026-12-21T01:06:31.635541+00:00",
   "games": [
     {
       "id": "genshin",
@@ -524,7 +524,7 @@
         "special_banners": [],
         "next": "4.8",
         "date": "2026-12-23",
-        "status": "「來自膠捲的旅客」官方預告 2026/12/23 上線，與《絕區零》聯動。維護與開服時刻待公布。官方速覽已確認各期角色與光錐躍遷收池時刻；下半 2027/01/13 12:00 開放（亞洲服）。",
+        "status": "「來自膠捲的旅客」官方預告 2026/12/23 上線，與《絕區零》聯動。維護與開服時刻待公布。官方速覽已確認各期角色與光錐躍遷收池時刻；下半 2027/01/13 12:00 開放（亞洲服）。4.8 聯動動畫「戲劇之王」已公開。",
         "next_phases": [
           {
             "label": "4.8 聯動限定躍遷",
@@ -1192,12 +1192,12 @@
             "rerun_characters": [
               "奇蹟紫羅蘭帕萊特"
             ],
-            "status": "2026/12/17 官方確認可登入，卡池依原公告於維護後開放。暫用同服裝立繪，當期招募橫幅待補。",
+            "status": "2026/12/17 官方確認可登入，卡池依原公告於維護後開放。暫用當期官方公告的同服裝立繪，當期招募橫幅待補。",
             "weapons": "德里尼歐",
             "name_source": "https://browndust2-db.souseha.com/tw/costumes",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
-            "banner_image": "https://www.browndust2.com/uploads/3_0782c061dc.png",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01KS1AVSH00NQFC8MVMHBSBVH6",
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q0000TCF08J5J11PJQD/7.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32QC9HQ4Y8VHRJEHFSTPM/8.png",
             "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA0YB71BSCVH9MBCCTD8SYCA"
@@ -1787,7 +1787,9 @@
               "秧秧·玄翎"
             ],
             "banner_image": "https://img2-tc.tapimg.com/moment/etag/tc_1796180795819_dff6c338be87f7f3.jpg/_tap_ugc.jpg",
-            "banner_image_source": "https://www.taptap.cn/moment/877148541405888579"
+            "banner_image_source": "https://www.taptap.cn/moment/877148541405888579",
+            "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
+            "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/jxz90h44y4ote01qz8-1796096277148.jpg"
           },
           {
             "label": "斟雨祝荷風",
@@ -1802,7 +1804,9 @@
               "穗穗"
             ],
             "banner_image": "https://img2-tc.tapimg.com/moment/etag/tc_1796180795819_c76977e52e9860a7.jpg/_tap_ugc.jpg",
-            "banner_image_source": "https://www.taptap.cn/moment/877148541405888579"
+            "banner_image_source": "https://www.taptap.cn/moment/877148541405888579",
+            "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
+            "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/3yuiq81zda393p63b8-1796096370659.jpg"
           },
           {
             "label": "雪色所映千般未來",
@@ -1817,7 +1821,9 @@
               "緋雪"
             ],
             "banner_image": "https://img2-tc.tapimg.com/moment/etag/tc_1796180795819_8b6f20ce89102a50.jpg/_tap_ugc.jpg",
-            "banner_image_source": "https://www.taptap.cn/moment/877148541405888579"
+            "banner_image_source": "https://www.taptap.cn/moment/877148541405888579",
+            "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
+            "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/a2ndye0e3meusx05vd-1796096423669.jpg"
           }
         ],
         "special_banners": [
@@ -1854,7 +1860,7 @@
         ],
         "next": "4.0「歸於暮鄉的舊痂」",
         "date": "2026-12-22",
-        "status": "年度篇章「永明的燼焰」首章 2026/12/22 更新，預定 04:00–11:00 維護，實際開服待公告。聯動兩個角色池和對應武器池開至 2027/02/01 11:59。PC、Android、iOS 預下載於 2026/12/20 10:00 開放。",
+        "status": "年度篇章「永明的燼焰」首章 2026/12/22 更新，預定 04:00–11:00 維護，實際開服待公告。聯動兩個角色池和對應武器池開至 2027/02/01 11:59。PC、Android、iOS 預下載於 2026/12/20 10:00 開放。 4.0 官方版本圖文已公布。",
         "next_phases": [
           {
             "label": "沉溺猩紅夜色",
