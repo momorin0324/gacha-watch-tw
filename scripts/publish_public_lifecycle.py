@@ -94,11 +94,16 @@ def same_pool(left, right):
                 and left_start.replace(second=0, microsecond=0) != right_start.replace(second=0, microsecond=0))
 
 
+def is_banner_entry(pool):
+    label = pool.get("label") or pool.get("phase") or pool.get("banner_name") or ""
+    return not re.search(r"免費信件|信件補償|修復補償|維護補償|登入獎勵|簽到獎勵|免費特別造型|自選(?:角色|服裝|搭檔|動機|武器|道具)(?:券|箱|道具)|抽卡資源|抽卡券(?:贈送|發放)", label)
+
+
 def combine_phases(*groups):
     result = []
     for group in groups:
         for raw in group or ():
-            if not phase_name(raw):
+            if not is_banner_entry(raw) or not phase_name(raw):
                 continue
             new = {**raw, "characters": phase_name(raw)}
             pos = next((i for i, p in enumerate(result) if same_pool(p, new)), None)
@@ -393,6 +398,8 @@ def advance_public_schedule(doc, snapshot, seed, now, artwork=None):
         if timestamp(preview.get("start")) and timestamp(preview["start"]) >= now:
             view.update(preview_date=preview["start"], preview_url=preview.get("url"),
                         preview_source=preview.get("source"))
+        for lane in ("phases", "special_banners", "next_phases"):
+            view[lane] = [pool for pool in view.get(lane, []) if is_banner_entry(pool)]
         matching = row if view.get("current") in (row.get("for_version"), row.get("current"), row.get("next")) else {}
         process_pools(view, matching, game_id, history, now, artwork.get(public_id, {}))
         when, reason = next_gate(view)
