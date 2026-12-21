@@ -1,3 +1,7 @@
+function isBannerEntry(pool) {
+  return !/免費信件|信件補償|修復補償|維護補償|登入獎勵|簽到獎勵|免費特別造型|自選(?:角色|服裝|搭檔|動機|武器|道具)(?:券|箱|道具)|抽卡資源|抽卡券(?:贈送|發放)/.test(pool.label || pool.phase || pool.banner_name || '');
+}
+
 function addText(parent, tag, className, value) {
   const el = document.createElement(tag);
   el.className = className;
@@ -768,7 +772,7 @@ function nextUpdateLabel(game, today) {
   function archivedPools(entry) {
     const groups = new Map();
     const pools = entry.partial_lifecycle ? endedArchivePools(entry) : entry.phases || [];
-    for (const original of pools) {
+    for (const original of pools.filter(isBannerEntry)) {
       const canonical = reviewedHistoryGames.has(entry.game);
       const key = [entry.version, String(displayTime(original.start || original.start_date) || '').slice(0, 10),
         original.five_star || original.characters || ''].join('|');
@@ -1165,8 +1169,8 @@ function nextUpdateLabel(game, today) {
       const detail = snapshotArt[pool.characters];
       if (detail) Object.assign(pool, detail);
     }
-    game.phases = mergeDuplicateBanners(game.phases);
-    game.special_banners = mergeDuplicateBanners(game.special_banners || []);
+    game.phases = mergeDuplicateBanners(game.phases.filter(isBannerEntry));
+    game.special_banners = mergeDuplicateBanners((game.special_banners || []).filter(isBannerEntry));
     const currentReruns = game.phases.filter(isRerun);
     if (currentReruns.length) {
       const special = [...(game.special_banners || []), ...currentReruns];
@@ -1174,7 +1178,7 @@ function nextUpdateLabel(game, today) {
       game.phases = game.phases.filter(pool => !isRerun(pool));
     }
     if (game.next_phases) {
-      const upcoming = mergeDuplicateBanners(game.next_phases);
+      const upcoming = mergeDuplicateBanners(game.next_phases.filter(isBannerEntry));
       game.next_phases = [...upcoming.filter(pool => !isRerun(pool)), ...upcoming.filter(isRerun)];
     }
   }
