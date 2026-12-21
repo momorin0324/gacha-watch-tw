@@ -1073,26 +1073,6 @@
           "banner_image": "https://yt3.ggpht.com/56XfPkGoTiVfN-mH7VmlOFSCikrQxKxDapIiseoMQwYr0KyX-kKiNKYC721kXdG8xIq3dXfjYBwAFts=s0",
           "banner_image_source": "https://www.youtube.com/post/UgkxDOqMbrbfzxpgpfTRW4nOOZK8sKZD7h2C",
           "timing_source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=303"
-        },
-        {
-          "label": "自選搭檔・自選動機（免費信件）",
-          "pool_type": "free",
-          "characters": "助手履歷集・五星",
-          "weapons": "無心謎題集・五星",
-          "start": "2026-12-19T18:00:00+08:00",
-          "end": null,
-          "end_note": "自收到信件起 180 天內有效",
-          "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=375",
-          "status": "符合條件後發放五星搭檔與五星動機各一份自選道具。須完成第一幕第二節〈檔案〉並解鎖破幕。"
-        },
-        {
-          "label": "破幕修復補償（免費信件）",
-          "pool_type": "free",
-          "characters": "審視彈×10、解謎彈×10、演繹彈×10",
-          "start": "2026-12-19T18:00:00+08:00",
-          "end": "2027-01-25T05:59:00+08:00",
-          "source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=375",
-          "status": "發放至版本維護前；信件自收到起 30 天內有效。須完成第一幕第二節〈檔案〉並解鎖破幕。"
         }
       ],
       "ios_predownload_source": "https://apps.apple.com/tw/app/id6758292278",
@@ -1511,17 +1491,6 @@
           "end": "2027-01-28（維護前）",
           "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
           "status": "購買時固定取得所選 12 種服裝中的 3 種。排除限定及聯動服裝。"
-        },
-        {
-          "label": "免費特別造型",
-          "characters": "魔法冬日奧利維爾",
-          "start": "2026-12-03（維護結束後）",
-          "end": null,
-          "end_note": "常駐發放",
-          "status": "維護後起可由造型分頁直接領取，無需額外任務。",
-          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QYK2BXZK480NQ3RA0WE08D",
-          "banner_image": "https://www.browndust2.com/web-assets/2026-11/01M8DRBX3XWZZCZRQMRSXCXQKX/19.png",
-          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8BK1RMWK1CQWKVJ7EWXBDQX"
         },
         {
           "label": "Step Up 抽抽樂",
