@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T01:06:31.635541+00:00",
+  "updated_at": "2026-12-21T01:10:09.305192+00:00",
   "games": [
     {
       "id": "genshin",
@@ -870,8 +870,9 @@
             "weapons": "蜃炎夢火",
             "weapon_source": "https://x.com/ZZZ_CHT/status/2126979482242134136",
             "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611",
-            "banner_image": "https://hngameguide.com/wp-content/uploads/2026/11/3c74d371f8ea48b1b9ef2c23c70a35161792748111.webp",
-            "start_note": "2026-12-02（版本更新後）"
+            "banner_image": "https://i.ytimg.com/vi/fHMp66kAE-M/maxresdefault.jpg",
+            "start_note": "2026-12-02（版本更新後）",
+            "banner_image_source": "https://www.youtube.com/watch?v=fHMp66kAE-M"
           },
           {
             "label": "聯動限時調頻",
@@ -1786,8 +1787,8 @@
             "rerun_characters": [
               "秧秧·玄翎"
             ],
-            "banner_image": "https://img2-tc.tapimg.com/moment/etag/tc_1796180795819_dff6c338be87f7f3.jpg/_tap_ugc.jpg",
-            "banner_image_source": "https://www.taptap.cn/moment/877148541405888579",
+            "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/ff6kdjk9kpqfw1ymjy-1796096246812.jpg",
+            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
             "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
             "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/jxz90h44y4ote01qz8-1796096277148.jpg"
           },
@@ -1803,8 +1804,8 @@
             "rerun_characters": [
               "穗穗"
             ],
-            "banner_image": "https://img2-tc.tapimg.com/moment/etag/tc_1796180795819_c76977e52e9860a7.jpg/_tap_ugc.jpg",
-            "banner_image_source": "https://www.taptap.cn/moment/877148541405888579",
+            "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/f8ygjo8wyajumwpvd4-1796096342036.jpg",
+            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
             "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
             "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/3yuiq81zda393p63b8-1796096370659.jpg"
           },
@@ -1820,8 +1821,8 @@
             "rerun_characters": [
               "緋雪"
             ],
-            "banner_image": "https://img2-tc.tapimg.com/moment/etag/tc_1796180795819_8b6f20ce89102a50.jpg/_tap_ugc.jpg",
-            "banner_image_source": "https://www.taptap.cn/moment/877148541405888579",
+            "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/rkuspp0ysri795p4xj-1796096398879.jpg",
+            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
             "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
             "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/a2ndye0e3meusx05vd-1796096423669.jpg"
           }
@@ -1860,89 +1861,163 @@
         ],
         "next": "4.0「歸於暮鄉的舊痂」",
         "date": "2026-12-22",
-        "status": "年度篇章「永明的燼焰」首章 2026/12/22 更新，預定 04:00–11:00 維護，實際開服待公告。聯動兩個角色池和對應武器池開至 2027/02/01 11:59。PC、Android、iOS 預下載於 2026/12/20 10:00 開放。 4.0 官方版本圖文已公布。",
+        "status": "年度篇章「永明的燼焰」首章 2026/12/22 更新。預定 04:00–11:00 維護，實際開服待公告。第一期角色／武器至 2027/01/14 09:59，第二期自 2027/01/14 10:00 至 2027/02/01 11:59（亞洲服）。聯動兩組角色及武器同至 2027/02/01 11:59。PC、Android、iOS 預下載已開放。",
         "next_phases": [
           {
             "label": "沉溺猩紅夜色",
             "characters": "安娜",
             "pool_type": "recruitment",
             "start": "2026-12-22（版本更新後）",
-            "end": null,
+            "end": "2027-01-14 09:59",
             "weapons": "魘欲",
-            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
-            "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
+            "status": "官方版本圖文確認亞洲服時段；首期確切開池時刻待公告。 暫用同角色官方圖，獨立招募海報待補。",
             "new_characters": [
               "安娜"
             ],
             "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/39/144940-39-4085286b1c20b8bfe4bb99f4b8ef7c73-3840x2160.jpg",
-            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000039.000144940.html"
+            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000039.000144940.html",
+            "server": "亞洲",
+            "four_star": "熾霞、莫特斐、燈燈",
+            "weapon_pools": [
+              {
+                "pool": "武器活動喚取",
+                "name": "魘欲",
+                "start": "2026-12-22（版本更新後）",
+                "end": "2027-01-14 09:59",
+                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024"
+              }
+            ]
           },
           {
             "label": "飛星自春天啟航",
             "characters": "愛彌斯",
             "pool_type": "recruitment",
             "start": "2026-12-22（版本更新後）",
-            "end": null,
+            "end": "2027-01-14 09:59",
             "weapons": "永遠的啟明星",
-            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
-            "status": "前瞻已確認；各池確切時刻待公告",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
+            "status": "官方版本圖文確認亞洲服時段；首期確切開池時刻待公告。 暫用同角色官方圖，獨立招募海報待補。",
             "rerun_characters": [
               "愛彌斯"
-            ]
+            ],
+            "server": "亞洲",
+            "four_star": "熾霞、莫特斐、燈燈",
+            "weapon_pools": [
+              {
+                "pool": "武器活動喚取",
+                "name": "永遠的啟明星",
+                "start": "2026-12-22（版本更新後）",
+                "end": "2027-01-14 09:59",
+                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024"
+              }
+            ],
+            "banner_image": "https://wutheringwaves.kurogames.com/static4.0/assets/aimisi-8ad56dae.webp",
+            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main#role"
           },
           {
             "label": "縱使星光於無窮遠",
             "characters": "莫寧",
             "pool_type": "recruitment",
             "start": "2026-12-22（版本更新後）",
-            "end": null,
+            "end": "2027-01-14 09:59",
             "weapons": "宙算儀軌",
-            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
-            "status": "前瞻已確認；各池確切時刻待公告",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
+            "status": "官方版本圖文確認亞洲服時段；首期確切開池時刻待公告。 暫用同角色官方圖，獨立招募海報待補。",
             "rerun_characters": [
               "莫寧"
-            ]
+            ],
+            "server": "亞洲",
+            "four_star": "熾霞、莫特斐、燈燈",
+            "weapon_pools": [
+              {
+                "pool": "武器活動喚取",
+                "name": "宙算儀軌",
+                "start": "2026-12-22（版本更新後）",
+                "end": "2027-01-14 09:59",
+                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024"
+              }
+            ],
+            "banner_image": "https://wutheringwaves.kurogames.com/static4.0/assets/moning-b4fbd1f2.webp",
+            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main#role"
           },
           {
             "label": "沙與淚的晨曲",
             "characters": "露希爾",
             "pool_type": "recruitment",
-            "start": null,
-            "end": null,
+            "start": "2027-01-14 10:00",
+            "end": "2027-02-01 11:59",
             "weapons": "喵嗚",
-            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
-            "status": "前瞻已確認；各池確切時刻待公告；暫用官方角色圖",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
+            "status": "官方版本圖文確認亞洲服時段。 暫用同角色官方圖，獨立招募海報待補。",
             "new_characters": [
               "露希爾"
             ],
             "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/39/144940-39-560c88510b68b83accc185ea105bb0d5-3840x2160.jpg",
-            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000039.000144940.html"
+            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000039.000144940.html",
+            "server": "亞洲",
+            "four_star": "秋水、秧秧、卜靈",
+            "weapon_pools": [
+              {
+                "pool": "武器活動喚取",
+                "name": "喵嗚",
+                "start": "2027-01-14 10:00",
+                "end": "2027-02-01 11:59",
+                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024"
+              }
+            ]
           },
           {
             "label": "仙風玉影水天清",
             "characters": "清宵",
             "pool_type": "recruitment",
-            "start": null,
-            "end": null,
+            "start": "2027-01-14 10:00",
+            "end": "2027-02-01 11:59",
             "weapons": "雲琅",
-            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
-            "status": "前瞻已確認；各池確切時刻待公告",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
+            "status": "官方版本圖文確認亞洲服時段。 暫用同角色官方圖，獨立招募海報待補。",
             "rerun_characters": [
               "清宵"
-            ]
+            ],
+            "server": "亞洲",
+            "four_star": "秋水、秧秧、卜靈",
+            "weapon_pools": [
+              {
+                "pool": "武器活動喚取",
+                "name": "雲琅",
+                "start": "2027-01-14 10:00",
+                "end": "2027-02-01 11:59",
+                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024"
+              }
+            ],
+            "banner_image": "https://wutheringwaves.kurogames.com/static4.0/assets/qingxiao-b3872f8b.webp",
+            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main#role"
           },
           {
             "label": "予明日以謊言",
             "characters": "達妮婭",
             "pool_type": "recruitment",
-            "start": null,
-            "end": null,
+            "start": "2027-01-14 10:00",
+            "end": "2027-02-01 11:59",
             "weapons": "贗作的矮星",
-            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
-            "status": "前瞻已確認；各池確切時刻待公告",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
+            "status": "官方版本圖文確認亞洲服時段。 暫用同角色官方圖，獨立招募海報待補。",
             "rerun_characters": [
               "達妮婭"
-            ]
+            ],
+            "server": "亞洲",
+            "four_star": "秋水、秧秧、卜靈",
+            "weapon_pools": [
+              {
+                "pool": "武器活動喚取",
+                "name": "贗作的矮星",
+                "start": "2027-01-14 10:00",
+                "end": "2027-02-01 11:59",
+                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024"
+              }
+            ],
+            "banner_image": "https://wutheringwaves.kurogames.com/static4.0/assets/daniya-75aaa333.webp",
+            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main#role"
           },
           {
             "label": "夢行於月畔",
@@ -2001,7 +2076,7 @@
         ],
         "preview_date": "2026-12-11 19:00",
         "preview_url": "https://www.youtube.com/watch?v=G0xsBkBawdk",
-        "next_version_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5887",
+        "next_version_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
         "next_version_maintenance_start": "2026-12-22T04:00:00+08:00",
         "next_version_maintenance_end": "2026-12-22T11:00:00+08:00",
         "next_version_maintenance_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5915",
