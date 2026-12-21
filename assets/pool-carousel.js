@@ -269,24 +269,40 @@ function poolDuration(rerun) {
   return rerun ? 3500 : 10000;
 }
 
-function estimatedUpdate(game, today) {
-  if (/^\d{4}-\d{2}-\d{2}$/.test(game.date || '')) return null;
-  const gap = { genshin: 1, starrail: 1, zzz: 1, wuwa: 1, nte: 0, endfield: 0 }[game.id];
-  if (gap === undefined) return null;
-  const pools = [...(game.phases || []), ...(game.special_banners || [])];
-  const dates = pools.filter(pool => !pool.time_unverified &&
-    (game.id === 'endfield'
-      ? /版本維護開始/.test(pool.end || '')
-      : /下半|招募二|特殊跨期招募/.test(pool.label || '')) &&
-    !/自選|免費|贈送|獨立|集錄/.test(pool.label || ''))
-    .map(pool => String(displayTime(pool.end) || '').match(/^\d{4}-\d{2}-\d{2}/)?.[0])
-    .filter(Boolean).sort();
-  const end = dates.at(-1);
-  if (!end) return null;
-  const epoch = Date.parse(end + 'T00:00:00Z');
-  if (!Number.isFinite(epoch) || new Date(epoch).toISOString().slice(0, 10) !== end) return null;
-  const estimate = new Date(epoch + gap * 86400000).toISOString().slice(0, 10);
-  return estimate >= today ? estimate : null;
+function updateDateOnly(value) {
+  const day = String(displayTime(value) || '').match(/^\d{4}-\d{2}-\d{2}/)?.[0];
+  if (!day) return null;
+  const instant = new Date(day + 'T00:00:00Z');
+  return Number.isFinite(instant.getTime()) && instant.toISOString().slice(0, 10) === day ? day : null;
+}
+
+function nextUpdateDate(game, today) {
+  const listed = updateDateOnly(game.date) || updateDateOnly(game.next_version_start);
+  if (listed && listed >= today) {
+    return { date: listed, basis: /推估|預估/.test(game.status || '') ? '依卡池時程推估' : '' };
+  }
+
+  const versionEnd = updateDateOnly(game.version_end);
+  if (versionEnd && versionEnd >= today) return { date: versionEnd, basis: '依版本時程推估' };
+
+  const pools = [...(game.phases || []), ...(game.special_banners || [])].filter(pool => !pool.time_unverified &&
+    (!pool.origin_version || pool.origin_version === game.current) &&
+    !/跨期|獨立|特殊|自選|篩選|免費|贈送|集錄|時裝|外觀|造型|武器|裝備|音擎|光錐|保證|step\s*up/i.test(pool.label || ''));
+  const lastEnd = pools.map(pool => updateDateOnly(pool.end || pool.end_note))
+    .filter(Boolean).sort().at(-1);
+  if (!lastEnd) return null;
+
+  const lastPool = pools.find(pool => updateDateOnly(pool.end || pool.end_note) === lastEnd &&
+    /維護前/.test(pool.end || pool.end_note || ''));
+  const nextDay = new Date(Date.parse(lastEnd + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10);
+  const estimate = lastPool ? lastEnd : nextDay;
+  return estimate >= today ? { date: estimate, basis: '依卡池時程推估' } : null;
+}
+
+function nextUpdateLabel(game, today) {
+  const next = nextUpdateDate(game, today);
+  if (!next) return '預計更新日期：待確認';
+  return '預計更新日期：' + next.date + (next.basis ? '（' + next.basis + '）' : '');
 }
 
 (function poolCarousel() {
@@ -906,8 +922,8 @@ function estimatedUpdate(game, today) {
   sortGames = function (a, b) {
     const today = taiwanTodayISO();
     return sortKnownDates(
-      { date: a.date || estimatedUpdate(a, today) },
-      { date: b.date || estimatedUpdate(b, today) }
+      { date: nextUpdateDate(a, today)?.date },
+      { date: nextUpdateDate(b, today)?.date }
     );
   };
 
@@ -918,11 +934,9 @@ function estimatedUpdate(game, today) {
       const game = seed.find(item => item.id === button.dataset.open);
       if (!card || !game) continue;
       card.querySelector(':scope > .row')?.classList.add('overview-heading');
-      const estimate = estimatedUpdate(game, today);
-      if (!estimate) continue;
       const date = card.querySelector('.summaryline .date');
       if (!date) continue;
-      addText(date.parentElement, 'div', 'overview-estimated-date', '預計更新日期：' + estimate + '（依卡池時程推估）');
+      addText(date.parentElement, 'div', 'overview-estimated-date', nextUpdateLabel(game, today));
     }
   }
 
@@ -937,6 +951,16 @@ function estimatedUpdate(game, today) {
     const result = renderSite();
     if (tab === 'history') renderHistoryDetails();
     if (tab === 'timeline') decorateOverview();
+    if (tab === 'games') {
+      const game = seed.find(item => item.id === chosen) || seed[0];
+      const heading = app.querySelector('.game-detail .card.wide > h2');
+      if (game && heading) {
+        const date = document.createElement('p');
+        date.className = 'overview-estimated-date';
+        date.textContent = nextUpdateLabel(game, taiwanTodayISO());
+        heading.after(date);
+      }
+    }
     return result;
   };
 
