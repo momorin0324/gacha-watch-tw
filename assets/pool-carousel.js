@@ -290,7 +290,8 @@ function nextUpdateDate(game, today) {
     !/跨期|獨立|特殊|自選|篩選|免費|贈送|集錄|時裝|外觀|造型|武器|裝備|音擎|光錐|保證|step\s*up/i.test(pool.label || ''));
   const lastEnd = pools.map(pool => updateDateOnly(pool.end || pool.end_note))
     .filter(Boolean).sort().at(-1);
-  if (!lastEnd) return null;
+  if (!lastEnd || pools.some(pool => !updateDateOnly(pool.end || pool.end_note) &&
+    (updateDateOnly(pool.start || pool.start_note) || '') >= lastEnd)) return null;
 
   const lastPool = pools.find(pool => updateDateOnly(pool.end || pool.end_note) === lastEnd &&
     /維護前/.test(pool.end || pool.end_note || ''));
