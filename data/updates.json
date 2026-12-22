@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T03:38:41.990390+00:00",
+  "updated_at": "2026-12-22T01:08:38.427130+00:00",
   "games": [
     {
       "id": "genshin",
@@ -524,7 +524,7 @@
         "special_banners": [],
         "next": "4.8",
         "date": "2026-12-23",
-        "status": "「來自膠捲的旅客」官方預告 2026/12/23 上線，與《絕區零》聯動。維護與開服時刻待公布。官方速覽已確認各期角色與光錐躍遷收池時刻；下半 2027/01/13 12:00 開放（亞洲服）。4.8 聯動動畫「戲劇之王」已公開。",
+        "status": "「來自膠捲的旅客」官方預告 2026/12/23 上線，與《絕區零》聯動。12/23 06:00 開始維護，預計約 5 小時，實際開服待公告。12/21 14:00 已開放預下載。官方速覽已確認各期角色與光錐躍遷收池時刻；下半 2027/01/13 12:00 開放（亞洲服）。4.8 聯動動畫「戲劇之王」已公開。",
         "next_phases": [
           {
             "label": "4.8 聯動限定躍遷",
@@ -605,7 +605,10 @@
         ],
         "preview_date": "2026-12-11 19:30",
         "preview_url": "https://www.youtube.com/watch?v=AaW6XK_tETg",
-        "next_version_source": "https://www.youtube.com/watch?v=AaW6XK_tETg",
+        "next_version_source": "https://www.hoyolab.com/article/47893861?lang=zh-tw",
+        "next_version_maintenance_start": "2026-12-23T06:00:00+08:00",
+        "next_version_maintenance_end": "2026-12-23T11:00:00+08:00",
+        "next_version_maintenance_source": "https://www.hoyolab.com/article/47893861?lang=zh-tw",
         "preview_source": "https://www.youtube.com/watch?v=AaW6XK_tETg",
         "pending_pool_ends": []
       }
@@ -1737,100 +1740,12 @@
     {
       "id": "wuwa",
       "public_lifecycle": {
-        "current": "3.8",
-        "version_start": "2026-11-12",
+        "current": "4.0「歸於暮鄉的舊痂」",
+        "version_start": null,
         "version_end": null,
-        "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5753",
-        "source_status": "3.8 上下半及憶旅復刻分期已核對；時間以亞洲服為準",
+        "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
+        "source_status": "改版維護開始",
         "phases": [
-          {
-            "label": "牽翎祈萬聲",
-            "characters": "秧秧·玄翎",
-            "start": "2026-12-03 10:00",
-            "end": "2026-12-21 11:59",
-            "status": "3.8 第二期復刻",
-            "source": "https://www.taptap.cn/moment/877148541405888579",
-            "four_star": "丹瑾、白芷、淵武",
-            "weapons": "天之蒼蒼",
-            "rerun_characters": [
-              "秧秧·玄翎"
-            ],
-            "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/ff6kdjk9kpqfw1ymjy-1796096246812.jpg",
-            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
-            "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
-            "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/jxz90h44y4ote01qz8-1796096277148.jpg"
-          },
-          {
-            "label": "斟雨祝荷風",
-            "characters": "穗穗",
-            "start": "2026-12-03 10:00",
-            "end": "2026-12-21 11:59",
-            "status": "3.8 第二期復刻",
-            "source": "https://www.taptap.cn/moment/877148541405888579",
-            "four_star": "丹瑾、白芷、淵武",
-            "weapons": "棲霞飲露",
-            "rerun_characters": [
-              "穗穗"
-            ],
-            "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/f8ygjo8wyajumwpvd4-1796096342036.jpg",
-            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
-            "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
-            "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/3yuiq81zda393p63b8-1796096370659.jpg"
-          },
-          {
-            "label": "雪色所映千般未來",
-            "characters": "緋雪",
-            "start": "2026-12-03 10:00",
-            "end": "2026-12-21 11:59",
-            "status": "3.8 第二期復刻",
-            "source": "https://www.taptap.cn/moment/877148541405888579",
-            "four_star": "丹瑾、白芷、淵武",
-            "weapons": "灼霜",
-            "rerun_characters": [
-              "緋雪"
-            ],
-            "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/rkuspp0ysri795p4xj-1796096398879.jpg",
-            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
-            "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
-            "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/a2ndye0e3meusx05vd-1796096423669.jpg"
-          }
-        ],
-        "special_banners": [
-          {
-            "label": "憶旅迴響Ⅱ · 自選復刻",
-            "characters": "椿、洛可可、菲比、布蘭特",
-            "start": "2026-11-12 11:00",
-            "end": "2026-12-21 11:59",
-            "status": "3.8 版本更新後開放；同時只能指定一名五星共鳴者，可更換目標",
-            "source": "https://www.taptap.cn/moment/869531543377282130",
-            "rerun_characters": [
-              "椿",
-              "洛可可",
-              "菲比",
-              "布蘭特"
-            ],
-            "timing_source": "https://bannerhistory.app/tw/wuwa-pickup-history",
-            "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/37/144940-37-215ed2710928e02d191a5ceb73ea2ad2-1920x1080.jpg",
-            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000037.000144940.html"
-          },
-          {
-            "label": "迴響鑄憶Ⅱ · 武器憶旅喚取",
-            "pool_type": "equipment",
-            "characters": "五星武器自選",
-            "weapons": "裁春、悲喜劇、和光回唱、不滅航路",
-            "four_star": "不歸孤軍、奇幻變奏、今州守望",
-            "start": "2026-11-12（3.8 版本更新後）",
-            "end": "2026-12-21 11:59",
-            "source": "https://www.taptap.cn/moment/869533055302241698",
-            "status": "同時只能指定一把五星武器，可更換目標",
-            "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/37/144940-37-14ded88e2b902ed628884b9ab6774ced-1920x1080.jpg",
-            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000037.000144940.html"
-          }
-        ],
-        "next": "4.0「歸於暮鄉的舊痂」",
-        "date": "2026-12-22",
-        "status": "年度篇章「永明的燼焰」首章 2026/12/22 更新。預定 04:00–11:00 維護，實際開服待公告。第一期角色／武器至 2027/01/14 09:59，第二期自 2027/01/14 10:00 至 2027/02/01 11:59（亞洲服）。聯動兩組角色及武器同至 2027/02/01 11:59。PC、Android、iOS 預下載已開放。",
-        "next_phases": [
           {
             "label": "沉溺猩紅夜色",
             "characters": "安娜",
@@ -1864,8 +1779,8 @@
             "start": "2026-12-22（版本更新後）",
             "end": "2027-01-14 09:59",
             "weapons": "永遠的啟明星",
-            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
-            "status": "官方版本圖文確認亞洲服時段；首期確切開池時刻待公告。 暫用同角色官方圖，獨立招募海報待補。",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010",
+            "status": "亞洲服，4.0 版本更新後開放，確切時分待公布。背景採當期官方喚取海報。",
             "rerun_characters": [
               "愛彌斯"
             ],
@@ -1877,11 +1792,14 @@
                 "name": "永遠的啟明星",
                 "start": "2026-12-22（版本更新後）",
                 "end": "2027-01-14 09:59",
-                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024"
+                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010",
+                "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797523200000/csyvcbrhq1lcnxn0ru-1797598914241.jpg",
+                "four_star": "異響空靈、不歸孤軍、今州守望"
               }
             ],
-            "banner_image": "https://wutheringwaves.kurogames.com/static4.0/assets/aimisi-8ad56dae.webp",
-            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main#role"
+            "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797523200000/5q3dt3mqnzen59oj6s-1797598829165.jpg",
+            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010",
+            "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010"
           },
           {
             "label": "縱使星光於無窮遠",
@@ -1890,8 +1808,8 @@
             "start": "2026-12-22（版本更新後）",
             "end": "2027-01-14 09:59",
             "weapons": "宙算儀軌",
-            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
-            "status": "官方版本圖文確認亞洲服時段；首期確切開池時刻待公告。 暫用同角色官方圖，獨立招募海報待補。",
+            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010",
+            "status": "亞洲服，4.0 版本更新後開放，確切時分待公布。背景採當期官方喚取海報。",
             "rerun_characters": [
               "莫寧"
             ],
@@ -1903,11 +1821,14 @@
                 "name": "宙算儀軌",
                 "start": "2026-12-22（版本更新後）",
                 "end": "2027-01-14 09:59",
-                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024"
+                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010",
+                "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797523200000/dzt1c8cbrjb5yrvtnv-1797598979357.jpg",
+                "four_star": "異響空靈、不歸孤軍、今州守望"
               }
             ],
-            "banner_image": "https://wutheringwaves.kurogames.com/static4.0/assets/moning-b4fbd1f2.webp",
-            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main#role"
+            "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797523200000/ukydy4hhkkx8g1ew8o-1797598865849.jpg",
+            "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010",
+            "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010"
           },
           {
             "label": "沙與淚的晨曲",
@@ -2042,13 +1963,29 @@
             "banner_image_source": "https://www.youtube.com/watch?v=I9jh84dADfo"
           }
         ],
-        "preview_date": "2026-12-11 19:00",
-        "preview_url": "https://www.youtube.com/watch?v=G0xsBkBawdk",
-        "next_version_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
-        "next_version_maintenance_start": "2026-12-22T04:00:00+08:00",
-        "next_version_maintenance_end": "2026-12-22T11:00:00+08:00",
-        "next_version_maintenance_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5915",
-        "preview_source": "https://www.youtube.com/watch?v=G0xsBkBawdk",
+        "special_banners": [],
+        "next": "待官方公布",
+        "date": null,
+        "status": "待官方公布",
+        "next_phases": [],
+        "preview_date": null,
+        "preview_url": null,
+        "next_version_source": null,
+        "next_version_maintenance_start": null,
+        "next_version_maintenance_end": null,
+        "next_version_maintenance_source": null,
+        "preview_source": null,
+        "next_version_start": null,
+        "next_version_end": null,
+        "next_version_confirmed_open_at": null,
+        "next_version_confirmed_open_date": null,
+        "next_version_open_source": null,
+        "version_handoff": {
+          "start": "2026-12-22T04:00:00+08:00",
+          "maintenance_end": "2026-12-22T11:00:00+08:00",
+          "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5915",
+          "status": "維護中，卡池預定維護後開放"
+        },
         "pending_pool_ends": []
       },
       "upcoming_preview": {
@@ -2104,39 +2041,60 @@
         "special_banners": [],
         "next": "1.6「緋願的終幕曲」",
         "date": "2026-12-23",
-        "status": "台港澳 1.5 於 2026/12/15 14:00 線上更新，修正及最佳化 Exe 和「鋪滿全城」活動。1.6 仍排定 2026/12/23 登場，維護、開服及各池確切時刻待公告。",
+        "status": "台港澳 1.6 預定 2026/12/23 06:00–11:00 改版維護，實際開服待公告。PC 預下載 2026/12/21 18:00 至 2026/12/23 05:59。首期角色及弧盤更新後開放，至 2027/01/13 05:59。",
         "next_phases": [
           {
             "label": "上半・流形理論",
             "characters": "妮夏",
-            "weapons": "EG=Q#",
-            "start": "2026-12-23（時刻待公布）",
-            "end": "2027-01-13（時刻待公布）",
-            "source": "https://www.youtube.com/watch?v=mrWwDQDJknA&t=1730s",
-            "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
-            "status": "台港澳官方確認 2026/12/23 登場，開收池時分待公布。暫用同角色官方立繪，當期招募海報待補。",
+            "weapons": "e8=Q#",
+            "start": "2026-12-23（版本更新後）",
+            "end": "2027-01-13 05:59",
+            "source": "https://www.youtube.com/post/Ugkx0MxJHbQVOKU-L6H7_cql0p8MfRpRgH83",
+            "weapon_source": "https://www.youtube.com/post/UgkxbxnMIZpV8dyMH0GSlb--p9jMJS1wQczp",
+            "status": "台港澳官方時程，確切開池時分待公布。背景採當期官方棋盤海報。",
             "rerun_characters": [],
             "new_characters": [
               "妮夏"
             ],
-            "banner_image": "https://yt3.ggpht.com/NL6A0nmlnFZUhUH4YvbSrCzsBZ6eOlwpclSahYjspq04PgoNUcaP4aDW3xJooNTmMtb7d4AjVyj_rA=s1920",
-            "banner_image_source": "https://www.youtube.com/post/UgkxhxQXvT2vJ3tr3DssN0dR0rFnZvcc112s"
+            "banner_image": "https://yt3.ggpht.com/B2O2B8QCSavl0Wvmyq04o0b5shjnn4qs56nd5UfpimtCcLw-RrJFQqBZqudLLUH89wc5seV5nuZ6J9A=s1080-c-fcrop64=1,00000000ffffffff-nd-v1",
+            "banner_image_source": "https://www.youtube.com/post/Ugkx0MxJHbQVOKU-L6H7_cql0p8MfRpRgH83",
+            "server": "台港澳",
+            "weapon_pools": [
+              {
+                "pool": "終局特刊",
+                "name": "e8=Q#",
+                "start": "2026-12-23（版本更新後）",
+                "end": "2027-01-13 05:59",
+                "source": "https://www.youtube.com/post/UgkxbxnMIZpV8dyMH0GSlb--p9jMJS1wQczp"
+              }
+            ],
+            "four_star": "薄荷、埃德嘉、阿德勒"
           },
           {
             "label": "上半・生命線",
             "characters": "伊洛伊",
             "weapons": "錯誤的門",
-            "start": "2026-12-23（時刻待公布）",
-            "end": "2027-01-13（時刻待公布）",
-            "source": "https://www.youtube.com/watch?v=mrWwDQDJknA&t=1730s",
-            "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
-            "status": "台港澳前瞻已列日期；確切開收池時刻待公布。暫用同角色官方實機畫面，當期海報待補。",
+            "start": "2026-12-23（版本更新後）",
+            "end": "2027-01-13 05:59",
+            "source": "https://www.youtube.com/post/UgkxqTsV4f7T5OCbatUrj_-q44WdPNQvA9AO",
+            "weapon_source": "https://www.youtube.com/post/UgkxqTsV4f7T5OCbatUrj_-q44WdPNQvA9AO",
+            "status": "台港澳官方時程，確切開池時分待公布。背景採當期官方棋盤海報。",
             "rerun_characters": [
               "伊洛伊"
             ],
             "new_characters": [],
-            "banner_image": "https://i.ytimg.com/vi/B23mEGfMo5c/maxresdefault.jpg",
-            "banner_image_source": "https://www.youtube.com/watch?v=B23mEGfMo5c"
+            "banner_image": "https://yt3.ggpht.com/qLFWOBc1Zx6m1HhPrssO-9scET79F3BCoRTuUPyVqfSRIcU4uxxB2pa9fUWXJhhvHsEx2n6bVGslwA=s1080-c-fcrop64=1,00000000ffffffff-nd-v1",
+            "banner_image_source": "https://www.youtube.com/post/UgkxqTsV4f7T5OCbatUrj_-q44WdPNQvA9AO",
+            "server": "台港澳",
+            "weapon_pools": [
+              {
+                "pool": "啟門特刊",
+                "name": "錯誤的門",
+                "start": "2026-12-23（版本更新後）",
+                "end": "2027-01-13 05:59",
+                "source": "https://www.youtube.com/post/UgkxqTsV4f7T5OCbatUrj_-q44WdPNQvA9AO"
+              }
+            ]
           },
           {
             "label": "下半・人偶的悖論",
@@ -2171,7 +2129,10 @@
         ],
         "preview_date": "2026-12-09 19:30",
         "preview_url": "https://www.youtube.com/watch?v=mrWwDQDJknA",
-        "next_version_source": "https://www.youtube.com/watch?v=sxpUc6i8R0o",
+        "next_version_source": "https://www.youtube.com/post/UgkxM4pnZkOZDp94IKSSCCv3pIsXRjLbUjsf",
+        "next_version_maintenance_start": "2026-12-23T06:00:00+08:00",
+        "next_version_maintenance_end": "2026-12-23T11:00:00+08:00",
+        "next_version_maintenance_source": "https://www.youtube.com/post/UgkxM4pnZkOZDp94IKSSCCv3pIsXRjLbUjsf",
         "preview_source": "https://www.youtube.com/watch?v=mrWwDQDJknA",
         "pending_pool_ends": []
       },
@@ -2622,6 +2583,87 @@
           ],
           "is_rerun_banner": true,
           "timing_source": "https://bannerhistory.app/tw/wuwa-pickup-history"
+        },
+        {
+          "label": "牽翎祈萬聲",
+          "characters": "秧秧·玄翎",
+          "start": "2026-12-03 10:00",
+          "end": "2026-12-21T11:59:59+08:00",
+          "status": "3.8 第二期復刻",
+          "source": "https://www.taptap.cn/moment/877148541405888579",
+          "four_star": "丹瑾、白芷、淵武",
+          "weapons": "天之蒼蒼",
+          "rerun_characters": [
+            "秧秧·玄翎"
+          ],
+          "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/ff6kdjk9kpqfw1ymjy-1796096246812.jpg",
+          "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
+          "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
+          "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/jxz90h44y4ote01qz8-1796096277148.jpg"
+        },
+        {
+          "label": "斟雨祝荷風",
+          "characters": "穗穗",
+          "start": "2026-12-03 10:00",
+          "end": "2026-12-21T11:59:59+08:00",
+          "status": "3.8 第二期復刻",
+          "source": "https://www.taptap.cn/moment/877148541405888579",
+          "four_star": "丹瑾、白芷、淵武",
+          "weapons": "棲霞飲露",
+          "rerun_characters": [
+            "穗穗"
+          ],
+          "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/f8ygjo8wyajumwpvd4-1796096342036.jpg",
+          "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
+          "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
+          "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/3yuiq81zda393p63b8-1796096370659.jpg"
+        },
+        {
+          "label": "雪色所映千般未來",
+          "characters": "緋雪",
+          "start": "2026-12-03 10:00",
+          "end": "2026-12-21T11:59:59+08:00",
+          "status": "3.8 第二期復刻",
+          "source": "https://www.taptap.cn/moment/877148541405888579",
+          "four_star": "丹瑾、白芷、淵武",
+          "weapons": "灼霜",
+          "rerun_characters": [
+            "緋雪"
+          ],
+          "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/rkuspp0ysri795p4xj-1796096398879.jpg",
+          "banner_image_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
+          "weapon_source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850",
+          "weapon_banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1796054400000/a2ndye0e3meusx05vd-1796096423669.jpg"
+        },
+        {
+          "label": "憶旅迴響Ⅱ · 自選復刻",
+          "characters": "椿、洛可可、菲比、布蘭特",
+          "start": "2026-11-12 11:00",
+          "end": "2026-12-21T11:59:59+08:00",
+          "status": "3.8 版本更新後開放；同時只能指定一名五星共鳴者，可更換目標",
+          "source": "https://www.taptap.cn/moment/869531543377282130",
+          "rerun_characters": [
+            "椿",
+            "洛可可",
+            "菲比",
+            "布蘭特"
+          ],
+          "timing_source": "https://bannerhistory.app/tw/wuwa-pickup-history",
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/37/144940-37-215ed2710928e02d191a5ceb73ea2ad2-1920x1080.jpg",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000037.000144940.html"
+        },
+        {
+          "label": "迴響鑄憶Ⅱ · 武器憶旅喚取",
+          "pool_type": "equipment",
+          "characters": "五星武器自選",
+          "weapons": "裁春、悲喜劇、和光回唱、不滅航路",
+          "four_star": "不歸孤軍、奇幻變奏、今州守望",
+          "start": "2026-11-12（3.8 版本更新後）",
+          "end": "2026-12-21T11:59:59+08:00",
+          "source": "https://www.taptap.cn/moment/869533055302241698",
+          "status": "同時只能指定一把五星武器，可更換目標",
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/37/144940-37-14ded88e2b902ed628884b9ab6774ced-1920x1080.jpg",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000037.000144940.html"
         }
       ],
       "partial_lifecycle": true
