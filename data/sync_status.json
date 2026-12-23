@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T01:55:58.812305+00:00",
+  "checked_at": "2026-12-23T01:04:40.885109+00:00",
   "games": {
     "genshin": {
       "accepted": 20,
@@ -11,7 +11,7 @@
       "accepted": 20,
       "rejected": 0,
       "article_errors": [],
-      "latest_url": "https://www.hoyolab.com/article/47893861?lang=zh-tw"
+      "latest_url": "https://www.hoyolab.com/article/47911800?lang=zh-tw"
     },
     "zzz": {
       "accepted": 20,
@@ -23,6 +23,6 @@
   "errors": [],
   "endfield": {
     "status": "ok",
-    "checked_at": "2026-12-22T01:56:31.086114+00:00"
+    "checked_at": "2026-12-23T01:05:06.986920+00:00"
   }
 }

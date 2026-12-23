@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T01:56:31.861021+00:00",
+  "updated_at": "2026-12-23T01:05:07.760388+00:00",
   "games": [
     {
       "id": "genshin",
@@ -457,106 +457,67 @@
         "title": "4.7版本「此刻，將群星付之一笑」版本更新說明"
       },
       "public_lifecycle": {
-        "current": "4.7",
-        "version_start": "2026-11-11",
-        "version_end": "2026-12-23T06:00:00+08:00",
-        "source": "https://www.taptap.cn/moment/868905398936014841?group_id=311675",
-        "source_status": "4.7 上下半角色與版本日期經 HoYoverse 發行商新聞稿核對；卡池精確時間參考活動公告轉載",
+        "current": "4.8",
+        "version_start": null,
+        "version_end": "2027-02-01T06:00:00+08:00",
+        "source": "https://www.hoyolab.com/article/47911800?lang=zh-tw",
+        "source_status": "改版維護開始",
         "phases": [
           {
-            "label": "特殊跨期招募",
-            "characters": "星神★阿哈",
-            "start": "2026-11-11",
-            "end": "2026-12-22 15:00",
-            "status": "已核對 4.7 第二期官方公告，阿哈跨期招募",
-            "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
-            "four_star": "艾絲妲、玲可、馭空",
-            "weapons": "當第一聲「阿哈」響起",
-            "banner_image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d774b55c60afdcac3daa39302b0a5b9a_9121212200965667743.png",
-            "banner_image_source": "https://www.hoyolab.com/article/47618004?lang=zh-tw"
-          },
-          {
-            "label": "4.7 下半復刻",
-            "characters": "黃泉",
-            "start": "2026-12-02T12:00:00+08:00",
-            "end": "2026-12-22T15:00:00+08:00",
-            "weapons": "行於流逝的岸",
-            "four_star": "艾絲妲、玲可、馭空",
-            "rerun_characters": [
-              "黃泉"
-            ],
-            "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
-            "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/474/96124-474-f65e0766f9025da3603aa12ea1f9732c-1920x1080.png",
-            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000474.000096124.html",
-            "status": "背景為日本官方發布的 4.7 第二期招募海報"
-          },
-          {
-            "label": "4.7 下半復刻",
-            "characters": "丹恆・飲月",
-            "start": "2026-12-02T12:00:00+08:00",
-            "end": "2026-12-22T15:00:00+08:00",
-            "weapons": "比陽光更明亮的",
-            "four_star": "艾絲妲、玲可、馭空",
-            "rerun_characters": [
-              "丹恆・飲月"
-            ],
-            "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
-            "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/474/96124-474-be3359507d7ee41330bda9c8314127da-1920x1080.png",
-            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000474.000096124.html",
-            "status": "背景為日本官方發布的 4.7 第二期招募海報"
-          },
-          {
-            "label": "4.7 下半復刻",
-            "characters": "景元",
-            "start": "2026-12-02T12:00:00+08:00",
-            "end": "2026-12-22T15:00:00+08:00",
-            "weapons": "拂曉之前",
-            "four_star": "艾絲妲、玲可、馭空",
-            "rerun_characters": [
-              "景元"
-            ],
-            "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
-            "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/474/96124-474-736b772c822a5bfb08b1aafb26e056b5-1920x1080.png",
-            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000474.000096124.html",
-            "status": "背景為日本官方發布的 4.7 第二期招募海報"
-          }
-        ],
-        "special_banners": [],
-        "next": "4.8",
-        "date": "2026-12-23",
-        "status": "「來自膠捲的旅客」官方預告 2026/12/23 上線，與《絕區零》聯動。12/23 06:00 開始維護，預計約 5 小時，實際開服待公告。12/21 14:00 已開放預下載。官方速覽已確認各期角色與光錐躍遷收池時刻；下半 2027/01/13 12:00 開放（亞洲服）。4.8 聯動動畫「戲劇之王」已公開。",
-        "next_phases": [
-          {
-            "label": "4.8 聯動限定躍遷",
+            "label": "深海勿擾",
             "characters": "艾蓮",
             "pool_type": "recruitment",
             "start": "2026-12-23（版本更新後）",
             "end": "2027-02-01T03:59:00+08:00",
-            "source": "https://www.hoyolab.com/article/47867192?lang=zh-tw",
-            "status": "官方速覽已確認收池；開放時間依官方相對描述。沿用同角色官方宣傳圖，招募海報待補。",
+            "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
+            "status": "官方第一期躍遷公告確認，維護後開放；確切開池時分待公告。背景採相符官方角色圖。",
             "weapons": "雨天請勿排班",
             "new_characters": [
               "艾蓮"
             ],
             "banner_image": "https://yt3.ggpht.com/xHpGDm9g__-Hni81sKIFxVOyx8v1McqMrH6mek8tfgQef1spZrqefATnxy1HIUTETWAxyuSPxxKmhg=s1800-c-fcrop64=1,00000000ffffffff-nd-v1",
             "banner_image_source": "https://www.youtube.com/post/UgkxUiirFbPU0opeIb4Z0tjC0F7yrmRN8I7-",
-            "server": "亞洲服"
+            "server": "亞洲服",
+            "weapon_source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
+            "four_star": "娜塔莎、佩拉、寒鴉",
+            "weapon_pools": [
+              {
+                "pool": "流光定影・雨天請勿排班",
+                "name": "雨天請勿排班",
+                "start": "2026-12-23（版本更新後）",
+                "end": "2027-02-01T03:59:00+08:00",
+                "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
+                "four_star": "別讓世界靜下來、決心如汗珠般閃耀、兩個人的演唱會"
+              }
+            ]
           },
           {
-            "label": "4.8 聯動限定躍遷",
+            "label": "芳華絕耀",
             "characters": "耀嘉音",
             "pool_type": "recruitment",
             "start": "2026-12-23（版本更新後）",
             "end": "2027-02-01T03:59:00+08:00",
-            "source": "https://www.hoyolab.com/article/47867192?lang=zh-tw",
-            "status": "官方速覽已確認收池；開放時間依官方相對描述。沿用同角色官方宣傳圖，招募海報待補。",
+            "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
+            "status": "官方第一期躍遷公告確認，維護後開放；確切開池時分待公告。背景採相符官方角色圖。",
             "weapons": "閃亮如她",
             "new_characters": [
               "耀嘉音"
             ],
             "banner_image": "https://yt3.ggpht.com/yTQ3fhz1qqNb6el7skGcYsASHnK33Vqgx-RDa4Mf09VG_RfSZG0nXpMmsLQ_VVxiQ3NB4JYWEnZA=s1800-c-fcrop64=1,00000000ffffffff-nd-v1",
             "banner_image_source": "https://www.youtube.com/post/UgkxIkze7D5hpCB0sbFXJATpFlgy3Ysk92UA",
-            "server": "亞洲服"
+            "server": "亞洲服",
+            "weapon_source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
+            "four_star": "娜塔莎、佩拉、寒鴉",
+            "weapon_pools": [
+              {
+                "pool": "流光定影・閃亮如她",
+                "name": "閃亮如她",
+                "start": "2026-12-23（版本更新後）",
+                "end": "2027-02-01T03:59:00+08:00",
+                "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
+                "four_star": "別讓世界靜下來、決心如汗珠般閃耀、兩個人的演唱會"
+              }
+            ]
           },
           {
             "label": "4.8 登入免費領取",
@@ -571,20 +532,32 @@
             "banner_image_source": "https://www.youtube.com/post/UgkxIkze7D5hpCB0sbFXJATpFlgy3Ysk92UA"
           },
           {
-            "label": "4.8 上半復刻",
+            "label": "晴音和鳴",
             "characters": "知更鳥・晴歌",
             "pool_type": "recruitment",
             "start": "2026-12-23（版本更新後）",
             "end": "2027-01-13T11:59:00+08:00",
-            "source": "https://www.hoyolab.com/article/47867192?lang=zh-tw",
-            "status": "官方速覽已確認收池；開放時間依官方相對描述。沿用同角色官方 PV 封面，招募海報待補。",
+            "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
+            "status": "官方第一期躍遷公告確認，維護後開放；確切開池時分待公告。背景採相符官方角色圖。",
             "weapons": "你將起身歌唱",
             "rerun_characters": [
               "知更鳥・晴歌"
             ],
             "banner_image": "https://i.ytimg.com/vi/CRITqzEy5JI/maxresdefault.jpg",
             "banner_image_source": "https://www.youtube.com/watch?v=CRITqzEy5JI",
-            "server": "亞洲服"
+            "server": "亞洲服",
+            "weapon_source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
+            "four_star": "娜塔莎、佩拉、寒鴉",
+            "weapon_pools": [
+              {
+                "pool": "溯洄憶象・你將起身歌唱",
+                "name": "你將起身歌唱",
+                "start": "2026-12-23（版本更新後）",
+                "end": "2027-01-13T11:59:00+08:00",
+                "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
+                "four_star": "別讓世界靜下來、決心如汗珠般閃耀、兩個人的演唱會"
+              }
+            ]
           },
           {
             "label": "4.8 下半復刻",
@@ -603,14 +576,32 @@
             "server": "亞洲服"
           }
         ],
-        "preview_date": "2026-12-11 19:30",
-        "preview_url": "https://www.youtube.com/watch?v=AaW6XK_tETg",
-        "next_version_source": "https://www.hoyolab.com/article/47893861?lang=zh-tw",
-        "next_version_maintenance_start": "2026-12-23T06:00:00+08:00",
-        "next_version_maintenance_end": "2026-12-23T11:00:00+08:00",
-        "next_version_maintenance_source": "https://www.hoyolab.com/article/47893861?lang=zh-tw",
-        "preview_source": "https://www.youtube.com/watch?v=AaW6XK_tETg",
-        "pending_pool_ends": []
+        "special_banners": [],
+        "next": "待官方公布",
+        "date": null,
+        "status": "待官方公布",
+        "next_phases": [],
+        "preview_date": null,
+        "preview_url": null,
+        "next_version_source": null,
+        "next_version_end": null,
+        "next_version_maintenance_start": null,
+        "next_version_maintenance_end": null,
+        "next_version_maintenance_source": null,
+        "preview_source": null,
+        "next_version_start": null,
+        "next_version_confirmed_open_at": null,
+        "next_version_confirmed_open_date": null,
+        "next_version_open_source": null,
+        "version_handoff": {
+          "start": "2026-12-23T06:00:00+08:00",
+          "maintenance_end": "2026-12-23T11:00:00+08:00",
+          "source": "https://www.hoyolab.com/article/47893861?lang=zh-tw",
+          "status": "維護中，卡池預定維護後開放"
+        },
+        "pending_pool_ends": [
+          "耀嘉音"
+        ]
       }
     },
     {
@@ -1230,15 +1221,18 @@
             "characters": "青雲道士奧爾施塔因",
             "start": "2026-12-24 08:00",
             "end": "2026-12-31（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAE87W4AB47K8Z24Q8XZBSVK",
             "rerun_characters": [
               "青雲道士奧爾施塔因"
             ],
-            "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
+            "status": "12/24 08:00 無維護更新後開池，至 12/31 維護前。採當期公告的同服裝立繪，招募橫幅待補。",
             "weapons": "貝魯姆盧克斯",
-            "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Olstein?costume=2",
-            "banner_image": "https://image-bd2db.souseha.com/characters-large/Olstein_2_large.webp",
-            "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAE87W4AB47K8Z24Q8XZBSVK",
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAE2HFSSK2NS6KGCP5N46Q5S/%EC%98%AC%EC%8A%88%ED%83%80%EC%9D%B8_%EC%B2%AD%EC%9A%B4%EC%9D%98%20%EB%8F%84%EC%82%AC.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAE87W4AB47K8Z24Q8XZBSVK",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAE87W4AB47K8Z24Q8XZBSVK",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAE87W4AB47K8Z24Q8XZBSVK",
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAE2HFQ3TP1YWHEYQ894D0T9/%EC%98%AC%EC%8A%88%ED%83%80%EC%9D%B8.png"
           },
           {
             "label": "新服裝",
@@ -1741,7 +1735,7 @@
       "id": "wuwa",
       "public_lifecycle": {
         "current": "4.0「歸於暮鄉的舊痂」",
-        "version_start": null,
+        "version_start": "2026-12-22（官方確認已開放）",
         "version_end": null,
         "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
         "source_status": "改版維護開始",
@@ -1753,13 +1747,13 @@
             "start": "2026-12-22（版本更新後）",
             "end": "2027-01-14 09:59",
             "weapons": "魘欲",
-            "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024",
-            "status": "官方版本圖文確認亞洲服時段；首期確切開池時刻待公告。 暫用同角色官方圖，獨立招募海報待補。",
+            "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/6027",
+            "status": "亞洲服 4.0 更新後開放。背景採當期官方喚取橫幅。",
             "new_characters": [
               "安娜"
             ],
-            "banner_image": "https://prcdn.freetls.fastly.net/release_image/144940/39/144940-39-4085286b1c20b8bfe4bb99f4b8ef7c73-3840x2160.jpg",
-            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000039.000144940.html",
+            "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/i39eflvq869gt2o9zw-1797650360955.jpg",
+            "banner_image_source": "https://wutheringwaves.kurogames.com/en/main/news/detail/6027",
             "server": "亞洲",
             "four_star": "熾霞、莫特斐、燈燈",
             "weapon_pools": [
@@ -1768,9 +1762,12 @@
                 "name": "魘欲",
                 "start": "2026-12-22（版本更新後）",
                 "end": "2027-01-14 09:59",
-                "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6024"
+                "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/6027",
+                "banner_image": "https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/9f2ra1as1tiet4p2cv-1797650442857.jpg",
+                "four_star": "異響空靈、不歸孤軍、今州守望"
               }
-            ]
+            ],
+            "weapon_source": "https://wutheringwaves.kurogames.com/en/main/news/detail/6027"
           },
           {
             "label": "飛星自春天啟航",
@@ -1984,7 +1981,8 @@
           "start": "2026-12-22T04:00:00+08:00",
           "maintenance_end": "2026-12-22T11:00:00+08:00",
           "source": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5915",
-          "status": "維護中，卡池預定維護後開放"
+          "status": "官方確認已開放",
+          "open_source": "https://www.youtube.com/watch?v=Ow2PuWY51Ag"
         },
         "pending_pool_ends": []
       },
@@ -1998,51 +1996,12 @@
     {
       "id": "nte",
       "public_lifecycle": {
-        "current": "1.5",
-        "version_start": "2026-11-11",
+        "current": "1.6「緋願的終幕曲」",
+        "version_start": "2026-12-23（官方確認已開放）",
         "version_end": null,
-        "source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html",
-        "source_status": "台港澳 1.5 官方更新公告確認版本日期、上半卡池與 12/2 05:59 結束時間；下半開始時間依官方排程，細節待公告",
+        "source": "https://www.youtube.com/post/UgkxDseo5YCAzTClPJVn1s8UfCD_xoOqIdSb",
+        "source_status": "改版維護開始",
         "phases": [
-          {
-            "label": "離線的算式",
-            "characters": "Exe",
-            "start": "2026-12-02（維護更新後）",
-            "end": "2026-12-23 05:59",
-            "status": "已開放，實際開池時刻待公布；Exe 時裝「藍雪」可從棋盤或讀數禮遇取得。",
-            "source": "https://x.com/NTE_ZH/status/2127221079248974156",
-            "rerun_characters": [],
-            "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
-            "four_star": "哈尼婭、海月、翳",
-            "weapons": "虛線彼方",
-            "weapon_source": "https://x.com/NTE_ZH/status/2127224848262844861",
-            "banner_image": "https://pbs.twimg.com/media/HYHptmTbMAEVsXr.jpg",
-            "banner_source": "https://x.com/NTE_ZH/status/2127221079248974156",
-            "launch_source": "https://x.com/NTE_ZH/status/2127944899597398338"
-          },
-          {
-            "label": "無歸路",
-            "characters": "卡厄斯",
-            "start": "2026-12-02（維護更新後）",
-            "end": "2026-12-23 05:59",
-            "weapons": "眾人追尋之物",
-            "source": "https://x.com/NTE_ZH/status/2127251272038551796",
-            "rerun_characters": [
-              "卡厄斯"
-            ],
-            "status": "同池 A 級：哈尼婭、海月、翳。棋盤及沉霧禮遇可取得卡厄斯時裝「放晴日」。",
-            "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
-            "four_star": "哈尼婭、海月、翳",
-            "details_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
-            "banner_image": "https://pbs.twimg.com/media/HYHxNO1awAABoN9.jpg",
-            "banner_source": "https://x.com/NTE_ZH/status/2127251272038551796"
-          }
-        ],
-        "special_banners": [],
-        "next": "1.6「緋願的終幕曲」",
-        "date": "2026-12-23",
-        "status": "台港澳 1.6 預定 2026/12/23 06:00–11:00 改版維護，實際開服待公告。PC 預下載 2026/12/21 18:00 至 2026/12/23 05:59。首期角色及弧盤更新後開放，至 2027/01/13 05:59。",
-        "next_phases": [
           {
             "label": "上半・流形理論",
             "characters": "妮夏",
@@ -2125,16 +2084,48 @@
             "new_characters": [],
             "banner_image": "https://i.ytimg.com/vi/ibXDBgVcuoQ/maxresdefault.jpg",
             "banner_image_source": "https://www.youtube.com/watch?v=ibXDBgVcuoQ"
+          },
+          {
+            "label": "露營環遊記",
+            "pool_type": "cosmetic",
+            "characters": "OFFLINE、奇跡花車",
+            "start": "2026-12-23（版本更新後）",
+            "end": "2027-02-03 05:59",
+            "server": "台港澳",
+            "source": "https://www.youtube.com/post/Ugkx2_IobPYnGzCBYuI6-o-2EB6w4kuNMCc_",
+            "banner_image": "https://yt3.ggpht.com/Sd6KFTcme2RCmfOomVzA4WZZyA9H16xcuyq711PVBWqq_QhlpPoHpbI3TH4K-5gQA0uXI4h5f8qz=s1080-c-fcrop64=1,00000000ffffffff-nd-v1",
+            "banner_image_source": "https://www.youtube.com/post/Ugkx2_IobPYnGzCBYuI6-o-2EB6w4kuNMCc_",
+            "status": "限時盲盒可用方斯或環石抽取，最多 15 次。"
           }
         ],
-        "preview_date": "2026-12-09 19:30",
-        "preview_url": "https://www.youtube.com/watch?v=mrWwDQDJknA",
-        "next_version_source": "https://www.youtube.com/post/UgkxM4pnZkOZDp94IKSSCCv3pIsXRjLbUjsf",
-        "next_version_maintenance_start": "2026-12-23T06:00:00+08:00",
-        "next_version_maintenance_end": "2026-12-23T11:00:00+08:00",
-        "next_version_maintenance_source": "https://www.youtube.com/post/UgkxM4pnZkOZDp94IKSSCCv3pIsXRjLbUjsf",
-        "preview_source": "https://www.youtube.com/watch?v=mrWwDQDJknA",
-        "pending_pool_ends": []
+        "special_banners": [],
+        "next": "待官方公布",
+        "date": null,
+        "status": "待官方公布",
+        "next_phases": [],
+        "preview_date": null,
+        "preview_url": null,
+        "next_version_source": null,
+        "next_version_confirmed_open_date": null,
+        "next_version_open_source": null,
+        "next_version_maintenance_start": null,
+        "next_version_maintenance_end": null,
+        "next_version_maintenance_source": null,
+        "preview_source": null,
+        "next_version_start": null,
+        "next_version_end": null,
+        "next_version_confirmed_open_at": null,
+        "version_handoff": {
+          "start": "2026-12-23T06:00:00+08:00",
+          "maintenance_end": "2026-12-23T11:00:00+08:00",
+          "source": "https://www.youtube.com/post/UgkxM4pnZkOZDp94IKSSCCv3pIsXRjLbUjsf",
+          "status": "官方確認已開放",
+          "open_source": "https://www.youtube.com/post/Ugkx35By-m-12X_bnkhsgSofcb7T_ur-IG5p"
+        },
+        "pending_pool_ends": [
+          "繪莉",
+          "殘虹"
+        ]
       },
       "upcoming_preview": {
         "version": "1.6",
@@ -2548,6 +2539,63 @@
             "爻光"
           ],
           "is_rerun_banner": true
+        },
+        {
+          "label": "特殊跨期招募",
+          "characters": "星神★阿哈",
+          "start": "2026-11-11",
+          "end": "2026-12-22T15:00:59+08:00",
+          "status": "已核對 4.7 第二期官方公告，阿哈跨期招募",
+          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
+          "four_star": "艾絲妲、玲可、馭空",
+          "weapons": "當第一聲「阿哈」響起",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/d774b55c60afdcac3daa39302b0a5b9a_9121212200965667743.png",
+          "banner_image_source": "https://www.hoyolab.com/article/47618004?lang=zh-tw"
+        },
+        {
+          "label": "4.7 下半復刻",
+          "characters": "黃泉",
+          "start": "2026-12-02T12:00:00+08:00",
+          "end": "2026-12-22T15:00:00+08:00",
+          "weapons": "行於流逝的岸",
+          "four_star": "艾絲妲、玲可、馭空",
+          "rerun_characters": [
+            "黃泉"
+          ],
+          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/474/96124-474-f65e0766f9025da3603aa12ea1f9732c-1920x1080.png",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000474.000096124.html",
+          "status": "背景為日本官方發布的 4.7 第二期招募海報"
+        },
+        {
+          "label": "4.7 下半復刻",
+          "characters": "丹恆・飲月",
+          "start": "2026-12-02T12:00:00+08:00",
+          "end": "2026-12-22T15:00:00+08:00",
+          "weapons": "比陽光更明亮的",
+          "four_star": "艾絲妲、玲可、馭空",
+          "rerun_characters": [
+            "丹恆・飲月"
+          ],
+          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/474/96124-474-be3359507d7ee41330bda9c8314127da-1920x1080.png",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000474.000096124.html",
+          "status": "背景為日本官方發布的 4.7 第二期招募海報"
+        },
+        {
+          "label": "4.7 下半復刻",
+          "characters": "景元",
+          "start": "2026-12-02T12:00:00+08:00",
+          "end": "2026-12-22T15:00:00+08:00",
+          "weapons": "拂曉之前",
+          "four_star": "艾絲妲、玲可、馭空",
+          "rerun_characters": [
+            "景元"
+          ],
+          "source": "https://www.hoyolab.com/article/47618004?lang=zh-tw",
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/474/96124-474-736b772c822a5bfb08b1aafb26e056b5-1920x1080.png",
+          "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000474.000096124.html",
+          "status": "背景為日本官方發布的 4.7 第二期招募海報"
         }
       ],
       "partial_lifecycle": true
@@ -2704,6 +2752,39 @@
           "four_star": "薄荷、埃德嘉、阿德勒",
           "weapons": "穿過胭紅蜃景",
           "weapon_source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html"
+        },
+        {
+          "label": "離線的算式",
+          "characters": "Exe",
+          "start": "2026-12-02（維護更新後）",
+          "end": "2026-12-23T05:59:59+08:00",
+          "status": "已開放，實際開池時刻待公布；Exe 時裝「藍雪」可從棋盤或讀數禮遇取得。",
+          "source": "https://x.com/NTE_ZH/status/2127221079248974156",
+          "rerun_characters": [],
+          "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
+          "four_star": "哈尼婭、海月、翳",
+          "weapons": "虛線彼方",
+          "weapon_source": "https://x.com/NTE_ZH/status/2127224848262844861",
+          "banner_image": "https://pbs.twimg.com/media/HYHptmTbMAEVsXr.jpg",
+          "banner_source": "https://x.com/NTE_ZH/status/2127221079248974156",
+          "launch_source": "https://x.com/NTE_ZH/status/2127944899597398338"
+        },
+        {
+          "label": "無歸路",
+          "characters": "卡厄斯",
+          "start": "2026-12-02（維護更新後）",
+          "end": "2026-12-23T05:59:59+08:00",
+          "weapons": "眾人追尋之物",
+          "source": "https://x.com/NTE_ZH/status/2127251272038551796",
+          "rerun_characters": [
+            "卡厄斯"
+          ],
+          "status": "同池 A 級：哈尼婭、海月、翳。棋盤及沉霧禮遇可取得卡厄斯時裝「放晴日」。",
+          "maintenance_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
+          "four_star": "哈尼婭、海月、翳",
+          "details_source": "https://nte.iwplay.com.tw/news/view/20261201/9d656507.html",
+          "banner_image": "https://pbs.twimg.com/media/HYHxNO1awAABoN9.jpg",
+          "banner_source": "https://x.com/NTE_ZH/status/2127251272038551796"
         }
       ],
       "partial_lifecycle": true
