@@ -747,32 +747,53 @@ function nextUpdateLabel(game, today) {
     ['2026-03-12', '1.1'], ['2026-01-22', '1.0']
   ];
 
+  const endfieldMergedPools = new WeakMap();
+
   function prepareEndfieldHistory() {
     const entries = verifiedHistory.filter(entry => entry.game === 'endfield');
-    const named = new Map(entries.filter(entry => !/^\d+\.\d+$/.test(entry.version))
-      .flatMap(entry => (entry.phases || []).map(pool => [historyPhaseKey(pool), pool])));
+    const named = new Map();
+    const numbered = [];
     for (const entry of entries) {
-      if (!/^\d+\.\d+$/.test(entry.version)) {
-        entry.version_number = endfieldVersions.find(([start]) => entry.date >= start)?.[1];
+      if (/^\d+\.\d+$/.test(entry.version)) {
+        numbered.push(entry);
         continue;
       }
-      // Archive feed and named historical records can contain the same pools.
-      const matches = (entry.phases || []).map(pool => [pool, named.get(historyPhaseKey(pool))]);
-      if (!matches.length || matches.some(([, target]) => !target)) continue;
-      entry.mergedIntoVersion = true;
-      for (const [source, target] of matches) {
+      entry.version_number = endfieldVersions.find(([start]) => entry.date >= start)?.[1];
+      for (const pool of entry.phases || []) {
+        named.set(entry.version_number + '|' + historyPhaseKey(pool), pool);
+      }
+    }
+    for (const entry of numbered) {
+      const merged = new Set();
+      for (const source of entry.phases || []) {
+        const target = named.get(entry.version + '|' + historyPhaseKey(source));
+        if (!target || historyPoolKind(source) !== historyPoolKind(target) ||
+          !compatibleHistoryTime(source.start || source.start_date, target.start || target.start_date, false) ||
+          !compatibleHistoryTime(source.end || source.end_date, target.end || target.end_date, true)) continue;
+        const server = pool => historyNameKey(pool.server || pool.region || '').replace(/伺服器$|服$/, '');
+        if (server(source) && server(target) && server(source) !== server(target)) continue;
         if (source.start) target.start = source.start;
         if (source.end) target.end = source.end;
-        if (!target.banner_image && source.banner_image) target.banner_image = source.banner_image;
-        if (!target.source && source.source) target.source = source.source;
+        if (source.server) target.server ||= source.server;
+        if (source.banner_image) target.banner_image ||= source.banner_image;
+        if (source.source && source.source !== target.source) {
+          target.history_sources = [...new Set([...(target.history_sources || []), target.source, source.source].filter(Boolean))];
+          target.source = source.source;
+        }
+        target.weapon_pools = historicalArmory({ ...target,
+          weapon_pools: [...(target.weapon_pools || []), ...(source.weapon_pools || [])] });
+        merged.add(source);
       }
+      endfieldMergedPools.set(entry, merged);
+      entry.mergedIntoVersion = merged.size > 0 && merged.size === entry.phases.length;
     }
   }
 
   function archivedPools(entry) {
     const groups = new Map();
     const pools = entry.partial_lifecycle ? endedArchivePools(entry) : entry.phases || [];
-    for (const original of pools.filter(isBannerEntry)) {
+    const merged = endfieldMergedPools.get(entry);
+    for (const original of pools.filter(pool => isBannerEntry(pool) && !merged?.has(pool))) {
       const canonical = reviewedHistoryGames.has(entry.game);
       const key = [entry.version, String(displayTime(original.start || original.start_date) || '').slice(0, 10),
         original.five_star || original.characters || ''].join('|');
@@ -847,7 +868,13 @@ function nextUpdateLabel(game, today) {
       const boxes = card.querySelector('.phasehistory');
       if (!boxes) return;
       boxes.replaceChildren();
-      for (const pool of archivedPools(entry)) {
+      const pools = archivedPools(entry);
+      if (pools.length && (entry.game === 'endfield' || reviewedHistoryGames.has(entry.game))) {
+        const names = new Map(pools.flatMap(poolNames).map(name => [historyNameKey(name), name]));
+        const summary = card.querySelector(':scope > p');
+        if (summary && names.size) summary.textContent = [...names.values()].join('、');
+      }
+      for (const pool of pools) {
         const box = document.createElement('div');
         box.className = 'phasebox history-phase illustrated-phase';
         const names = poolNames(pool);
