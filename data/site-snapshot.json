@@ -246,7 +246,7 @@
       ],
       "next": "4.8",
       "date": "2026-12-23",
-      "status": "「來自膠捲的旅客」官方預告 2026/12/23 上線，與《絕區零》聯動。12/23 06:00 開始維護，預計約 5 小時，實際開服待公告。12/21 14:00 已開放預下載。官方速覽已確認各期角色與光錐躍遷收池時刻；下半 2027/01/13 12:00 開放（亞洲服）。4.8 聯動動畫「戲劇之王」已公開。",
+      "status": "「來自膠捲的旅客」官方預告 2026/12/23 上線，與《絕區零》聯動。12/23 06:00 開始維護；11:15 官方貼文確認艾蓮、耀嘉音躍遷已開放，實際開服時分未公布。12/21 14:00 已開放預下載。官方速覽已確認各期角色與光錐躍遷收池時刻；下半 2027/01/13 12:00 開放（亞洲服）。4.8 聯動動畫「戲劇之王」已公開。",
       "current_version_end": "2026-12-23T06:00:00+08:00",
       "current_version_end_source": "https://www.hoyolab.com/article/47394097",
       "version_end": "2026-12-23 06:00",
@@ -262,7 +262,7 @@
           "start": "2026-12-23（版本更新後）",
           "end": "2027-02-01T03:59:00+08:00",
           "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
-          "status": "官方第一期躍遷公告確認，維護後開放；確切開池時分待公告。背景採相符官方角色圖。",
+          "status": "官方第一期躍遷公告確認，已開放；實際開池時分未公布。背景採相符官方角色圖。",
           "weapons": "雨天請勿排班",
           "new_characters": [
             "艾蓮"
@@ -290,7 +290,7 @@
           "start": "2026-12-23（版本更新後）",
           "end": "2027-02-01T03:59:00+08:00",
           "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
-          "status": "官方第一期躍遷公告確認，維護後開放；確切開池時分待公告。背景採相符官方角色圖。",
+          "status": "官方第一期躍遷公告確認，已開放；實際開池時分未公布。背景採相符官方角色圖。",
           "weapons": "閃亮如她",
           "new_characters": [
             "耀嘉音"
@@ -330,7 +330,7 @@
           "start": "2026-12-23（版本更新後）",
           "end": "2027-01-13T11:59:00+08:00",
           "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
-          "status": "官方第一期躍遷公告確認，維護後開放；確切開池時分待公告。背景採相符官方角色圖。",
+          "status": "官方第一期躍遷公告確認，已開放；實際開池時分未公布。背景採相符官方角色圖。",
           "weapons": "你將起身歌唱",
           "rerun_characters": [
             "知更鳥・晴歌"
@@ -368,11 +368,13 @@
           "server": "亞洲服"
         }
       ],
-      "status_source": "https://www.hoyolab.com/article/47881217?lang=zh-tw",
+      "status_source": "https://www.hoyolab.com/article/47913275?lang=zh-tw",
       "next_version_maintenance_start": "2026-12-23T06:00:00+08:00",
       "next_version_maintenance_end": "2026-12-23T11:00:00+08:00",
       "next_version_maintenance_source": "https://www.hoyolab.com/article/47893861?lang=zh-tw",
-      "next_version_end": "2027-02-01T06:00:00+08:00"
+      "next_version_end": "2027-02-01T06:00:00+08:00",
+      "next_version_confirmed_open_at": "2026-12-23T11:15:07+08:00",
+      "next_version_open_source": "https://www.hoyolab.com/article/47913275?lang=zh-tw"
     },
     "zzz": {
       "for_version": "3.3",
@@ -877,7 +879,7 @@
       ],
       "next": "1.6「緋願的終幕曲」",
       "date": "2026-12-23",
-      "status": "台港澳 1.6 預定 2026/12/23 06:00–11:00 改版維護，實際開服待公告。PC 預下載 2026/12/21 18:00 至 2026/12/23 05:59。首期角色及弧盤更新後開放，至 2027/01/13 05:59。",
+      "status": "台港澳 1.6 已於 2026/12/23 維護完成，官方確認可登入。PC 預下載 2026/12/21 18:00 至 2026/12/23 05:59。首期角色及弧盤更新後開放，至 2027/01/13 05:59。",
       "special_banners": [
         {
           "label": "破曉前",
@@ -895,7 +897,7 @@
           "weapon_source": "https://nte.iwplay.com.tw/news/view/20261110/35a0a87c.html"
         }
       ],
-      "status_source": "https://www.youtube.com/post/UgkxYNwWEzj5y5i601Oxb8tk3FhYnbHnNmQU",
+      "status_source": "https://www.youtube.com/post/Ugkx35By-m-12X_bnkhsgSofcb7T_ur-IG5p",
       "next_version_source": "https://www.youtube.com/post/UgkxDseo5YCAzTClPJVn1s8UfCD_xoOqIdSb",
       "preview_date": "2026-12-09 19:30",
       "preview_url": "https://www.youtube.com/watch?v=mrWwDQDJknA",
@@ -962,11 +964,13 @@
           "end": "2027-02-03（時刻待公布）",
           "source": "https://www.youtube.com/watch?v=mrWwDQDJknA&t=1730s",
           "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
-          "status": "台港澳前瞻已列日期；確切開收池時刻待公布。弧盤繁中名稱及當期海報待補。",
+          "status": "台港澳官方日曆已列日期；開收池時刻及弧盤繁中名稱待公布。暫用同造型官方角色立繪，當期招募海報待補。",
           "rerun_characters": [],
           "new_characters": [
             "繪莉"
-          ]
+          ],
+          "banner_image": "https://i.ytimg.com/vi/zQqGZ_ndDI4/maxresdefault.jpg",
+          "banner_image_source": "https://www.youtube.com/shorts/zQqGZ_ndDI4"
         },
         {
           "label": "下半・惑心譎影",
