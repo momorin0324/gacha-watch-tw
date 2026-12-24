@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T01:55:08.193856+00:00",
+  "updated_at": "2026-12-24T01:00:54.011182+00:00",
   "games": [
     {
       "id": "genshin",
@@ -458,7 +458,7 @@
       },
       "public_lifecycle": {
         "current": "4.8",
-        "version_start": null,
+        "version_start": "2026-12-23（官方確認已開放）",
         "version_end": "2027-02-01T06:00:00+08:00",
         "source": "https://www.hoyolab.com/article/47911800?lang=zh-tw",
         "source_status": "改版維護開始",
@@ -470,7 +470,7 @@
             "start": "2026-12-23（版本更新後）",
             "end": "2027-02-01T03:59:00+08:00",
             "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
-            "status": "官方第一期躍遷公告確認，維護後開放；確切開池時分待公告。背景採相符官方角色圖。",
+            "status": "官方第一期躍遷公告確認，已開放；實際開池時分未公布。背景採相符官方角色圖。",
             "weapons": "雨天請勿排班",
             "new_characters": [
               "艾蓮"
@@ -498,7 +498,7 @@
             "start": "2026-12-23（版本更新後）",
             "end": "2027-02-01T03:59:00+08:00",
             "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
-            "status": "官方第一期躍遷公告確認，維護後開放；確切開池時分待公告。背景採相符官方角色圖。",
+            "status": "官方第一期躍遷公告確認，已開放；實際開池時分未公布。背景採相符官方角色圖。",
             "weapons": "閃亮如她",
             "new_characters": [
               "耀嘉音"
@@ -538,7 +538,7 @@
             "start": "2026-12-23（版本更新後）",
             "end": "2027-01-13T11:59:00+08:00",
             "source": "https://www.hoyolab.com/article/47904098?lang=zh-tw",
-            "status": "官方第一期躍遷公告確認，維護後開放；確切開池時分待公告。背景採相符官方角色圖。",
+            "status": "官方第一期躍遷公告確認，已開放；實際開池時分未公布。背景採相符官方角色圖。",
             "weapons": "你將起身歌唱",
             "rerun_characters": [
               "知更鳥・晴歌"
@@ -597,7 +597,8 @@
           "start": "2026-12-23T06:00:00+08:00",
           "maintenance_end": "2026-12-23T11:00:00+08:00",
           "source": "https://www.hoyolab.com/article/47893861?lang=zh-tw",
-          "status": "維護中，卡池預定維護後開放"
+          "status": "官方確認已開放",
+          "open_source": "https://www.hoyolab.com/article/47913275?lang=zh-tw"
         },
         "pending_pool_ends": [
           "耀嘉音"
@@ -1012,17 +1013,6 @@
         "source_status": "官方版本時程",
         "phases": [
           {
-            "label": "鍛砧、行囊與蜜糖",
-            "characters": "小刻",
-            "start": "2026-11-25T12:00:00+08:00",
-            "end": "2026-12-23T11:59:00+08:00",
-            "status": "官方特許尋訪公告；亞洲服 UTC+8",
-            "source": "https://endfield.gryphline.com/zh-tw/news/5204",
-            "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/551eb614bd6ccca9cd9b3b957386c787.png",
-            "rerun_characters": [],
-            "weapons": "甜美交易（武庫申領）"
-          },
-          {
             "label": "緋紅瑰寶",
             "characters": "洛西",
             "start": "2026-12-16T12:00:00+08:00",
@@ -1195,25 +1185,6 @@
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
             "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32QC9HQ4Y8VHRJEHFSTPM/8.png",
-            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA0YB71BSCVH9MBCCTD8SYCA"
-          },
-          {
-            "label": "限定復刻服裝",
-            "characters": "名人兔女郎羅安",
-            "start": "2026-12-17（維護後）",
-            "end": "2026-12-24 07:59",
-            "source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
-            "rerun_characters": [
-              "名人兔女郎羅安"
-            ],
-            "status": "2026/12/17 官方確認可登入，卡池依原公告於維護後開放。暫用同服裝立繪，當期招募橫幅待補。",
-            "weapons": "失落魔法",
-            "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
-            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q065J3MDV0D22KF956G/9.png",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
-            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q0ZKHTBBZDTHKS8SQV7/10.png",
             "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA0YB71BSCVH9MBCCTD8SYCA"
           },
           {
@@ -2063,11 +2034,13 @@
             "end": "2027-02-03（時刻待公布）",
             "source": "https://www.youtube.com/watch?v=mrWwDQDJknA&t=1730s",
             "weapon_source": "https://www.youtube.com/watch?v=347on91Y0GM",
-            "status": "台港澳前瞻已列日期；確切開收池時刻待公布。弧盤繁中名稱及當期海報待補。",
+            "status": "台港澳官方日曆已列日期；開收池時刻及弧盤繁中名稱待公布。暫用同造型官方角色立繪，當期招募海報待補。",
             "rerun_characters": [],
             "new_characters": [
               "繪莉"
-            ]
+            ],
+            "banner_image": "https://i.ytimg.com/vi/zQqGZ_ndDI4/maxresdefault.jpg",
+            "banner_image_source": "https://www.youtube.com/shorts/zQqGZ_ndDI4"
           },
           {
             "label": "下半・惑心譎影",
@@ -2233,16 +2206,6 @@
         "phases": [
           {
             "label": "限時招募",
-            "characters": "布蕾德：聖誕蛋糕",
-            "start": "2026-12-03（維護結束後）",
-            "end": "2026-12-24T03:59:59+08:00",
-            "source": "https://nikke.hotcool.tw/m/News_detail-251",
-            "rerun_characters": [],
-            "banner_image": "https://i.urusai.cc/qSNjs.jpg",
-            "banner_image_source": "https://disp.cc/b/ACG/immD"
-          },
-          {
-            "label": "限時招募",
             "characters": "基里：眼花魯道夫",
             "start": "2026-12-10T04:00:00+08:00",
             "end": "2026-12-31T22:59:59+08:00",
@@ -2250,30 +2213,6 @@
             "rerun_characters": [],
             "banner_image": "https://i.urusai.cc/1ZCrj.jpg",
             "banner_image_source": "https://disp.cc/b/ACG/imn2"
-          },
-          {
-            "label": "限時招募復刻",
-            "characters": "迪塞爾：冬日甜心",
-            "start": "2026-12-03（維護結束後）",
-            "end": "2026-12-24T03:59:59+08:00",
-            "source": "https://nikke.hotcool.tw/m/News_detail-251",
-            "rerun_characters": [
-              "迪塞爾：冬日甜心"
-            ],
-            "banner_image": "https://o.qoo-img.com/storage.qoo-img.com/cimg/note/2025/11/27/7a1b892ea70a3cb5000582a3d3b43c18.jpg",
-            "banner_image_source": "https://m-apps.qoo-app.com/en-US/app-note/7665"
-          },
-          {
-            "label": "限時招募復刻",
-            "characters": "布麗德：靜默軌道",
-            "start": "2026-12-03（維護結束後）",
-            "end": "2026-12-24T03:59:59+08:00",
-            "source": "https://nikke.hotcool.tw/m/News_detail-251",
-            "rerun_characters": [
-              "布麗德：靜默軌道"
-            ],
-            "banner_image": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-f120f14d2f1bda28372c9f4b4a5c040b-1920x1080.jpg",
-            "banner_image_source": "https://gamehack.jp/360620/"
           },
           {
             "label": "限定時裝抽取",
@@ -2952,6 +2891,25 @@
           "pool_type": "step_up",
           "end_note": "原公告為 2026/12/17 維護前，維護自 07:50 開始。",
           "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT"
+        },
+        {
+          "label": "限定復刻服裝",
+          "characters": "名人兔女郎羅安",
+          "start": "2026-12-17（維護後）",
+          "end": "2026-12-24T07:59:59+08:00",
+          "source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
+          "rerun_characters": [
+            "名人兔女郎羅安"
+          ],
+          "status": "2026/12/17 官方確認可登入，卡池依原公告於維護後開放。暫用同服裝立繪，當期招募橫幅待補。",
+          "weapons": "失落魔法",
+          "name_source": "https://browndust2-db.souseha.com/tw/costumes",
+          "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
+          "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q065J3MDV0D22KF956G/9.png",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
+          "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01M9W1CGJC4WQ63BSYQ388V2YT",
+          "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01M9W32Q0ZKHTBBZDTHKS8SQV7/10.png",
+          "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA0YB71BSCVH9MBCCTD8SYCA"
         }
       ],
       "partial_lifecycle": true
@@ -3024,6 +2982,17 @@
           "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/b476a15ac2371934b0806d4a23bf466e.png",
           "weapons": "使命必達",
           "server": "亞洲"
+        },
+        {
+          "label": "鍛砧、行囊與蜜糖",
+          "characters": "小刻",
+          "start": "2026-11-25T12:00:00+08:00",
+          "end": "2026-12-23T11:59:00+08:00",
+          "status": "官方特許尋訪公告；亞洲服 UTC+8",
+          "source": "https://endfield.gryphline.com/zh-tw/news/5204",
+          "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/551eb614bd6ccca9cd9b3b957386c787.png",
+          "rerun_characters": [],
+          "weapons": "甜美交易（武庫申領）"
         }
       ],
       "partial_lifecycle": true
@@ -3060,6 +3029,50 @@
               "banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704/"
             }
           ]
+        }
+      ],
+      "partial_lifecycle": true
+    },
+    {
+      "game": "nikke",
+      "version": "A.C.P.U.! HO HO HOLD IT!",
+      "date": "2026-12-03",
+      "start_display": "2026-12-03（官方確認已開放）",
+      "source": "https://nikke.hotcool.tw/m/News_detail-251",
+      "phases": [
+        {
+          "label": "限時招募",
+          "characters": "布蕾德：聖誕蛋糕",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2026-12-24T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/m/News_detail-251",
+          "rerun_characters": [],
+          "banner_image": "https://i.urusai.cc/qSNjs.jpg",
+          "banner_image_source": "https://disp.cc/b/ACG/immD"
+        },
+        {
+          "label": "限時招募復刻",
+          "characters": "迪塞爾：冬日甜心",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2026-12-24T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/m/News_detail-251",
+          "rerun_characters": [
+            "迪塞爾：冬日甜心"
+          ],
+          "banner_image": "https://o.qoo-img.com/storage.qoo-img.com/cimg/note/2025/11/27/7a1b892ea70a3cb5000582a3d3b43c18.jpg",
+          "banner_image_source": "https://m-apps.qoo-app.com/en-US/app-note/7665"
+        },
+        {
+          "label": "限時招募復刻",
+          "characters": "布麗德：靜默軌道",
+          "start": "2026-12-03（維護結束後）",
+          "end": "2026-12-24T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/m/News_detail-251",
+          "rerun_characters": [
+            "布麗德：靜默軌道"
+          ],
+          "banner_image": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-f120f14d2f1bda28372c9f4b4a5c040b-1920x1080.jpg",
+          "banner_image_source": "https://gamehack.jp/360620/"
         }
       ],
       "partial_lifecycle": true
