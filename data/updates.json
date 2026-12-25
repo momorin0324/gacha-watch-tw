@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T01:55:32.273869+00:00",
+  "updated_at": "2026-12-25T01:03:04.865881+00:00",
   "games": [
     {
       "id": "genshin",
@@ -1050,9 +1050,9 @@
         "next_phases": [],
         "next_version_start": null,
         "next_version_source": null,
-        "preview_date": "2026-11-21 19:30",
-        "preview_url": "https://www.youtube.com/watch?v=sqgWEQRBZZo",
-        "preview_source": "https://www.youtube.com/watch?v=sqgWEQRBZZo",
+        "preview_date": "2026-12-29T19:30:00+08:00",
+        "preview_url": "https://www.youtube.com/live/Af6lemNXhas",
+        "preview_source": "https://www.youtube.com/post/Ugkx9_j8ny0FFg7sX1seIObzD5NsKbKVHZ47",
         "next_version_end": null,
         "next_version_confirmed_open_at": null,
         "next_version_open_source": null,
@@ -1060,6 +1060,12 @@
         "pending_pool_ends": [
           "洛西"
         ]
+      },
+      "upcoming_preview": {
+        "version": "2.0",
+        "start": "2026-12-29T19:30:00+08:00",
+        "url": "https://www.youtube.com/live/Af6lemNXhas",
+        "source": "https://www.youtube.com/post/Ugkx9_j8ny0FFg7sX1seIObzD5NsKbKVHZ47"
       }
     },
     {
@@ -1464,7 +1470,7 @@
         "version_start": "2026-12-14T11:00:00+08:00",
         "version_end": null,
         "source": "https://www.youtube.com/post/Ugkxu7CxB2t3G4oB6ahV1p_qoZ1xuDiDdOCA",
-        "source_status": "官方版本時程",
+        "source_status": "已於 2026/12/14 11:00 開放公測。官方於 2026/12/24 公布修復與改良調整。",
         "phases": [
           {
             "label": "上半・螻蟻的復仇",
@@ -1531,14 +1537,34 @@
             "timing_source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=303"
           }
         ],
-        "next": "待官方公布",
-        "date": null,
-        "status": "待官方公布",
-        "next_phases": [],
+        "next": "舊願與新雪",
+        "date": "2027-01-25",
+        "status": "官方版本日曆列 2027/01/25 開啟，確切時刻待公布。絆生「暮色晨星」與獨白「無願無回」列於同日。",
+        "next_phases": [
+          {
+            "label": "暮色晨星",
+            "characters": "絆生",
+            "pool_type": "recruitment",
+            "server": "台港澳",
+            "start": "2027-01-25（時刻待公布）",
+            "end": null,
+            "source": "https://www.youtube.com/post/UgkxeGHOGVHC5UMw7SCWcyXAJciedmVSFRj8",
+            "status": "官方日曆確認日期與對應獨白。動機名稱、開收池時分與招募海報待公布。",
+            "weapon_pools": [
+              {
+                "pool": "限時獨白「無願無回」",
+                "name": "動機名稱待公布",
+                "start": "2027-01-25（時刻待公布）",
+                "end": null,
+                "source": "https://www.youtube.com/post/UgkxeGHOGVHC5UMw7SCWcyXAJciedmVSFRj8"
+              }
+            ]
+          }
+        ],
         "preview_date": null,
         "preview_url": null,
         "next_version_start": null,
-        "next_version_source": null,
+        "next_version_source": "https://www.youtube.com/post/UgkxeGHOGVHC5UMw7SCWcyXAJciedmVSFRj8",
         "next_version_open_source": null,
         "preview_source": null,
         "next_version_end": null,
