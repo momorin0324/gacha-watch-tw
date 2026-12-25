@@ -1092,16 +1092,38 @@
       }
     },
     "silver": {
-      "for_version": "未開服",
-      "next": "1.0「焚盡灰姑娘」",
-      "date": "2026-12-14",
-      "status": "2026/12/14 11:00 全球同步公測。官方日曆列 2027/01/04 為紅薔薇及「薔薇戰爭」登場日，2027/01/25 開啟「舊願與新雪」，兩日的確切開放時刻待公布。",
+      "for_version": "1.0「焚盡灰姑娘」",
+      "next": "舊願與新雪",
+      "date": "2027-01-25",
+      "status": "官方版本日曆列 2027/01/25 開啟，確切時刻待公布。絆生「暮色晨星」與獨白「無願無回」列於同日。",
       "platform_release_source": "https://www.playstation.com/zh-hant-tw/games/silver-palace/",
-      "preview_date": "2026-12-05 19:00",
-      "preview_url": "https://www.youtube.com/watch?v=t19eDFMaD4Y",
-      "preview_source": "https://www.youtube.com/post/UgkxYBvdUpA3w9pBM3CiUA3lgJ0sAubke6YU",
-      "next_version_source": "https://www.youtube.com/post/Ugkxu7CxB2t3G4oB6ahV1p_qoZ1xuDiDdOCA",
+      "next_version_source": "https://www.youtube.com/post/UgkxeGHOGVHC5UMw7SCWcyXAJciedmVSFRj8",
       "next_phases": [
+        {
+          "label": "暮色晨星",
+          "characters": "絆生",
+          "pool_type": "recruitment",
+          "server": "台港澳",
+          "start": "2027-01-25（時刻待公布）",
+          "end": null,
+          "source": "https://www.youtube.com/post/UgkxeGHOGVHC5UMw7SCWcyXAJciedmVSFRj8",
+          "status": "官方日曆確認日期與對應獨白。動機名稱、開收池時分與招募海報待公布。",
+          "weapon_pools": [
+            {
+              "pool": "限時獨白「無願無回」",
+              "name": "動機名稱待公布",
+              "start": "2027-01-25（時刻待公布）",
+              "end": null,
+              "source": "https://www.youtube.com/post/UgkxeGHOGVHC5UMw7SCWcyXAJciedmVSFRj8"
+            }
+          ]
+        }
+      ],
+      "ios_predownload_source": "https://apps.apple.com/tw/app/id6758292278",
+      "current": "1.0「焚盡灰姑娘」",
+      "version_start": "2026-12-14T11:00:00+08:00",
+      "source": "https://www.youtube.com/post/Ugkxu7CxB2t3G4oB6ahV1p_qoZ1xuDiDdOCA",
+      "phases": [
         {
           "label": "上半・螻蟻的復仇",
           "characters": "灰姑娘",
@@ -1168,9 +1190,7 @@
           "timing_source": "https://silverpalace.elementagames.com/zh-tw/newsDetail?id=303"
         }
       ],
-      "ios_predownload_source": "https://apps.apple.com/tw/app/id6758292278",
-      "next_version_start": "2026-12-14T11:00:00+08:00",
-      "next_version_open_source": "https://www.youtube.com/post/Ugkx18x_UzigssaV-yWz9mFwi3HSj35hEyhb"
+      "source_status": "已於 2026/12/14 11:00 開放公測。官方於 2026/12/24 公布修復與改良調整。"
     },
     "bd2": {
       "for_version": "營運中",
