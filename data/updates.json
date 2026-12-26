@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T07:29:43.764750+00:00",
+  "updated_at": "2026-12-26T01:07:00.581701+00:00",
   "games": [
     {
       "id": "genshin",
@@ -923,9 +923,9 @@
         "date": null,
         "status": "待官方公布",
         "next_phases": [],
-        "preview_date": null,
+        "preview_date": "2026-12-30T19:30:00+08:00",
         "preview_url": null,
-        "preview_source": null,
+        "preview_source": "https://www.hoyolab.com/article/47938925?lang=zh-tw",
         "next_version_source": null,
         "next_version_end": null,
         "next_version_confirmed_open_at": null,
@@ -933,6 +933,12 @@
         "next_version_start": null,
         "next_version_maintenance_end": null,
         "pending_pool_ends": []
+      },
+      "upcoming_preview": {
+        "version": "3.5「在我們的時代裡」",
+        "start": "2026-12-30T19:30:00+08:00",
+        "url": null,
+        "source": "https://www.hoyolab.com/article/47938925?lang=zh-tw"
       }
     },
     {
