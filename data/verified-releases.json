@@ -167,6 +167,14 @@
         "url": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
         "source": "https://www.youtube.com/watch?v=Tw0Gjlrdze4"
       }
+    },
+    "zzz": {
+      "upcoming_preview": {
+        "version": "3.5「在我們的時代裡」",
+        "start": "2026-12-30T19:30:00+08:00",
+        "url": null,
+        "source": "https://www.hoyolab.com/article/47938925?lang=zh-tw"
+      }
     }
   }
 }
