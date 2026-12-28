@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T06:54:50.020226+00:00",
+  "updated_at": "2026-12-28T01:09:57.474856+00:00",
   "games": [
     {
       "id": "genshin",
@@ -2235,6 +2235,38 @@
             "status": "台港澳官方確認；標準人形 UP：閃電、寇爾芙。",
             "banner_image": "https://yt3.ggpht.com/PkydDv3AgT6VPJqN33j8gPU2OGP5m7ZuHAR28bgEdtDp28ATcvYbXqR6BG5Hdldu6yl65armqRmf9lQ=s1080-c-fcrop64=1,00000000ffffffff-nd-v1",
             "banner_image_source": "https://www.youtube.com/post/UgkxG5qZZIydWf3AvFCGftK7xDYb2Ac2O3TO"
+          },
+          {
+            "label": "復刻定向採購／軍備提升",
+            "characters": "桑朵萊希",
+            "weapons": "女僕準則",
+            "start": "2026-12-31T09:00:00+08:00",
+            "end": "2027-01-20T18:59:00+08:00",
+            "source": "https://www.youtube.com/post/Ugkx7O_OSxANgYIDtYc0jhefHj1jrhaaPnXp",
+            "weapon_source": "https://www.youtube.com/post/Ugkx7O_OSxANgYIDtYc0jhefHj1jrhaaPnXp",
+            "four_star": "莉塔拉、科謝尼婭",
+            "rerun_characters": [
+              "桑朵萊希"
+            ],
+            "status": "台港澳官方確認。同池 UP 人形為莉塔拉、科謝尼婭。",
+            "banner_image": "https://yt3.ggpht.com/X7xHew9n6MlddwZE077pbiikBfCwyvrV_z8ko7YkE_DJOMe9UM9_rXET_Wukqf8Y0ZDqG9TrvFYM56g=s1080-c-fcrop64=1,00000000ffffffff-rw-nd-v1",
+            "banner_image_source": "https://www.youtube.com/post/Ugkx7O_OSxANgYIDtYc0jhefHj1jrhaaPnXp"
+          },
+          {
+            "label": "復刻定向採購／軍備提升",
+            "characters": "米蒂爾",
+            "weapons": "絨鼠新星",
+            "start": "2026-12-31T09:00:00+08:00",
+            "end": "2027-01-20T18:59:00+08:00",
+            "source": "https://www.youtube.com/post/Ugkx7rrKw0H5fmJ58_cEmGhoyfI-NlcFwVqY",
+            "weapon_source": "https://www.youtube.com/post/Ugkx7rrKw0H5fmJ58_cEmGhoyfI-NlcFwVqY",
+            "four_star": "莉塔拉、科謝尼婭",
+            "rerun_characters": [
+              "米蒂爾"
+            ],
+            "status": "台港澳官方確認。同池 UP 人形為莉塔拉、科謝尼婭。",
+            "banner_image": "https://yt3.ggpht.com/1KMgHyBuYiWXmkaMBpJtclaXdM6mFT289h-hEt1Gunm9cBbi5HcF2sqOm2fZIZSQAcysAmVcNxVY=s1080-c-fcrop64=1,00000000ffffffff-rw-nd-v1",
+            "banner_image_source": "https://www.youtube.com/post/Ugkx7rrKw0H5fmJ58_cEmGhoyfI-NlcFwVqY"
           }
         ],
         "pending_pool_ends": []
@@ -2271,10 +2303,35 @@
             "status": "同款限定時裝的繁中官方預告圖；抽取使用專用道具「黑牡丹」"
           }
         ],
-        "next": "待官方公布",
-        "date": null,
-        "status": "待官方公布",
-        "next_phases": [],
+        "next": "FAIRY TALE’S END",
+        "date": "2026-12-31（維護結束後）",
+        "status": "台港澳官方確認 2026/12/31 新年更新，維護起訖與開服時分待公布。劇情至 2027/01/21 03:59；白雪公主：重型武裝復刻、朝聖者／超標準自選必得與新年 STEP UP 已預告，開收池待公布。",
+        "next_phases": [
+          {
+            "label": "限時特殊招募",
+            "characters": "桃樂絲：女神",
+            "start": "2026-12-31T23:00:00+08:00",
+            "end": "2027-01-22 03:59",
+            "source": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
+            "status": "年末特別節目公布朝聖者 SSR 招募。",
+            "new_characters": [
+              "桃樂絲：女神"
+            ],
+            "rerun_characters": [],
+            "banner_image": "https://p2.bahamut.com.tw/B/2KU/00/33817f899789eb5b6cdcb5805b21o5s5.JPG",
+            "banner_image_source": "https://gnn.gamer.com.tw/detail.php?sn=317497"
+          },
+          {
+            "label": "限定時裝抽取",
+            "characters": "桃樂絲：女神－勝利女神",
+            "start": "2026-12-31T23:00:00+08:00",
+            "end": "2027-01-22 03:59",
+            "source": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
+            "status": "獨立時裝抽取。",
+            "banner_image": "https://p2.bahamut.com.tw/B/2KU/98/fb130c67f9cec20e60b66e711021o5q5.JPG",
+            "banner_image_source": "https://gnn.gamer.com.tw/detail.php?sn=317497"
+          }
+        ],
         "preview_date": "2026-12-27T18:00:00+08:00",
         "preview_url": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
         "special_banners": [],
@@ -2282,7 +2339,7 @@
         "next_version_maintenance_end": null,
         "next_version_maintenance_source": null,
         "next_version_start": null,
-        "next_version_source": null,
+        "next_version_source": "https://www.youtube.com/watch?v=VzE2K6zjGHY",
         "next_version_end": null,
         "next_version_confirmed_open_at": null,
         "next_version_open_source": null,
