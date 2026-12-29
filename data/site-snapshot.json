@@ -1870,14 +1870,14 @@
       "special_banners": [],
       "next": "FAIRY TALE’S END",
       "date": "2026-12-31（維護結束後）",
-      "status": "台港澳官方確認 2026/12/31 新年更新，維護起訖與開服時分待公布。劇情至 2027/01/21 03:59；白雪公主：重型武裝復刻、朝聖者／超標準自選必得與新年 STEP UP 已預告，開收池待公布。",
+      "status": "台港澳官方預告 2026/12/31 10:00–17:00 停服維護，更新於維護後推出，實際開服時刻待公布。劇情至 2027/01/21 03:59:59。",
       "next_phases": [
         {
           "label": "限時特殊招募",
           "characters": "桃樂絲：女神",
           "start": "2026-12-31T23:00:00+08:00",
-          "end": "2027-01-22 03:59",
-          "source": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
+          "end": "2027-01-22T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/News_detail-255",
           "status": "年末特別節目公布朝聖者 SSR 招募。",
           "new_characters": [
             "桃樂絲：女神"
@@ -1890,17 +1890,53 @@
           "label": "限定時裝抽取",
           "characters": "桃樂絲：女神－勝利女神",
           "start": "2026-12-31T23:00:00+08:00",
-          "end": "2027-01-22 03:59",
-          "source": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
+          "end": "2027-01-22T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/News_detail-255",
           "status": "獨立時裝抽取。",
           "banner_image": "https://p2.bahamut.com.tw/B/2KU/98/fb130c67f9cec20e60b66e711021o5q5.JPG",
           "banner_image_source": "https://gnn.gamer.com.tw/detail.php?sn=317497"
+        },
+        {
+          "label": "新年特別招募復刻",
+          "characters": "白雪公主：重型武裝",
+          "rerun_characters": [
+            "白雪公主：重型武裝"
+          ],
+          "status": "台港澳官方公告確認復刻。背景採年末特別節目的當期復刻圖。",
+          "start": "2026-12-31T23:00:00+08:00",
+          "end": "2027-01-22T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/News_detail-255",
+          "banner_image": "https://static.invenglobal.com/upload/image/2026/12/27/r1798373840107706.jpeg",
+          "banner_image_source": "https://labs.invenglobal.com/articles/30500/nikke-reveals-dorothy-goddess-raid-rush-and-115-pulls"
+        },
+        {
+          "label": "2027新年選擇必得招募",
+          "characters": "紅蓮、長髮公主、白雪公主、哈蘭、伊莎貝爾、諾雅、神罰、紅蓮：暗影、拉毗：小紅帽",
+          "status": "台港澳官方確認。付費專用票券限用一次，10 連招募必得所選的一名 SSR 朝聖者或超標準妮姬。",
+          "start": "2026-12-31T23:00:00+08:00",
+          "end": "2027-01-22T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/News_detail-255",
+          "banner_image": "https://static.invenglobal.com/upload/image/2026/12/27/r1798373841941292.jpeg",
+          "banner_image_source": "https://labs.invenglobal.com/articles/30500/nikke-reveals-dorothy-goddess-raid-rush-and-115-pulls"
+        },
+        {
+          "label": "新年 STEP UP 招募",
+          "characters": "四階段招募（完成可自選 1 名 SSR 妮姬）",
+          "status": "台港澳官方確認。珠寶招募四階段，不含朝聖者、超標準、限定與特定妮姬的自選。",
+          "start": "2026-12-31T23:00:00+08:00",
+          "end": "2027-01-22T03:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/News_detail-255",
+          "banner_image": "https://static.invenglobal.com/upload/image/2026/12/27/r1798373843789628.jpeg",
+          "banner_image_source": "https://labs.invenglobal.com/articles/30500/nikke-reveals-dorothy-goddess-raid-rush-and-115-pulls"
         }
       ],
-      "next_version_source": "https://www.youtube.com/watch?v=VzE2K6zjGHY",
+      "next_version_source": "https://nikke.hotcool.tw/News_detail-255",
       "preview_date": "2026-12-27T18:00:00+08:00",
       "preview_url": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
-      "preview_source": "https://www.youtube.com/watch?v=Tw0Gjlrdze4"
+      "preview_source": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
+      "next_version_maintenance_start": "2026-12-31T10:00:00+08:00",
+      "next_version_maintenance_end": "2026-12-31T17:00:00+08:00",
+      "next_version_maintenance_source": "https://nikke.hotcool.tw/News_detail-255"
     }
   }
 }
