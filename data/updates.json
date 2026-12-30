@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T07:56:41.046435+00:00",
+  "updated_at": "2026-12-30T01:08:06.260658+00:00",
   "games": [
     {
       "id": "genshin",
@@ -888,10 +888,12 @@
             "end": "2027-01-21T14:59:00+08:00",
             "source": "https://x.com/ZZZ_EN/status/2123731906000994630",
             "timing_source": "https://x.com/ZZZ_EN/status/2123731906000994630",
-            "status": "S 級音擎「蛛蛻遺歌」另有同名調頻，開收池時間待公布；亦可透過「點映返禮」取得。",
+            "status": "S 級音擎「蛛蛻遺歌」同名頻道自 2027/01/01 12:00 至 2027/01/21 14:59 開放，也可透過「點映返禮」取得。",
             "weapons": "蛛蛻遺歌",
-            "weapon_source": "https://zenless.hoyoverse.com/m/zh-tw/news/167559",
-            "banner_image": "assets/pool-art/discovered/zzz-6cc5e43b1b248e514d80.webp"
+            "weapon_source": "https://www.youtube.com/watch?v=sO5nC7kgHok",
+            "banner_image": "assets/pool-art/discovered/zzz-6cc5e43b1b248e514d80.webp",
+            "weapon_start": "2027-01-01T12:00:00+08:00",
+            "weapon_end": "2027-01-21T14:59:00+08:00"
           },
           {
             "label": "下半復刻",
@@ -959,8 +961,8 @@
             "start": "2026-11-25T12:00:00+08:00",
             "end": "2026-12-23T11:59:00+08:00",
             "end_note": null,
-            "source": "https://endfield.gryphline.com/zh-tw/news/5204",
-            "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/551eb614bd6ccca9cd9b3b957386c787.png",
+            "source": "https://endfield.gryphline.com/zh-tw/news/0740",
+            "banner_image": null,
             "rerun_characters": []
           },
           {
@@ -1050,15 +1052,15 @@
           }
         ],
         "special_banners": [],
-        "next": "2.0",
+        "next": "2.0「蒼白的終結者」",
         "date": null,
-        "status": "已公開前瞻，開放日期待公告",
+        "status": "2.0 週年前瞻已播出，公布白堊洲、羅德島與華法琳。開放、維護與尋訪時程待公布。",
         "next_phases": [],
         "next_version_start": null,
-        "next_version_source": null,
+        "next_version_source": "https://endfield.gryphline.com/zh-tw/news/8984",
         "preview_date": "2026-12-29T19:30:00+08:00",
         "preview_url": "https://www.youtube.com/live/Af6lemNXhas",
-        "preview_source": "https://www.youtube.com/post/Ugkx9_j8ny0FFg7sX1seIObzD5NsKbKVHZ47",
+        "preview_source": "https://www.youtube.com/watch?v=OXh1XYRTVG8",
         "next_version_end": null,
         "next_version_confirmed_open_at": null,
         "next_version_open_source": null,
@@ -1093,20 +1095,22 @@
             "label": "新限定服裝",
             "characters": "純白聖誕神聖悠絲緹亞",
             "start": "2026-12-03（維護後）",
-            "end": "2026-12-31（維護前）",
+            "end": "2026-12-31T07:50:00+08:00",
             "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
             "rerun_characters": [],
             "status": "使用週年專頁同服裝官方立繪",
             "weapons": "米斯特汀",
             "banner_image": "https://yt3.ggpht.com/et99LHTeyCNWEhxxSOzS-juSjK00SeY1dPJOiog96TEfFe3cuzo203N0xn9xSASp-TPyKfALegxX=s1200-c-fcrop64=1,00000000ffffffff-nd-v1",
             "banner_image_source": "https://www.youtube.com/post/Ugkxux9I9PGAZQyMOhtlKLs-RcEr8QMAyV2v",
-            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+            "end_note": "原公告為 2026/12/31 維護前，當日維護 07:50 開始。",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8"
           },
           {
             "label": "復刻服裝",
             "characters": "羅賓漢傑尼斯",
             "start": "2026-12-03（維護後）",
-            "end": "2026-12-31（維護前）",
+            "end": "2026-12-31T07:50:00+08:00",
             "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
             "rerun_characters": [
               "羅賓漢傑尼斯"
@@ -1115,13 +1119,15 @@
             "weapons": "兔子騎兵",
             "name_source": "https://browndust2-db.souseha.com/tw/game-news",
             "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A39G9KYTN4BWEWV1W1Z9/12.png",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+            "end_note": "原公告為 2026/12/31 維護前，當日維護 07:50 開始。",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8"
           },
           {
             "label": "復刻服裝",
             "characters": "引退的傳奇奧利維爾",
             "start": "2026-12-03（維護後）",
-            "end": "2026-12-31（維護前）",
+            "end": "2026-12-31T07:50:00+08:00",
             "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
             "rerun_characters": [
               "引退的傳奇奧利維爾"
@@ -1131,13 +1137,15 @@
             "name_source": "https://browndust2-db.souseha.com/tw/game-news",
             "banner_image": "https://pbs.twimg.com/media/HDMAVNLbQAAJjjN.jpg",
             "banner_image_source": "https://x.com/BROWNDUST2_EN",
-            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+            "end_note": "原公告為 2026/12/31 維護前，當日維護 07:50 開始。",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8"
           },
           {
             "label": "復刻服裝",
             "characters": "印鑑掠奪者盧班希亞",
             "start": "2026-12-03（維護後）",
-            "end": "2026-12-31（維護前）",
+            "end": "2026-12-31T07:50:00+08:00",
             "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
             "rerun_characters": [
               "印鑑掠奪者盧班希亞"
@@ -1147,13 +1155,15 @@
             "name_source": "https://browndust2-db.souseha.com/tw/game-news",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
             "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A4TXZ2CCFF2Y2GB3RD9R/16.png",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+            "end_note": "原公告為 2026/12/31 維護前，當日維護 07:50 開始。",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8"
           },
           {
             "label": "復刻服裝",
             "characters": "回歸偶像尤里",
             "start": "2026-12-03（維護後）",
-            "end": "2026-12-31（維護前）",
+            "end": "2026-12-31T07:50:00+08:00",
             "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
             "rerun_characters": [
               "回歸偶像尤里"
@@ -1162,7 +1172,9 @@
             "weapons": "黑雪大虎劍",
             "name_source": "https://browndust2-db.souseha.com/tw/game-news",
             "banner_image": "https://www.browndust2.com/web-assets/2026-12/01M8R6A4RGH09T53V5W2J33V0K/18.png",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB"
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QRCM2Z9E6PAD47ZPHSNVWB",
+            "end_note": "原公告為 2026/12/31 維護前，當日維護 07:50 開始。",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8"
           },
           {
             "label": "新服裝",
@@ -1203,7 +1215,7 @@
             "label": "復刻服裝",
             "characters": "青雲道士奧爾施塔因",
             "start": "2026-12-24 08:00",
-            "end": "2026-12-31（維護前）",
+            "end": "2026-12-31T07:50:00+08:00",
             "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAE87W4AB47K8Z24Q8XZBSVK",
             "rerun_characters": [
               "青雲道士奧爾施塔因"
@@ -1213,99 +1225,122 @@
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAE87W4AB47K8Z24Q8XZBSVK",
             "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAE2HFSSK2NS6KGCP5N46Q5S/%EC%98%AC%EC%8A%88%ED%83%80%EC%9D%B8_%EC%B2%AD%EC%9A%B4%EC%9D%98%20%EB%8F%84%EC%82%AC.png",
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAE87W4AB47K8Z24Q8XZBSVK",
-            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAE87W4AB47K8Z24Q8XZBSVK",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAE87W4AB47K8Z24Q8XZBSVK",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAE2HFQ3TP1YWHEYQ894D0T9/%EC%98%AC%EC%8A%88%ED%83%80%EC%9D%B8.png"
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAE2HFQ3TP1YWHEYQ894D0T9/%EC%98%AC%EC%8A%88%ED%83%80%EC%9D%B8.png",
+            "end_note": "原公告為 2026/12/31 維護前，當日維護 07:50 開始。"
           },
           {
             "label": "新服裝",
             "characters": "巡邏裝甲拉菲娜",
             "start": "2026-12-31（維護後）",
             "end": "2027-01-14（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "rerun_characters": [],
-            "status": "暫用同服裝的官方立繪，當期招募海報待公布。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
             "weapons": "E.P.G",
-            "banner_image": "https://www.browndust2.com/web-assets/2026-11/01M8DSKB3KD8J6PFWTTPHP8RMG/14.png",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8BK1RMWK1CQWKVJ7EWXBDQX"
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXGDR9921GM3JGJHS6B150M/1230_03_Geared%20Patroller%20Rafina_sticker.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8ARBF1Q930ZYA4T5NVNQ/1230_04_E.P.G.png"
           },
           {
             "label": "復刻服裝",
             "characters": "淨化巫女葛拉娜德",
             "start": "2026-12-31（維護後）",
             "end": "2027-01-14（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "rerun_characters": [
               "淨化巫女葛拉娜德"
             ],
-            "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
             "weapons": "葛洛堤女王",
-            "name_source": "https://browndust2-db.souseha.com/tw/characters/Granadair?costume=2",
-            "banner_image": "https://image-bd2db.souseha.com/characters-large/Granadair_2_large.webp",
-            "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
+            "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8BFH1N2CBK9ZVHF8K85Y/1230_05_Shrine%20Maiden%20of%20Purification%20Granadair.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8C5KKSDK602QF087YF26/1230_06_Glutti%20Queen.png"
           },
           {
             "label": "復刻服裝",
             "characters": "溫泉管理者黎維塔",
             "start": "2026-12-31（維護後）",
             "end": "2027-01-28（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "rerun_characters": [
               "溫泉管理者黎維塔"
             ],
-            "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
             "weapons": "黑暗玫瑰念珠",
-            "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-            "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Liberta?costume=1",
-            "banner_image": "https://image-bd2db.souseha.com/characters-large/Liberta_1_large.webp",
-            "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
+            "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8CWXCMAY43P14C9JA2TQ/1230_07_Onsen%20Manager%20Liberta.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8DK8VM1SZ84Y35BEHWC0/1230_08_Dark%20Rosarium.png"
           },
           {
             "label": "復刻服裝",
             "characters": "B 級偶像海倫娜",
             "start": "2026-12-31（維護後）",
             "end": "2027-01-28（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "rerun_characters": [
               "B 級偶像海倫娜"
             ],
-            "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
             "weapons": "頂尖偶像",
-            "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Helena?costume=2",
-            "banner_image": "https://image-bd2db.souseha.com/characters-large/Helena_2_large.webp",
-            "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8E7PKWEZVFPF98Z5TRED/1230_09_B-Rank%20Idol%20Helena.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8F0Z8A9BYKZSM43E1MHA/1230_10_Top%20Idol.png"
           },
           {
             "label": "復刻服裝",
             "characters": "新進員工內布利斯",
             "start": "2026-12-31（維護後）",
             "end": "2027-02-11（維護前）",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "rerun_characters": [
               "新進員工內布利斯"
             ],
-            "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
             "weapons": "月影",
-            "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Nebris?costume=1",
-            "name_source": "https://browndust2-db.souseha.com/tw/characters/Nebris?costume=1",
-            "banner_image": "https://image-bd2db.souseha.com/characters-large/Nebris_3_large.webp",
-            "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8GE3TCFTN6GPRMJSN6YX/1230_11_New%20Hire%20Nebris.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8H57C13ZT647SMFP0QHS/1230_12_Moon%20Shadow.png"
           },
           {
             "label": "復刻服裝",
             "characters": "安卓女王萊克莉斯",
             "start": "2026-12-31（維護後）",
             "end": "2027-01-07 07:59",
-            "source": "https://game.naver.com/lounge/BrownDust2/board/detail/8517234",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "rerun_characters": [
               "安卓女王萊克莉斯"
             ],
-            "status": "暫用 BD2DB 的同服裝立繪，當期招募海報待公布。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
             "weapons": "靈魂卡提那",
-            "name_source": "https://browndust2-db.souseha.com/tw/costumes",
-            "weapon_name_source": "https://browndust2-db.souseha.com/tw/characters/Lecliss?costume=2",
-            "banner_image": "https://image-bd2db.souseha.com/characters-large/Lecliss_2_large.webp",
-            "banner_image_source": "https://browndust2-db.souseha.com/tw/costumes"
+            "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8HW9EJ5W268MVM2ECN5W/1230_13_Android%20Queen%20Lecliss.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8JJ3YVT2NM06DJZVJSVN/1230_14_Soul%20Curtana.png"
           },
           {
             "label": "尊爵不凡造型幸運抽抽樂",
@@ -1314,10 +1349,11 @@
             "end": "2027-01-07 07:59",
             "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
             "rerun_characters": [],
-            "status": "票券售至 2026-12-31 維護前；暫用官方壁紙，當期招募海報待補",
+            "status": "票券售至 2026/12/31 07:50 維護前；暫用官方壁紙，當期招募海報待補",
             "pool_type": "costume",
             "banner_image": "https://img.4gamers.com.tw/puku-clone-version/1aa91ee33ae66c513cb423c69b87a4d8a71cc7d9.jpg",
-            "banner_image_source": "https://www.4gamers.com.tw/news/detail/83399/brown-dust-2-launches-3-5th-anniversary-website"
+            "banner_image_source": "https://www.4gamers.com.tw/news/detail/83399/brown-dust-2-launches-3-5th-anniversary-website",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8"
           },
           {
             "label": "尊爵不凡造型幸運抽抽樂復刻",
@@ -1328,10 +1364,11 @@
             "rerun_characters": [
               "神祕兔女郎傑尼斯"
             ],
-            "status": "票券售至 2026-12-31 維護前；暫用官方造型 PV 橫幅，當期招募海報待補",
+            "status": "票券售至 2026/12/31 07:50 維護前；暫用官方造型 PV 橫幅，當期招募海報待補",
             "pool_type": "costume",
             "banner_image": "https://i.ytimg.com/vi/UCsWOi87D3I/maxresdefault.jpg",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TZXV379E95T4YT7F92CEXB"
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8TZXV379E95T4YT7F92CEXB",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8"
           },
           {
             "label": "尊爵不凡造型幸運抽抽樂復刻",
@@ -1342,22 +1379,25 @@
             "rerun_characters": [
               "永遠的吉祥物尤里"
             ],
-            "status": "票券售至 2026-12-31 維護前；暫用官方造型 PV 橫幅，當期招募海報待補",
+            "status": "票券售至 2026/12/31 07:50 維護前；暫用官方造型 PV 橫幅，當期招募海報待補",
             "pool_type": "costume",
             "banner_image": "https://i.ytimg.com/vi/iRRe-5B1AZY/maxresdefault.jpg",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8V263RFERCFYR4K1N5T46NW"
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8V263RFERCFYR4K1N5T46NW",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8"
           },
           {
             "label": "Step Up 抽抽樂",
             "characters": "純白聖誕神聖悠絲緹亞",
             "start": "2026-12-03（維護後）",
-            "end": "2026-12-31（維護前）",
+            "end": "2026-12-31T07:50:00+08:00",
             "source": "https://www.browndust2.com/zh-tw/news/view?id=01M8QZ6EQ2S06TGY0WJ0Q1C96Y",
             "rerun_characters": [],
             "status": "階段購買獨立抽取；暫用同服裝官方立繪",
             "banner_image": "https://www.browndust2.com/3-5-anniversary/assets/characters/justia/card.png",
             "banner_image_source": "https://www.browndust2.com/3-5-anniversary/zh-hant/",
-            "pool_type": "step_up"
+            "pool_type": "step_up",
+            "end_note": "原公告為 2026/12/31 維護前，當日維護 07:50 開始。",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8"
           },
           {
             "label": "1PICK篩選服裝抽抽樂",
@@ -1414,6 +1454,49 @@
             "banner_image": "https://yt3.ggpht.com/0PSDlkNyb6-1ksAkm2gvWeMirvYQd9EiICNcRAfuDfXB0qByAblWSE6vCyTuoPpPvk5xav8mSMZv3Q=s1920",
             "banner_image_source": "https://www.youtube.com/post/UgkxflCQMHXEBmFDzZHvasVrGeWpTw1yOd1n",
             "client_update_source": "https://www.browndust2.com/zh-tw/news/view?id=01MA3RM5PK3TCYEHSA0ZNFW1SX"
+          },
+          {
+            "label": "限定復刻服裝",
+            "characters": "泳池派對拉德爾",
+            "start": "2027-01-07T08:00:00+08:00",
+            "end": "2027-01-14（維護前）",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "weapons": "阿爾塔盧戈",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "rerun_characters": [
+              "泳池派對拉德爾"
+            ],
+            "status": "服裝與專用裝備同時開池，收池確切時分待公布。卡池海報待補。"
+          },
+          {
+            "label": "尊爵不凡造型幸運抽抽樂",
+            "pool_type": "costume",
+            "characters": "享樂主義者黎維塔",
+            "start": "2026-12-31（維護後）",
+            "end": "2027-02-04T07:59:00+08:00",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXT3EYFHEZXQEP1Y5E2YV2Z",
+            "status": "票券售至 2027/01/28 維護前；可抽至 2027/02/04 07:59。背景採同一造型的官方影片封面。",
+            "banner_image": "https://i.ytimg.com/vi/jIFQhseapLk/maxresdefault.jpg",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01KS1AVSGCAFP76RJZHX2S1WDY"
+          },
+          {
+            "label": "3.5週年 Limited 服裝抽抽樂",
+            "pool_type": "selection",
+            "characters": "泳池派對悠絲緹亞、泳池派對莎赫拉查德、惡夢兔女郎伊柯利普斯、化裝舞會兔女郎西利亞、海邊天使泰瑞絲、名人兔女郎羅安、苦甜兔女郎達麗安",
+            "start": "2026-12-31（維護後）",
+            "end": "2027-01-28（維護前）",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXT3EYFHEZXQEP1Y5E2YV2Z",
+            "status": "七套復刻限定服裝同機率，排除聯動。當期海報待補。",
+            "rerun_characters": [
+              "泳池派對悠絲緹亞",
+              "泳池派對莎赫拉查德",
+              "惡夢兔女郎伊柯利普斯",
+              "化裝舞會兔女郎西利亞",
+              "海邊天使泰瑞絲",
+              "名人兔女郎羅安",
+              "苦甜兔女郎達麗安"
+            ]
           }
         ],
         "special_banners": [],
@@ -1440,26 +1523,21 @@
           "open_source": "https://www.browndust2.com/zh-tw/news/view?id=01M8WZQX7DG51R5HHTP1AHWBC7"
         },
         "pending_pool_ends": [
-          "純白聖誕神聖悠絲緹亞",
-          "羅賓漢傑尼斯",
-          "引退的傳奇奧利維爾",
-          "印鑑掠奪者盧班希亞",
-          "回歸偶像尤里",
           "聖誕主宰斐傑",
           "奇蹟紫羅蘭帕萊特",
-          "青雲道士奧爾施塔因",
           "巡邏裝甲拉菲娜",
           "淨化巫女葛拉娜德",
           "溫泉管理者黎維塔",
           "B 級偶像海倫娜",
           "新進員工內布利斯",
-          "純白聖誕神聖悠絲緹亞",
           "自選 1 種五星服裝",
           "自選裝備",
           "保證 1 種五星服裝",
           "可重抽的 10 連服裝抽取",
           "從自選 12 種服裝中取得 3 種",
-          "聖誕主宰斐傑"
+          "聖誕主宰斐傑",
+          "泳池派對拉德爾",
+          "泳池派對悠絲緹亞、泳池派對莎赫拉查德、惡夢兔女郎伊柯利普斯、化裝舞會兔女郎西利亞、海邊天使泰瑞絲、名人兔女郎羅安、苦甜兔女郎達麗安"
         ]
       }
     },
@@ -3124,7 +3202,7 @@
           "start": "2026-11-25T12:00:00+08:00",
           "end": "2026-12-23T11:59:00+08:00",
           "status": "官方特許尋訪公告；亞洲服 UTC+8",
-          "source": "https://endfield.gryphline.com/zh-tw/news/5204",
+          "source": "https://endfield.gryphline.com/zh-tw/news/0740",
           "banner_image": "https://web-static.hg-cdn.com/upload/image/20261123/551eb614bd6ccca9cd9b3b957386c787.png",
           "rerun_characters": [],
           "weapons": "甜美交易（武庫申領）"
