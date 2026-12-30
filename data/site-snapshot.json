@@ -808,8 +808,8 @@
     "endfield": {
       "for_version": "1.7",
       "next": "2.0「蒼白的終結者」",
-      "date": null,
-      "status": "2.0 週年前瞻已播出，公布白堊洲、羅德島與華法琳。開放、維護與尋訪時程待公布。",
+      "date": "2027-01-07",
+      "status": "2027/01/07 上線，維護與開服時分待公布。週年前瞻公布白堊洲、羅德島與三期尋訪。",
       "preview_date": "2026-12-29T19:30:00+08:00",
       "preview_url": "https://www.youtube.com/live/Af6lemNXhas",
       "phase_art": {
@@ -830,7 +830,50 @@
         }
       },
       "preview_source": "https://www.youtube.com/watch?v=OXh1XYRTVG8",
-      "next_version_source": "https://endfield.gryphline.com/zh-tw/news/8984"
+      "next_version_source": "https://www.gamespress.com/Arknights-Endfield-Version-20-Takes-Players-Aboard-the-Iconic-Rhodes-I",
+      "next_phases": [
+        {
+          "label": "羅德島的血脈",
+          "characters": "華法琳",
+          "start": "2027-01-07（版本更新後）",
+          "end": "2027-01-28T11:59:00+08:00",
+          "weapons": "赤紅道標",
+          "weapon_source": "https://www.youtube.com/live/Af6lemNXhas",
+          "status": "亞洲服特許尋訪。六星單手劍「赤紅道標」已公布，武庫申領起訖待公布。採同幹員官方立繪。",
+          "banner_image": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/warfarin.699eb92b.webp",
+          "source": "https://www.youtube.com/live/Af6lemNXhas",
+          "timing_source": "https://www.youtube.com/live/Af6lemNXhas",
+          "banner_image_source": "https://endfield.gryphline.com/zh-tw#operator"
+        },
+        {
+          "label": "枝上青霆",
+          "characters": "莊方宜",
+          "start": "2027-01-22T12:00:00+08:00",
+          "end": "2027-02-12T11:59:00+08:00",
+          "rerun_characters": [
+            "莊方宜"
+          ],
+          "status": "亞洲服重構尋訪 #1。採同幹員官方立繪。",
+          "banner_image": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/zhuangfy.c6750f9c.png",
+          "source": "https://www.youtube.com/live/Af6lemNXhas",
+          "timing_source": "https://www.youtube.com/live/Af6lemNXhas",
+          "banner_image_source": "https://endfield.gryphline.com/zh-tw#operator"
+        },
+        {
+          "label": "金絨花的傳唱",
+          "characters": "南契",
+          "start": "2027-01-28T12:00:00+08:00",
+          "end": null,
+          "end_note": "下次版本更新維護前，確切時間待公布",
+          "weapons": "驚雷",
+          "weapon_source": "https://www.youtube.com/live/Af6lemNXhas",
+          "status": "亞洲服特許尋訪。六星手銃「驚雷」已公布，武庫申領起訖待公布。採同幹員官方立繪。",
+          "banner_image": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/namtch.4d345ff8.webp",
+          "source": "https://www.youtube.com/live/Af6lemNXhas",
+          "timing_source": "https://www.youtube.com/live/Af6lemNXhas",
+          "banner_image_source": "https://endfield.gryphline.com/zh-tw#operator"
+        }
+      ]
     },
     "nte": {
       "for_version": "1.5",
