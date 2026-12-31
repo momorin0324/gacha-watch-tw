@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T01:02:38.557414+00:00",
+  "updated_at": "2026-12-31T07:46:08.295090+00:00",
   "games": [
     {
       "id": "genshin",
@@ -2276,27 +2276,12 @@
     {
       "id": "nikke",
       "public_lifecycle": {
-        "current": "A.C.P.U.! HO HO HOLD IT!",
-        "version_start": "2026-12-03（官方確認已開放）",
+        "current": "FAIRY TALE’S END",
+        "version_start": null,
         "version_end": null,
-        "source": "https://nikke.hotcool.tw/News_detail-246",
+        "source": "https://nikke.hotcool.tw/News_detail-255",
         "source_status": "改版維護開始",
         "phases": [
-          {
-            "label": "限時招募",
-            "characters": "基里：眼花魯道夫",
-            "start": "2026-12-10T04:00:00+08:00",
-            "end": "2026-12-31T22:59:59+08:00",
-            "source": "https://nikke.hotcool.tw/m/News_detail-251",
-            "rerun_characters": [],
-            "banner_image": "https://i.urusai.cc/1ZCrj.jpg",
-            "banner_image_source": "https://disp.cc/b/ACG/imn2"
-          }
-        ],
-        "next": "FAIRY TALE’S END",
-        "date": "2026-12-31（維護結束後）",
-        "status": "台港澳官方預告 2026/12/31 10:00–17:00 停服維護，更新於維護後推出，實際開服時刻待公布。劇情至 2027/01/21 03:59:59。",
-        "next_phases": [
           {
             "label": "限時特殊招募",
             "characters": "桃樂絲：女神",
@@ -2355,26 +2340,44 @@
             "banner_image_source": "https://labs.invenglobal.com/articles/30500/nikke-reveals-dorothy-goddess-raid-rush-and-115-pulls"
           }
         ],
-        "preview_date": "2026-12-27T18:00:00+08:00",
-        "preview_url": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
-        "special_banners": [],
-        "next_version_maintenance_start": "2026-12-31T10:00:00+08:00",
-        "next_version_maintenance_end": "2026-12-31T17:00:00+08:00",
-        "next_version_maintenance_source": "https://nikke.hotcool.tw/News_detail-255",
+        "next": "待官方公布",
+        "date": null,
+        "status": "待官方公布",
+        "next_phases": [],
+        "preview_date": null,
+        "preview_url": null,
+        "special_banners": [
+          {
+            "label": "限時招募",
+            "characters": "基里：眼花魯道夫",
+            "start": "2026-12-10T04:00:00+08:00",
+            "end": "2026-12-31T22:59:59+08:00",
+            "source": "https://nikke.hotcool.tw/m/News_detail-251",
+            "rerun_characters": [],
+            "banner_image": "https://i.urusai.cc/1ZCrj.jpg",
+            "banner_image_source": "https://disp.cc/b/ACG/imn2",
+            "origin_version": "A.C.P.U.! HO HO HOLD IT!",
+            "origin_version_start": "2026-12-03（官方確認已開放）",
+            "origin_version_source": "https://nikke.hotcool.tw/News_detail-246"
+          }
+        ],
+        "next_version_maintenance_start": null,
+        "next_version_maintenance_end": null,
+        "next_version_maintenance_source": null,
         "next_version_start": null,
-        "next_version_source": "https://nikke.hotcool.tw/News_detail-255",
+        "next_version_source": null,
         "next_version_end": null,
         "next_version_confirmed_open_at": null,
         "next_version_open_source": null,
-        "preview_source": "https://www.youtube.com/watch?v=Tw0Gjlrdze4",
+        "preview_source": null,
+        "pending_pool_ends": [],
+        "next_version_confirmed_open_date": null,
         "version_handoff": {
-          "start": "2026-12-03T10:00:00+08:00",
-          "maintenance_end": "2026-12-03T17:00:00+08:00",
-          "source": "https://nikke.hotcool.tw/News_detail-251",
-          "status": "官方確認已開放",
-          "open_source": "https://nikke.hotcool.tw/News_detail-251"
-        },
-        "pending_pool_ends": []
+          "start": "2026-12-31T10:00:00+08:00",
+          "maintenance_end": "2026-12-31T17:00:00+08:00",
+          "source": "https://nikke.hotcool.tw/News_detail-255",
+          "status": "維護中，卡池預定維護後開放"
+        }
       },
       "upcoming_preview": {
         "version": "妮姬年末SP生放送",
