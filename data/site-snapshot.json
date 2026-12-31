@@ -377,69 +377,85 @@
       "next_version_open_source": "https://www.hoyolab.com/article/47913275?lang=zh-tw"
     },
     "zzz": {
-      "for_version": "3.3",
-      "next": "3.4",
-      "date": "2026-12-02",
-      "status": "3.4 已開服；12/2 11:00 官方確認首批調頻開放，實際開服時刻待公布。版本至 2027/1/13 06:00",
-      "preview_url": "https://zenless.hoyoverse.com/zh-tw/news/167399",
-      "next_phases": [
+      "for_version": "3.4",
+      "current": "3.4",
+      "version_start": "2026-12-02（官方確認已開放）",
+      "version_end": "2027-01-13T06:00:00+08:00",
+      "current_version_end": "2027-01-13T06:00:00+08:00",
+      "source": "https://x.com/ZZZ_CHT/status/2127960948967149611",
+      "source_status": "官方確認已開放",
+      "phases": [
         {
           "label": "上半限時調頻",
           "characters": "挽晝",
           "start": "2026-12-02（版本更新後）",
-          "end": "2027-01-12 14:59",
+          "end": "2027-01-12T14:59:00+08:00",
           "source": "https://x.com/ZZZ_CHT/status/2127253789467914250",
-          "status": "已開放，實際開池時刻待公布。 暫用同角色官方展示影片封面，招募海報待補。",
+          "status": "已開放，實際開池時刻待公布。",
           "weapons": "蜃炎夢火",
           "weapon_source": "https://x.com/ZZZ_CHT/status/2126979482242134136",
           "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611",
           "banner_image": "https://i.ytimg.com/vi/fHMp66kAE-M/maxresdefault.jpg",
+          "start_note": "2026-12-02（版本更新後）",
           "banner_image_source": "https://www.youtube.com/watch?v=fHMp66kAE-M"
         },
         {
           "label": "聯動限時調頻",
           "characters": "知更鳥",
           "start": "2026-12-02（版本更新後）",
-          "end": "2027-01-12 14:59",
+          "end": "2027-01-12T14:59:00+08:00",
           "weapons": "星韻流彩",
           "source": "https://x.com/ZZZ_CHT/status/2126617094049370231",
           "banner_image": "assets/pool-art/discovered/zzz-ef90693b4ea8956f8b95.webp",
           "status": "已開放，實際開池時刻待公布。",
-          "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611"
+          "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611",
+          "start_note": "2026-12-02（版本更新後）"
         },
         {
           "label": "向終幕的夜曲",
           "characters": "卡芙卡",
-          "start": "2027-01-01 12:00",
-          "end": "2027-01-21 14:59",
-          "source": "https://x.com/ZZZ_EN/status/2123731906000994630",
-          "timing_source": "https://x.com/ZZZ_EN/status/2123731906000994630",
-          "status": "S 級音擎「蛛蛻遺歌」同名頻道自 2027/01/01 12:00 至 2027/01/21 14:59 開放，也可透過「點映返禮」取得。",
+          "start": "2027-01-01T12:00:00+08:00",
+          "end": "2027-01-21T14:59:00+08:00",
+          "source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "timing_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "status": "3.4 下期限時調頻，音擎頻道與代理人同時開收。亦可透過「點映返禮」取得蛛蛻遺歌。",
           "weapons": "蛛蛻遺歌",
-          "weapon_source": "https://www.youtube.com/watch?v=sO5nC7kgHok",
+          "weapon_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/0/f68106f44185ad4a5cf676c790aa5f74_4423226126464214179.jpeg",
           "weapon_start": "2027-01-01T12:00:00+08:00",
-          "weapon_end": "2027-01-21T14:59:00+08:00"
+          "weapon_end": "2027-01-21T14:59:00+08:00",
+          "banner_image_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "weapon_banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/0/12608bf2c14c0fb6f1b22e9490541a45_6447361700356096221.jpeg"
         },
         {
-          "label": "下半復刻",
+          "label": "馥草芳誓",
           "characters": "愛麗絲",
-          "start": "2027-01-01 12:00",
-          "end": "2027-01-12 14:59",
-          "source": "https://x.com/ZZZ_EN/status/2123731906000994630",
+          "start": "2027-01-01T12:00:00+08:00",
+          "end": "2027-01-12T14:59:00+08:00",
+          "source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
           "rerun_characters": [
             "愛麗絲"
           ],
-          "timing_source": "https://x.com/ZZZ_EN/status/2123731906000994630",
-          "status": "國際官方確認角色復刻池起訖（台灣時間）。"
+          "timing_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "status": "3.4 下期復刻，十方鍛星音擎頻道與代理人同時開收。",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/0/62d83ae376e5cf8916feb3b592199ca4_4624958530394248506.jpeg",
+          "weapon_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "banner_image_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "weapon_banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/0/1d4173b56502be52c4ccca048da31538_2267062505370273382.jpeg",
+          "weapon_start": "2027-01-01T12:00:00+08:00",
+          "weapon_end": "2027-01-12T14:59:00+08:00",
+          "weapons": "十方鍛星"
         },
         {
           "label": "聯動免費領取",
           "characters": "知更鳥",
           "start": "2026-12-02（版本更新後）",
-          "end": "2027-02-24 05:59",
+          "end": "2027-02-24T05:59:00+08:00",
           "source": "https://x.com/ZZZ_CHT/status/2127674059882164362",
           "status": "3.4 已開服，登入即可領取。",
-          "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611"
+          "launch_source": "https://x.com/ZZZ_CHT/status/2127960948967149611",
+          "banner_image": "assets/pool-art/discovered/zzz-ef90693b4ea8956f8b95.webp",
+          "start_note": "2026-12-02（版本更新後）"
         }
       ],
       "phase_art": {
@@ -448,25 +464,102 @@
           "banner_image_source": "https://www.youtube.com/watch?v=fHMp66kAE-M"
         },
         "卡芙卡": {
-          "banner_image": "assets/pool-art/discovered/zzz-6cc5e43b1b248e514d80.webp",
-          "weapon_source": "https://www.youtube.com/watch?v=sO5nC7kgHok",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/0/f68106f44185ad4a5cf676c790aa5f74_4423226126464214179.jpeg",
+          "weapon_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
           "weapon_start": "2027-01-01T12:00:00+08:00",
           "weapon_end": "2027-01-21T14:59:00+08:00",
-          "status": "S 級音擎「蛛蛻遺歌」同名頻道自 2027/01/01 12:00 至 2027/01/21 14:59 開放，也可透過「點映返禮」取得。"
+          "status": "3.4 下期限時調頻，音擎頻道與代理人同時開收。亦可透過「點映返禮」取得蛛蛻遺歌。",
+          "source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "timing_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "banner_image_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "weapon_banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/0/12608bf2c14c0fb6f1b22e9490541a45_6447361700356096221.jpeg",
+          "weapons": "蛛蛻遺歌"
         },
         "愛麗絲": {
-          "banner_image": "assets/pool-art/discovered/zzz-a9d229e29d12962079c5.webp"
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/0/62d83ae376e5cf8916feb3b592199ca4_4624958530394248506.jpeg",
+          "source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "timing_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "weapon_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "banner_image_source": "https://www.hoyolab.com/article/47989076?lang=zh-tw",
+          "weapon_banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/0/1d4173b56502be52c4ccca048da31538_2267062505370273382.jpeg",
+          "weapon_start": "2027-01-01T12:00:00+08:00",
+          "weapon_end": "2027-01-12T14:59:00+08:00",
+          "weapons": "十方鍛星",
+          "status": "3.4 下期復刻，十方鍛星音擎頻道與代理人同時開收。"
         },
         "知更鳥": {
           "banner_image": "assets/pool-art/discovered/zzz-ef90693b4ea8956f8b95.webp"
         }
       },
-      "next_version_source": "https://zenless.hoyoverse.com/zh-tw/news/167400",
-      "next_version_end": "2027-01-13T06:00:00+08:00",
-      "next_version_end_source": "https://zenless.hoyoverse.com/m/zh-tw/news/167559",
-      "next_version_confirmed_open_at": "2026-12-02T11:00:00+08:00",
-      "next_version_open_source": "https://x.com/ZZZ_CHT/status/2127960948967149611",
-      "status_source": "https://x.com/ZZZ_CHT/status/2127960948967149611"
+      "next": "3.5",
+      "date": "2027-01-13",
+      "status": "「在我們的時代裡」1/13 上線，維護及開服時分待公布。",
+      "next_version_source": "https://zenless.hoyoverse.com/m/zh-tw/news/168547",
+      "preview_date": "2026-12-30T19:30:00+08:00",
+      "preview_url": "https://www.youtube.com/watch?v=NVG7QyFgJtg",
+      "preview_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+      "next_phases": [
+        {
+          "label": "第一期限定調頻",
+          "characters": "塞西莉亞",
+          "weapons": "滄心遺珠",
+          "start": "2027-01-13（版本更新後）",
+          "end": "2027-02-03T11:59:00+08:00",
+          "source": "https://zenless.hoyoverse.com/m/zh-tw/news/168547",
+          "timing_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "weapon_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/4b009dcc1757329f64a1f7e71df8ee11_3261626812508358641.jpeg?x-oss-process=image/crop,w_920,h_600,x_80,y_5550",
+          "banner_image_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "rerun_characters": [],
+          "status": "亞洲服，依官方繁中前瞻。背景採本期官方前瞻圖卡。"
+        },
+        {
+          "label": "第一期復刻調頻",
+          "characters": "薇薇安",
+          "weapons": "飛鳥星夢",
+          "start": "2027-01-13（版本更新後）",
+          "end": "2027-02-03T11:59:00+08:00",
+          "source": "https://zenless.hoyoverse.com/m/zh-tw/news/168547",
+          "timing_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "weapon_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/4b009dcc1757329f64a1f7e71df8ee11_3261626812508358641.jpeg?x-oss-process=image/crop,w_920,h_600,x_80,y_7540",
+          "banner_image_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "rerun_characters": [
+            "薇薇安"
+          ],
+          "status": "亞洲服，依官方繁中前瞻。背景採本期官方前瞻圖卡。"
+        },
+        {
+          "label": "第二期限定調頻",
+          "characters": "休琪",
+          "weapons": "掩羽機鋒",
+          "start": "2027-02-03T12:00:00+08:00",
+          "end": "2027-02-23T14:59:00+08:00",
+          "source": "https://zenless.hoyoverse.com/m/zh-tw/news/168547",
+          "timing_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "weapon_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/4b009dcc1757329f64a1f7e71df8ee11_3261626812508358641.jpeg?x-oss-process=image/crop,w_920,h_600,x_80,y_9690",
+          "banner_image_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "rerun_characters": [],
+          "status": "亞洲服，依官方繁中前瞻。背景採本期官方前瞻圖卡。"
+        },
+        {
+          "label": "第二期復刻調頻",
+          "characters": "蕾米埃爾",
+          "weapons": "空羽復歸之詩",
+          "start": "2027-02-03T12:00:00+08:00",
+          "end": "2027-02-23T14:59:00+08:00",
+          "source": "https://zenless.hoyoverse.com/m/zh-tw/news/168547",
+          "timing_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "weapon_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/4b009dcc1757329f64a1f7e71df8ee11_3261626812508358641.jpeg?x-oss-process=image/crop,w_920,h_600,x_80,y_11765",
+          "banner_image_source": "https://www.hoyolab.com/article/47993116?lang=zh-tw",
+          "rerun_characters": [
+            "蕾米埃爾"
+          ],
+          "status": "亞洲服，依官方繁中前瞻。背景採本期官方前瞻圖卡。"
+        }
+      ]
     },
     "wuwa": {
       "for_version": "3.8",
@@ -809,7 +902,7 @@
       "for_version": "1.7",
       "next": "2.0「蒼白的終結者」",
       "date": "2027-01-07",
-      "status": "2027/01/07 上線，維護與開服時分待公布。週年前瞻公布白堊洲、羅德島與三期尋訪。",
+      "status": "2027/01/07 上線，維護與開服時分待公布。週年前瞻公布白堊洲、羅德島與三期尋訪。 2.0 起，噗切娜與點心時刻加入更新後新開池的可獲得名單。",
       "preview_date": "2026-12-29T19:30:00+08:00",
       "preview_url": "https://www.youtube.com/live/Af6lemNXhas",
       "phase_art": {
@@ -873,7 +966,8 @@
           "timing_source": "https://www.youtube.com/live/Af6lemNXhas",
           "banner_image_source": "https://endfield.gryphline.com/zh-tw#operator"
         }
-      ]
+      ],
+      "status_source": "https://endfield.gryphline.com/zh-tw/news/3821"
     },
     "nte": {
       "for_version": "1.5",
@@ -1732,9 +1826,12 @@
           "start": "2026-12-31（維護後）",
           "end": "2027-02-04T07:59:00+08:00",
           "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXT3EYFHEZXQEP1Y5E2YV2Z",
-          "status": "票券售至 2027/01/28 維護前；可抽至 2027/02/04 07:59。背景採同一造型的官方影片封面。",
-          "banner_image": "https://i.ytimg.com/vi/jIFQhseapLk/maxresdefault.jpg",
-          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01KS1AVSGCAFP76RJZHX2S1WDY"
+          "status": "官方確認為復刻造型。票券售至 2027/01/28 維護前，可抽至 2027/02/04 07:59。背景採當期官方復刻影片封面。",
+          "banner_image": "https://i.ytimg.com/vi/BMcDPvf8lr4/maxresdefault.jpg",
+          "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MB2TN37CGBS36JT2MGYJTJ82",
+          "rerun_characters": [
+            "享樂主義者黎維塔"
+          ]
         },
         {
           "label": "3.5週年 Limited 服裝抽抽樂",
