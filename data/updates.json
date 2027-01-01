@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T07:46:08.295090+00:00",
+  "updated_at": "2027-01-01T01:04:48.751820+00:00",
   "games": [
     {
       "id": "genshin",
@@ -229,30 +229,50 @@
           {
             "label": "第二期復刻 · 熾天的默想曲",
             "characters": "尼可",
-            "start": null,
-            "end": null,
-            "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
-            "status": "官方前瞻確認第二期復刻，祈願詳細起訖待公布",
+            "start": "2027-01-05T18:00:00+08:00",
+            "end": "2027-01-26T14:59:00+08:00",
+            "source": "https://www.hoyolab.com/article/48001187?lang=zh-tw",
+            "status": "亞洲服官方已確認起訖。",
             "rerun_characters": [
               "尼可"
             ],
             "is_rerun_banner": true,
-            "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-b0eb426edd9b64c82a05dcadbe125091-1920x1080.jpg",
-            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+            "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/377c7ab4de0c3c4840e117cbde445cea_3896260764335478815.jpeg",
+            "banner_image_source": "https://www.hoyolab.com/article/48001187?lang=zh-tw",
+            "time_unverified": false,
+            "server": "亞洲服",
+            "four_star": "布倫妮、托馬、諾艾爾"
           },
           {
             "label": "第二期復刻 · 北風的凱旋歌",
             "characters": "法爾伽",
-            "start": null,
-            "end": null,
-            "source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
-            "status": "官方前瞻確認第二期復刻，祈願詳細起訖待公布",
+            "start": "2027-01-05T18:00:00+08:00",
+            "end": "2027-01-26T14:59:00+08:00",
+            "source": "https://www.hoyolab.com/article/48001187?lang=zh-tw",
+            "status": "亞洲服官方已確認起訖。",
             "rerun_characters": [
               "法爾伽"
             ],
             "is_rerun_banner": true,
-            "banner_image": "https://prcdn.freetls.fastly.net/release_image/96124/479/96124-479-d95e08eb0a9b92d6f303bd520562f186-1920x1080.jpg",
-            "banner_image_source": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
+            "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/fb07d172148219b514e767947a48ffa6_6969009168521339411.jpeg",
+            "banner_image_source": "https://www.hoyolab.com/article/48001187?lang=zh-tw",
+            "time_unverified": false,
+            "server": "亞洲服",
+            "four_star": "布倫妮、托馬、諾艾爾"
+          },
+          {
+            "start": "2027-01-05T18:00:00+08:00",
+            "end": "2027-01-26T14:59:00+08:00",
+            "source": "https://www.hoyolab.com/article/48001187?lang=zh-tw",
+            "banner_image_source": "https://www.hoyolab.com/article/48001187?lang=zh-tw",
+            "time_unverified": false,
+            "server": "亞洲服",
+            "label": "第二期武器祈願 · 神鑄賦形",
+            "characters": "塵光七諭、狼的武功歌",
+            "weapons": "塵光七諭、狼的武功歌",
+            "pool_type": "equipment",
+            "four_star": "暗巷閃光、暗巷的酒與詩、暗巷獵手、西風大劍、匣裡滅辰",
+            "banner_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/51c589ec3ed0bbc6881d439262d533ae_6529914959059866980.jpeg"
           }
         ],
         "special_banners": [],
@@ -279,10 +299,7 @@
           "status": "官方確認已開放",
           "open_source": "https://www.hoyolab.com/article/47832778?lang=zh-tw"
         },
-        "pending_pool_ends": [
-          "尼可",
-          "法爾伽"
-        ]
+        "pending_pool_ends": []
       }
     },
     {
@@ -1238,15 +1255,16 @@
             "end": "2027-01-14（維護前）",
             "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "rerun_characters": [],
-            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。 2026-12-31 官方公告確認維護已完成。",
             "weapons": "E.P.G",
-            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXGDR9921GM3JGJHS6B150M/1230_03_Geared%20Patroller%20Rafina_sticker.png",
-            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
+            "banner_image": "https://yt3.ggpht.com/eRvT76r3nnANJbbX97FQ3z3oeBpKfEsQV4paDIeMEvRzeZWSluBC4jnC86vUquN639yxrcaoir9-hA=s1080-c-fcrop64=1,38000000c7ffffff-nd-v1",
+            "banner_image_source": "https://www.youtube.com/post/UgkxlhHcuivR7oD4mhp2Ow_R6L5fHZRGWfIU",
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8ARBF1Q930ZYA4T5NVNQ/1230_04_E.P.G.png"
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8ARBF1Q930ZYA4T5NVNQ/1230_04_E.P.G.png",
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MB4ZJCFHXVKN2HPPBAW8PFZA"
           },
           {
             "label": "復刻服裝",
@@ -1257,7 +1275,7 @@
             "rerun_characters": [
               "淨化巫女葛拉娜德"
             ],
-            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。 2026-12-31 官方公告確認維護已完成。",
             "weapons": "葛洛堤女王",
             "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8BFH1N2CBK9ZVHF8K85Y/1230_05_Shrine%20Maiden%20of%20Purification%20Granadair.png",
@@ -1265,7 +1283,8 @@
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8C5KKSDK602QF087YF26/1230_06_Glutti%20Queen.png"
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8C5KKSDK602QF087YF26/1230_06_Glutti%20Queen.png",
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MB4ZJCFHXVKN2HPPBAW8PFZA"
           },
           {
             "label": "復刻服裝",
@@ -1276,7 +1295,7 @@
             "rerun_characters": [
               "溫泉管理者黎維塔"
             ],
-            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。 2026-12-31 官方公告確認維護已完成。",
             "weapons": "黑暗玫瑰念珠",
             "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
@@ -1284,7 +1303,8 @@
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8DK8VM1SZ84Y35BEHWC0/1230_08_Dark%20Rosarium.png"
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8DK8VM1SZ84Y35BEHWC0/1230_08_Dark%20Rosarium.png",
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MB4ZJCFHXVKN2HPPBAW8PFZA"
           },
           {
             "label": "復刻服裝",
@@ -1295,7 +1315,7 @@
             "rerun_characters": [
               "B 級偶像海倫娜"
             ],
-            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。 2026-12-31 官方公告確認維護已完成。",
             "weapons": "頂尖偶像",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8E7PKWEZVFPF98Z5TRED/1230_09_B-Rank%20Idol%20Helena.png",
@@ -1303,7 +1323,8 @@
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8F0Z8A9BYKZSM43E1MHA/1230_10_Top%20Idol.png"
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8F0Z8A9BYKZSM43E1MHA/1230_10_Top%20Idol.png",
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MB4ZJCFHXVKN2HPPBAW8PFZA"
           },
           {
             "label": "復刻服裝",
@@ -1314,7 +1335,7 @@
             "rerun_characters": [
               "新進員工內布利斯"
             ],
-            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。 2026-12-31 官方公告確認維護已完成。",
             "weapons": "月影",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
@@ -1322,7 +1343,8 @@
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8H57C13ZT647SMFP0QHS/1230_12_Moon%20Shadow.png"
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8H57C13ZT647SMFP0QHS/1230_12_Moon%20Shadow.png",
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MB4ZJCFHXVKN2HPPBAW8PFZA"
           },
           {
             "label": "復刻服裝",
@@ -1333,7 +1355,7 @@
             "rerun_characters": [
               "安卓女王萊克莉斯"
             ],
-            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。",
+            "status": "2026/12/31 07:50–10:50 停服維護，維護後開池。採當期官方公告同服裝立繪，招募海報待補。 2026-12-31 官方公告確認維護已完成。",
             "weapons": "靈魂卡提那",
             "name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_name_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
@@ -1341,7 +1363,8 @@
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "timing_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
             "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXSM1KV48GY035HHVVPGPQ8",
-            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8JJ3YVT2NM06DJZVJSVN/1230_14_Soul%20Curtana.png"
+            "weapon_banner_image": "https://www.browndust2.com/web-assets/2026-12/01MAXG8JJ3YVT2NM06DJZVJSVN/1230_14_Soul%20Curtana.png",
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MB4ZJCFHXVKN2HPPBAW8PFZA"
           },
           {
             "label": "尊爵不凡造型幸運抽抽樂",
@@ -1468,7 +1491,8 @@
             "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MB2TN37CGBS36JT2MGYJTJ82",
             "rerun_characters": [
               "享樂主義者黎維塔"
-            ]
+            ],
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MB4ZJCFHXVKN2HPPBAW8PFZA"
           },
           {
             "label": "3.5週年 Limited 服裝抽抽樂",
@@ -1477,7 +1501,7 @@
             "start": "2026-12-31（維護後）",
             "end": "2027-01-28（維護前）",
             "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAXT3EYFHEZXQEP1Y5E2YV2Z",
-            "status": "七套復刻限定服裝同機率，排除聯動。當期海報待補。",
+            "status": "七套復刻限定服裝同機率，排除聯動。當期海報待補。 2026-12-31 官方公告確認維護已完成。",
             "rerun_characters": [
               "泳池派對悠絲緹亞",
               "泳池派對莎赫拉查德",
@@ -1486,6 +1510,216 @@
               "海邊天使泰瑞絲",
               "名人兔女郎羅安",
               "苦甜兔女郎達麗安"
+            ],
+            "opening_source": "https://www.browndust2.com/zh-tw/news/view?id=01MB4ZJCFHXVKN2HPPBAW8PFZA"
+          },
+          {
+            "label": "新服裝 · 裝甲之魂萊克莉斯",
+            "characters": "裝甲之魂萊克莉斯",
+            "start": "2027-01-14（維護後）",
+            "end": "2027-01-28（維護前）",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "server": "國際服",
+            "pool_type": "recruitment",
+            "status": "官方開發者筆記預告，排程以正式更新公告為準。暫用當期服裝官方立繪。",
+            "new_characters": [
+              "裝甲之魂萊克莉斯"
+            ],
+            "weapons": "靈魂卡提那",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "weapon_pools": [
+              {
+                "pool": "專用裝備 Pickup",
+                "name": "靈魂卡提那",
+                "start": "2027-01-14（維護後）",
+                "end": "2027-01-28（維護前）",
+                "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K"
+              }
+            ],
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MB4NWQJ64Z2NKG5367P7QYKC/1.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K"
+          },
+          {
+            "label": "服裝復刻 · 過熱萊維亞",
+            "characters": "過熱萊維亞",
+            "start": "2027-01-14（維護後）",
+            "end": "2027-02-11（維護前）",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "server": "國際服",
+            "pool_type": "recruitment",
+            "status": "官方開發者筆記預告，排程以正式更新公告為準。當期海報待補。",
+            "rerun_characters": [
+              "過熱萊維亞"
+            ],
+            "weapons": "解放之書",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "weapon_pools": [
+              {
+                "pool": "專用裝備 Pickup",
+                "name": "解放之書",
+                "start": "2027-01-14（維護後）",
+                "end": "2027-02-11（維護前）",
+                "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K"
+              }
+            ]
+          },
+          {
+            "label": "服裝復刻 · 霓虹跟蹤狂莉亞特里斯",
+            "characters": "霓虹跟蹤狂莉亞特里斯",
+            "start": "2027-01-14（維護後）",
+            "end": "2027-01-21T07:59:00+08:00",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "server": "國際服",
+            "pool_type": "recruitment",
+            "status": "官方開發者筆記預告，排程以正式更新公告為準。當期海報待補。",
+            "rerun_characters": [
+              "霓虹跟蹤狂莉亞特里斯"
+            ],
+            "weapons": "月亮穿弓",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "weapon_pools": [
+              {
+                "pool": "專用裝備 Pickup",
+                "name": "月亮穿弓",
+                "start": "2027-01-14（維護後）",
+                "end": "2027-01-21T07:59:00+08:00",
+                "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K"
+              }
+            ]
+          },
+          {
+            "label": "服裝復刻 · 劍之毀滅者艾瑞克",
+            "characters": "劍之毀滅者艾瑞克",
+            "start": "2027-01-21T08:00:00+08:00",
+            "end": "2027-01-28（維護前）",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "server": "國際服",
+            "pool_type": "recruitment",
+            "status": "官方開發者筆記預告，排程以正式更新公告為準。當期海報待補。",
+            "rerun_characters": [
+              "劍之毀滅者艾瑞克"
+            ],
+            "weapons": "掠食者",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "weapon_pools": [
+              {
+                "pool": "專用裝備 Pickup",
+                "name": "掠食者",
+                "start": "2027-01-21T08:00:00+08:00",
+                "end": "2027-01-28（維護前）",
+                "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K"
+              }
+            ]
+          },
+          {
+            "label": "新服裝 · 反抗的魔女超凡艾瑪",
+            "characters": "反抗的魔女超凡艾瑪",
+            "start": "2027-01-28（維護後）",
+            "end": "2027-02-11（維護前）",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "server": "國際服",
+            "pool_type": "recruitment",
+            "status": "官方開發者筆記預告，排程以正式更新公告為準。暫用當期服裝官方立繪。",
+            "new_characters": [
+              "反抗的魔女超凡艾瑪"
+            ],
+            "weapons": "狂野叛亂",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "weapon_pools": [
+              {
+                "pool": "專用裝備 Pickup",
+                "name": "狂野叛亂",
+                "start": "2027-01-28（維護後）",
+                "end": "2027-02-11（維護前）",
+                "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K"
+              }
+            ],
+            "banner_image": "https://www.browndust2.com/web-assets/2026-12/01MB4NWTZXMDHG1PJD0692ZW4K/3.png",
+            "banner_image_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K"
+          },
+          {
+            "label": "服裝復刻 · 田徑社社員羅安",
+            "characters": "田徑社社員羅安",
+            "start": "2027-01-28（維護後）",
+            "end": "2027-02-11（維護前）",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "server": "國際服",
+            "pool_type": "recruitment",
+            "status": "官方開發者筆記預告，排程以正式更新公告為準。當期海報待補。",
+            "rerun_characters": [
+              "田徑社社員羅安"
+            ],
+            "weapons": "失落魔法",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "weapon_pools": [
+              {
+                "pool": "專用裝備 Pickup",
+                "name": "失落魔法",
+                "start": "2027-01-28（維護後）",
+                "end": "2027-02-11（維護前）",
+                "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K"
+              }
+            ]
+          },
+          {
+            "label": "服裝復刻 · 海邊度假墨菲亞",
+            "characters": "海邊度假墨菲亞",
+            "start": "2027-01-28（維護後）",
+            "end": "2027-02-25（維護前）",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "server": "國際服",
+            "pool_type": "recruitment",
+            "status": "官方開發者筆記預告，排程以正式更新公告為準。當期海報待補。",
+            "rerun_characters": [
+              "海邊度假墨菲亞"
+            ],
+            "weapons": "拉·許普諾斯",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "weapon_pools": [
+              {
+                "pool": "專用裝備 Pickup",
+                "name": "拉·許普諾斯",
+                "start": "2027-01-28（維護後）",
+                "end": "2027-02-25（維護前）",
+                "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K"
+              }
+            ]
+          },
+          {
+            "label": "服裝復刻 · 皎潔死神悠絲緹亞",
+            "characters": "皎潔死神悠絲緹亞",
+            "start": "2027-01-28（維護後）",
+            "end": "2027-02-04T07:59:00+08:00",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "server": "國際服",
+            "pool_type": "recruitment",
+            "status": "官方開發者筆記預告，排程以正式更新公告為準。當期海報待補。",
+            "rerun_characters": [
+              "皎潔死神悠絲緹亞"
+            ],
+            "weapons": "皇家石",
+            "weapon_source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "weapon_pools": [
+              {
+                "pool": "專用裝備 Pickup",
+                "name": "皇家石",
+                "start": "2027-01-28（維護後）",
+                "end": "2027-02-11（維護前）",
+                "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K"
+              }
+            ]
+          },
+          {
+            "label": "服裝復刻 · 血騎士悠絲緹亞",
+            "characters": "血騎士悠絲緹亞",
+            "start": "2027-02-04T08:00:00+08:00",
+            "end": "2027-02-11（維護前）",
+            "source": "https://www.browndust2.com/zh-tw/news/view?id=01MAKCZ87GJZ7HR3SHT8NFBW0K",
+            "server": "國際服",
+            "pool_type": "recruitment",
+            "status": "官方開發者筆記預告，排程以正式更新公告為準。當期海報待補。",
+            "rerun_characters": [
+              "血騎士悠絲緹亞"
             ]
           }
         ],
@@ -1527,7 +1761,14 @@
           "從自選 12 種服裝中取得 3 種",
           "聖誕主宰斐傑",
           "泳池派對拉德爾",
-          "泳池派對悠絲緹亞、泳池派對莎赫拉查德、惡夢兔女郎伊柯利普斯、化裝舞會兔女郎西利亞、海邊天使泰瑞絲、名人兔女郎羅安、苦甜兔女郎達麗安"
+          "泳池派對悠絲緹亞、泳池派對莎赫拉查德、惡夢兔女郎伊柯利普斯、化裝舞會兔女郎西利亞、海邊天使泰瑞絲、名人兔女郎羅安、苦甜兔女郎達麗安",
+          "裝甲之魂萊克莉斯",
+          "過熱萊維亞",
+          "劍之毀滅者艾瑞克",
+          "反抗的魔女超凡艾瑪",
+          "田徑社社員羅安",
+          "海邊度假墨菲亞",
+          "血騎士悠絲緹亞"
         ]
       }
     },
@@ -1785,20 +2026,20 @@
             "weapon_banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/921453300975538176/"
           }
         ],
-        "next": "待官方公布",
+        "next": "1.1 吹向未來的風",
         "date": null,
-        "status": "待官方公布",
+        "status": "台港澳官方已公開版本 PV「吹向未來的風」，介紹鏡花洲。版本、維護及觀測開放時間待官方公布。",
         "next_phases": [],
-        "preview_date": null,
-        "preview_url": null,
+        "preview_date": "2026-12-31T19:30:30+08:00",
+        "preview_url": "https://www.youtube.com/watch?v=9lZcUPmZ6UI",
         "next_version_start": null,
-        "next_version_source": null,
+        "next_version_source": "https://www.youtube.com/watch?v=9lZcUPmZ6UI",
         "next_version_end": null,
         "special_banners": [],
         "next_version_confirmed_open_at": null,
         "next_version_open_source": null,
         "next_version_maintenance_end": null,
-        "preview_source": null,
+        "preview_source": "https://www.youtube.com/watch?v=9lZcUPmZ6UI",
         "pending_pool_ends": []
       }
     },
@@ -2346,21 +2587,7 @@
         "next_phases": [],
         "preview_date": null,
         "preview_url": null,
-        "special_banners": [
-          {
-            "label": "限時招募",
-            "characters": "基里：眼花魯道夫",
-            "start": "2026-12-10T04:00:00+08:00",
-            "end": "2026-12-31T22:59:59+08:00",
-            "source": "https://nikke.hotcool.tw/m/News_detail-251",
-            "rerun_characters": [],
-            "banner_image": "https://i.urusai.cc/1ZCrj.jpg",
-            "banner_image_source": "https://disp.cc/b/ACG/imn2",
-            "origin_version": "A.C.P.U.! HO HO HOLD IT!",
-            "origin_version_start": "2026-12-03（官方確認已開放）",
-            "origin_version_source": "https://nikke.hotcool.tw/News_detail-246"
-          }
-        ],
+        "special_banners": [],
         "next_version_maintenance_start": null,
         "next_version_maintenance_end": null,
         "next_version_maintenance_source": null,
@@ -2376,7 +2603,7 @@
           "start": "2026-12-31T10:00:00+08:00",
           "maintenance_end": "2026-12-31T17:00:00+08:00",
           "source": "https://nikke.hotcool.tw/News_detail-255",
-          "status": "維護中，卡池預定維護後開放"
+          "status": "預定維護時段已過，實際開服待官方確認"
         }
       },
       "upcoming_preview": {
@@ -3397,6 +3624,19 @@
           "banner_image": "https://i.urusai.cc/crtKg.jpg",
           "banner_image_source": "https://disp.cc/b/ACG/imql",
           "status": "同款限定時裝的繁中官方預告圖；抽取使用專用道具「黑牡丹」"
+        },
+        {
+          "label": "限時招募",
+          "characters": "基里：眼花魯道夫",
+          "start": "2026-12-10T04:00:00+08:00",
+          "end": "2026-12-31T22:59:59+08:00",
+          "source": "https://nikke.hotcool.tw/m/News_detail-251",
+          "rerun_characters": [],
+          "banner_image": "https://i.urusai.cc/1ZCrj.jpg",
+          "banner_image_source": "https://disp.cc/b/ACG/imn2",
+          "origin_version": "A.C.P.U.! HO HO HOLD IT!",
+          "origin_version_start": "2026-12-03（官方確認已開放）",
+          "origin_version_source": "https://nikke.hotcool.tw/News_detail-246"
         }
       ],
       "partial_lifecycle": true
