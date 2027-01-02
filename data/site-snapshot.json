@@ -1102,9 +1102,9 @@
       "for_version": "1.0 公測",
       "source": "https://azurpromilia.jimi-global.com/home/",
       "next": "1.1 吹向未來的風",
-      "date": null,
-      "status": "台港澳官方已公開版本 PV「吹向未來的風」，介紹鏡花洲。版本、維護及觀測開放時間待官方公布。",
-      "next_version_source": "https://www.youtube.com/watch?v=9lZcUPmZ6UI",
+      "date": "2027-01-05",
+      "status": "台港澳 2027/01/03 10:00 開放 PC、Android、iOS 預下載；2027/01/05 08:00–14:00 預定停服維護，須更新客戶端。實際開服時分與觀測收池待公布。",
+      "next_version_source": "https://azurpromilia.jimi-global.com/home/news/detail/926908404398690304/",
       "phases": [
         {
           "label": "下半・朧月綺影",
@@ -1145,7 +1145,37 @@
           "weapon_banner_image_source": "https://azurpromilia.jimi-global.com/home/news/detail/921453300975538176/"
         }
       ],
-      "next_phases": [],
+      "next_phases": [
+        {
+          "label": "弦定觀測「宴後春酣」",
+          "characters": "丁香",
+          "new_characters": [
+            "丁香"
+          ],
+          "rerun_characters": [],
+          "pool_type": "recruitment",
+          "server": "台港澳",
+          "start": "2027-01-05（版本更新後，時分待公布）",
+          "end": null,
+          "source": "https://azurpromilia.jimi-global.com/home/news/detail/926908404398690304/",
+          "status": "角色與靈子隨 1.1 更新推出，開收池時分待公布。暫用台港澳官方丁香 PV 封面。",
+          "four_star": "忒拉拉、米蒂",
+          "weapons": "點絳唇",
+          "weapon_source": "https://azurpromilia.jimi-global.com/home/news/detail/926908404398690304/",
+          "weapon_pools": [
+            {
+              "pool": "羈點觀測「嫣枝百結」",
+              "name": "點絳唇",
+              "four_star": "小菜一碟（限定）、狩獵姿態、飛行試驗",
+              "start": "2027-01-05（版本更新後，時分待公布）",
+              "end": null,
+              "source": "https://azurpromilia.jimi-global.com/home/news/detail/926908404398690304/"
+            }
+          ],
+          "banner_image": "https://i.ytimg.com/vi/YCKth2MMPFk/maxresdefault.jpg",
+          "banner_image_source": "https://www.youtube.com/watch?v=YCKth2MMPFk"
+        }
+      ],
       "phase_art": {
         "塗山小玉": {
           "banner_image": "assets/pool-art/discovered/promilia-39cda128624cbb7fda86.webp"
@@ -1160,7 +1190,10 @@
       "preview_url": "https://www.youtube.com/watch?v=9lZcUPmZ6UI",
       "preview_source": "https://www.youtube.com/watch?v=9lZcUPmZ6UI",
       "version_start": "2026-11-26T10:00:00+08:00",
-      "replace_phases": true
+      "replace_phases": true,
+      "next_version_maintenance_start": "2027-01-05T08:00:00+08:00",
+      "next_version_maintenance_end": "2027-01-05T14:00:00+08:00",
+      "next_version_maintenance_source": "https://azurpromilia.jimi-global.com/home/news/detail/926908404398690304/"
     },
     "silver": {
       "for_version": "1.0「焚盡灰姑娘」",
